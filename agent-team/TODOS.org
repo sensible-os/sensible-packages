@@ -237,6 +237,16 @@ edit the notice itself>
     c21084f=6393e89, so those files cannot conflict), then the
     no-AVX2 Celeron `guix install devin-bin && devin --version' — the
     one open DOD box.
+  - Note [2026-11-11 Tue 05:45 UTC] Owner-side seat (qoder, no-AVX2
+    Celeron): QODER-DESKTOP LOGIN PERSISTENCE STILL FAILING — Root cause
+    diagnosed: `qoder-desktop-bin` 0.5.7 was reinstalled from `ai/main` with the
+    secret-service wrapper.  However, `~/.local/share/keyrings/` is empty on
+    this machine (no `login.keyring` or `default` keyring file).  When
+    `qoder-desktop` runs on an existing DBus session bus, `gnome-keyring-daemon
+    --start --components=secrets` fails with `ServiceUnknown: org.freedesktop.secrets`
+    because no default keyring exists to unlock.  The wrapper must be updated
+    to explicitly create/unlock a blank-password default `login.keyring` if
+    none exists, or initialize the secret service daemon with `--login`.
   :END:
 
   BLUF: Owner order 2026-10-29 #hq: package the Devin CLI (Cognition)

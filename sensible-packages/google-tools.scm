@@ -1,8 +1,8 @@
 ;;; sensible-packages --- google-tools: Google Antigravity, Google's CLIs and
-;;; Google's official MCP servers, for a browserless audit-and-deploy workflow.
+;;; Google's official MCP servers.
 ;;; Commentary:
 ;;;
-;;; Five packages, one shell:
+;;; Independent packages:
 ;;;
 ;;;   google-antigravity       the `agy' CLI from antigravity.google,
 ;;;                            upstream's flat native build (a single 338MB
@@ -33,12 +33,10 @@
 ;;;                            because the other two hundred tree entries
 ;;;                            are already inside the bundle
 ;;;
-;;; Together they are what the Owner's browserless audit-and-deployment
-;;; workflow needs on a Guix system: `agy' wraps the other four plus curl,
-;;; jq and python into its PATH, so one `guix shell google-antigravity'
-;;; gives an agent the CLI, the CLIs it shells out to, and both MCP
-;;; servers.  Everything here was measured against the exact pins: each
-;;; build dies unless its command answers the packaged version.
+;;; `google-antigravity' installs only the `agy' CLI.  The other packages
+;;; can be installed or added to a shell independently.  Everything here
+;;; was measured against the exact pins: each build dies unless its command
+;;; answers the packaged version.
 ;;;
 ;;; Hashes were computed in the packaging sandbox (no guix there) with
 ;;; curl + the nix-base32 encoder from scripts/bump-digests.sh, the same
@@ -439,7 +437,7 @@ service-account key for the browserless path).")
 ;;; Google product" disclaimer on the second -- the smoke gate compares the
 ;;; first line only.  The CLI also speaks MCP itself (`gws mcp -s
 ;;; drive,sheets,gmail,script' runs a Workspace MCP server without any
-;;; Node anywhere), which is why the workflow wants it on agy's PATH.
+;;; Node anywhere).
 
 (define %gws-version
   "0.22.5")
@@ -836,42 +834,15 @@ MCP client at the command directly; authentication reuses @code{gcloud}'s
                   ;; glibc output: interpreter only, no rpath, no
                   ;; LD_LIBRARY_PATH -- the opencode-browse reasoning.
                   (invoke patchelf "--set-interpreter" loader binary))))
-            (add-after 'patch-elf 'make-wrapper
-              (lambda* (#:key inputs outputs #:allow-other-keys)
+            (add-after 'patch-elf 'make-command
+              (lambda* (#:key outputs #:allow-other-keys)
                 (let* ((out (assoc-ref outputs "out"))
-                       (bash (string-append (assoc-ref inputs "bash-minimal")
-                                            "/bin/bash"))
                        (payload (string-append out
                                  "/lib/google-antigravity/antigravity"))
-                       (wrapper (string-append out "/bin/agy"))
-                       ;; The browserless audit-and-deployment workflow: agy
-                       ;; drives the CLIs and MCP servers of the other four
-                       ;; packages plus curl, jq and python, so they go on
-                       ;; its PATH the way zcode's wrapper adds xdg-utils.
-                       (path (string-join (map (lambda (input)
-                                                 (string-append (assoc-ref
-                                                                 inputs input)
-                                                                "/bin"))
-                                               '("google-clasp"
-                                                 "google-cloud-sdk"
-                                                 "google-workspace-cli"
-                                                 "google-cloud-mcp"
-                                                 "curl"
-                                                 "jq"
-                                                 "python")) ":")))
-                  ;; A script, not a symlink: a symlink cannot set the
-                  ;; PATH (or, one day, a flag) -- the devin-bin and
-                  ;; autoclaw-bin precedent.
+                       (command (string-append out "/bin/agy")))
                   (mkdir-p (string-append out "/bin"))
-                  (call-with-output-file wrapper
-                    (lambda (port)
-                      (format port "#!~a
-export PATH=~a${PATH:+:$PATH}
-exec ~a \"$@\"
-" bash path
-                              payload)))
-                  (chmod wrapper #o555))))
-            (add-after 'make-wrapper 'check-version
+                  (symlink payload command))))
+            (add-after 'make-command 'check-version
               (lambda* (#:key outputs #:allow-other-keys)
                 ;; FATAL: the build dies unless the installed command
                 ;; answers the pinned version -- a wrong-binary output can
@@ -895,33 +866,21 @@ exec ~a \"$@\"
                                  'expected
                                  expected)))
                   (format #t "agy --version answered: ~a~%" line))))))))
-    ;; glibc for the store loader path patchelf installs in the binary;
-    ;; patchelf to install it.  The other inputs exist for the wrapper's
-    ;; PATH: the whole google-tools set plus curl, jq and python.
-    (native-inputs (list patchelf glibc))
-    (inputs (list bash-minimal
-                  google-clasp
-                  google-cloud-sdk
-                  google-workspace-cli
-                  google-cloud-mcp
-                  curl
-                  jq
-                  python))
+    ;; The binary's only dynamic dependencies are glibc; patchelf is
+    ;; needed only while building to rewrite its interpreter.
+    (inputs (list glibc))
+    (native-inputs (list patchelf))
     (home-page "https://antigravity.google")
     (synopsis "Google Antigravity CLI (prebuilt)")
     (description
      "Antigravity is Google's agentic development platform.  This package
-installs the @code{agy} command-line interface -- the same agent the
+installs only the @code{agy} command-line interface -- the same agent the
 Antigravity IDE runs, driving the Gemini models with planning, workflows and
 swarms -- from upstream's published prebuilt Linux x86_64 build.  The ELF
 interpreter is patched for the Guix store; the binary needs nothing beyond
-glibc.  The wrapper puts the channel's @code{clasp}, @code{gcloud},
-@code{gws} and @code{gcloud-mcp} plus @code{curl}, @code{jq} and
-@code{python} on @code{agy}'s PATH, so a single @code{guix shell
-google-antigravity} is a complete browserless audit-and-deployment
-toolkit.  Note the CLI is closed software under the Antigravity terms of
-service, and its background self-updater cannot write to the read-only
-store, so the packaged pin is what runs.")
+glibc.  The CLI is closed software under the Antigravity terms of service,
+and its background self-updater cannot write to the read-only store, so the
+packaged pin is what runs.")
     (license (license:non-copyleft "https://antigravity.google/terms"
               "Proprietary Google Antigravity terms of service — unfree."))))
 
