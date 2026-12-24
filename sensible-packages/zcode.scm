@@ -91,7 +91,7 @@
 ;; component limit, and the manifest build cannot mkdir it.  Revisit when
 ;; upstream's resolution changes or the manifest learns shortened .pnpm names.
 (define %bin-version
-  "4.2.0")
+  "4.2.1")
 
 ;;; Tag v3.14.3.  Pinned by commit rather than tag: a tag can be moved, and
 ;;; git-fetch has to resolve the object name anyway.
@@ -511,11 +511,11 @@ plugin, MCP and search tooling.")
 ;;; is not cross-compilation: binary-build systems of this kind want the
 ;;; matching .deb on the matching machine.
 (define %zcode-bin-builds
-  `(("x86_64-linux" "linux-x64" . "1njqsxk70m34zfi111kqvxdyxcg9y2h4jz52i2hf6pj6mfsmi73q")
+  `(("x86_64-linux" "linux-x64" . "11xhbwg0il6qpplqvzqp78s7l2bwcfbkja1b63gsdzqs6a6snn84")
     ;; Declared because upstream serves the arm64 .deb, and the URL and payload
     ;; layout are the same; no runner here can verify it, since binary packages
     ;; of this kind do not cross-compile.
-    ("aarch64-linux" "linux-arm64" . "0mnn19j4q0s0rqwc0p4m1lwlaf8fplgg3gxnfk7qzdxijs07b5kk")))
+    ("aarch64-linux" "linux-arm64" . "191ji3c9ywyrj531i7p55pcs51zxyksck0bbbgz4ds4jg85zyf30")))
 
 (define (zcode-bin-source)
   (let* ((entry (or (assoc (%current-system) %zcode-bin-builds)

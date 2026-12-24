@@ -39,14 +39,14 @@
 (define %moli-version
   ;; Upstream tags this v1.1.31; the tarball's VERSION file and
   ;; `moli --version' both say 1.1.31.
-  "1.1.31")
+  "1.1.35")
 
 (define %moli-source
   (origin
     (method url-fetch)
     (uri (string-append "https://github.com/lexmount/moli/releases/download/v"
           %moli-version "/moli-x86_64-unknown-linux-gnu.tar.gz"))
-    (sha256 (base32 "12wgh91xpnwdlj0ap10900xj9l7zj5gzkvaw492scrsbhs9v1zak"))))
+    (sha256 (base32 "1w3xdc86z2d17gfqnag8684011zbsmzqsq4gir0kk5ji8qbh6ng1"))))
 
 (define-public moli-bin
   (package

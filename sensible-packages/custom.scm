@@ -259,7 +259,7 @@
 ")))
 
 (define %bun-version
-  "1.4.5")
+  "1.5.0")
 (define %bun-github
   "https://github.com/oven-sh/bun/releases/download/bun-v")
 
@@ -267,13 +267,13 @@
   (origin
     (method url-fetch)
     (uri (string-append %bun-github %bun-version "/bun-linux-x64.zip"))
-    (sha256 (base32 "1sv66qnb056jih5002kfs3byzwklxi641wpraaaa95c9a8xrnmcl"))))
+    (sha256 (base32 "13ivad1jr0ms3np8kj3rn61w6l9qfnppf68zyh5xvhqj63a710m8"))))
 
 (define bun-baseline-source
   (origin
     (method url-fetch)
     (uri (string-append %bun-github %bun-version "/bun-linux-x64-baseline.zip"))
-    (sha256 (base32 "0qy44jd4b5dmxhb3ix19vrzvcbmlpdnnkvxwawnz3zy2l4c3mcnw"))))
+    (sha256 (base32 "07bhvbidn6kqczlawcz5lk45cdp3xvlx1fjk0c5mgm0mpvn7xrcm"))))
 
 (define-public bun-bin
   (package
@@ -375,7 +375,7 @@ release binaries are used instead.")
 ;;; runs, so an interpreter rewrite is the only thing that makes it startable.
 ;;; ---------------------------------------------------------------------------
 (define %opencode2-version
-  "2.5.1")
+  "2.6.7")
 
 (define opencode2-avx2-source
   (origin
@@ -383,7 +383,7 @@ release binaries are used instead.")
     (uri (string-append
           "https://registry.npmjs.org/@opencode/cli-linux-x64/-/cli-linux-x64-"
           %opencode2-version ".tgz"))
-    (sha256 (base32 "027397w4h47hxnqhisadyad9fn5k2vck19h46kzb4c8l58kx468n"))))
+    (sha256 (base32 "1ax19127mgj842vkjrj73ha94fr5bi392krln79jf6f52c42gppx"))))
 
 (define opencode2-baseline-source
   (origin
@@ -391,7 +391,7 @@ release binaries are used instead.")
     (uri (string-append
           "https://registry.npmjs.org/@opencode/cli-linux-x64-baseline/-/"
           "cli-linux-x64-baseline-" %opencode2-version ".tgz"))
-    (sha256 (base32 "0lxbw1w37s0692dpr0bbids2vmyi8cg0k5ips1bis351qw0rm2d8"))))
+    (sha256 (base32 "1a7jgb0j81l44y627qsq0jflf135zdnjnrxv9vwdj4frrjh1cpy2"))))
 
 (define-public opencode2-bin
   (package
@@ -704,14 +704,14 @@ its library path, so no FHS emulation is needed.")
               "Proprietary Cursor license — unfree, non-redistributable."))))
 
 (define %copilot-version
-  "1.0.124")
+  "1.0.129")
 
 (define copilot-loader-source
   (origin
     (method url-fetch)
     (uri (string-append "https://registry.npmjs.org/@github/copilot/-/"
                         "copilot-" %copilot-version ".tgz"))
-    (sha256 (base32 "02wd6y3lwnsxbx2l2lqvn7bmn5szz00wwxk2adh981dsn3dfs05l"))))
+    (sha256 (base32 "0wnszlinp8xvfr2ry9anlqs2b0jr11r64wcxysbkb6fgy0zq6kx4"))))
 
 (define copilot-platform-source
   (origin
@@ -719,7 +719,7 @@ its library path, so no FHS emulation is needed.")
     (uri (string-append
           "https://registry.npmjs.org/@github/copilot-linux-x64/-/"
           "copilot-linux-x64-" %copilot-version ".tgz"))
-    (sha256 (base32 "13acf2csbji5n3gw868ghidgwc5c99kiraq6y5nly9cz1mp6fkr1"))))
+    (sha256 (base32 "0flhvwfjwp19k2dhnvnq1k0d3ygaswfnnf8pgw9ka3n6sv6yp82v"))))
 
 (define-public copilot-cli-bin
   (package
@@ -827,7 +827,7 @@ FHS emulation is needed.  Requires a GitHub account to authenticate.")
               "Proprietary GitHub/Microsoft license - unfree."))))
 
 (define %goose-version
-  "1.63.0")
+  "1.64.0")
 
 (define goose-source
   (origin
@@ -835,7 +835,7 @@ FHS emulation is needed.  Requires a GitHub account to authenticate.")
     (uri (string-append
           "https://github.com/aaif-goose/goose/releases/download/v"
           %goose-version "/goose-x86_64-unknown-linux-gnu.tar.gz"))
-    (sha256 (base32 "0bl4y3kwgc2a12wvwx6im37wf13x294in58zizzbkpmmxd43w6cd"))))
+    (sha256 (base32 "003bsdm3666873zy9b8xyizkvb2s8rshn758igblxxxdz68z98d0"))))
 
 (define-public goose-cli-bin
   (package
@@ -1118,7 +1118,7 @@ remote server while rendering locally.")
 ;;; FHS emulation, no patchelf.
 
 (define %pi-version
-  "1.9.1")
+  "1.11.0")
 
 (define %pi-source
   (origin
@@ -1126,7 +1126,7 @@ remote server while rendering locally.")
     (uri (string-append
           "https://github.com/earendil-works/pi/releases/download/v"
           %pi-version "/pi-linux-x64.tar.gz"))
-    (sha256 (base32 "1822nahbkwxx6gdg26q6shx68kx34wbzkr3wbamvgl7n0658kv0l"))))
+    (sha256 (base32 "1fmnpk9gfcgwnylhhirl3yzp49r6m5z24zjqc25s1v1k5agjyzil"))))
 
 (define-public pi-coding-agent-bin
   (package
@@ -1338,14 +1338,14 @@ vendored into node_modules.")
 (define-public node-ws
   (package
     (name "node-ws")
-    (version "8.23.2")
+    (version "8.23.4")
     (source
      (origin
        (method url-fetch)
        (uri (string-append "https://registry.npmjs.org/ws/-/ws-" version
                            ".tgz"))
        (sha256
-        (base32 "125ba3xz6vm74zsfr99hcp42156g05yjfm3p1bx2rnyd8grfsh3i"))))
+        (base32 "0xmc75rm3q4rnw2d3scp51zahngwbfzrc1z07jnsf29i9f5hz6ar"))))
     (build-system node-build-system)
     (arguments
      (list
@@ -1370,7 +1370,7 @@ vendored into node_modules.")
     (license license:expat)))
 
 (define %oh-my-pi-version
-  "19.4.11")
+  "19.8.14")
 
 (define %oh-my-pi-source
   (origin
@@ -1378,7 +1378,7 @@ vendored into node_modules.")
     (uri (string-append
           "https://github.com/can1357/oh-my-pi/releases/download/v"
           %oh-my-pi-version "/omp-linux-x64"))
-    (sha256 (base32 "1rs4qgd1rs4gpnccnb62kkn3lga9qpi917vrhma7pfqzfjji6zk7"))))
+    (sha256 (base32 "0nkjd9y6718a9vpwaf963r5qr0k62w9a8d449ifgyq7fkfn3qf4i"))))
 
 (define-public oh-my-pi-bin
   (package
@@ -1461,7 +1461,7 @@ FHS emulation or bun runtime install needed.")
 (define-public casty-bin
   (package
     (name "casty-bin")
-    (version "1.5.0")
+    (version "2.1.0")
     (source
      (origin
        (method url-fetch)
@@ -1469,7 +1469,7 @@ FHS emulation or bun runtime install needed.")
              "https://registry.npmjs.org/@sanohiro/casty/-/casty-" version
              ".tgz"))
        (sha256
-        (base32 "0h14zv7icr1cwq2rnjlfa93y2m9c2rrsfn58myjmvbg9q96dhysr"))))
+        (base32 "1lyz693psk7r5cakcdksa0101ql6hbb514ybq0wld6gg8s8b4qgr"))))
     (build-system node-build-system)
     (arguments
      (list
@@ -1664,14 +1664,14 @@ FHS emulation or bun runtime install needed.")
 (define-public node-better-sqlite3
   (package
     (name "node-better-sqlite3")
-    (version "13.0.3")
+    (version "13.2.0")
     (source
      (origin
        (method url-fetch)
        (uri (string-append "https://registry.npmjs.org/better-sqlite3"
                            "/-/better-sqlite3-" version ".tgz"))
        (sha256
-        (base32 "1jv8d3apzhby0jz0bnkyg04k2h1zmnspyk7crqxznsd4q4ym3q3p"))))
+        (base32 "02qy68g8c894qjifk3hfvgkypk1zqrrjplkr03pg55ilvy4paj20"))))
     (build-system node-build-system)
     (arguments
      (list
@@ -1867,14 +1867,14 @@ own SQLite build.")
 (define-public node-ubjs-core
   (package
     (name "node-ubjs-core")
-    (version "0.31.0-3")
+    (version "0.31.0-8")
     (source
      (origin
        (method url-fetch)
        (uri (string-append "https://registry.npmjs.org/@ubjs/core" "/-/core-"
                            version ".tgz"))
        (sha256
-        (base32 "0lbiiizbgycm2lbw0iq6vnpl6nh5vkav4m77m1llbixxk039bmvl"))))
+        (base32 "0q73rfd8k0wiqy8c5nngm83jap97kx985yfixnawvsq87msg4zcw"))))
     (build-system node-build-system)
     (arguments
      (list
@@ -1896,14 +1896,14 @@ that @ubjs/node sits on.  Pure JavaScript.")
 (define-public node-ubjs-node
   (package
     (name "node-ubjs-node")
-    (version "0.31.0-3")
+    (version "0.31.0-8")
     (source
      (origin
        (method url-fetch)
        (uri (string-append "https://registry.npmjs.org/@ubjs/node" "/-/node-"
                            version ".tgz"))
        (sha256
-        (base32 "02bsa1cf8dy9vjm8aqwyf9iar3y1r529chr3mbwp5l26zhy8zhg5"))))
+        (base32 "0512cp3rkwwyzymb02038bs7c979r5vlf3rg1mdwrlswm472yhsq"))))
     (build-system node-build-system)
     (arguments
      (list
@@ -1924,14 +1924,14 @@ only the JavaScript runtime ships.")
 (define-public node-trycua-cua-driver
   (package
     (name "node-trycua-cua-driver")
-    (version "0.47.9")
+    (version "0.85.0")
     (source
      (origin
        (method url-fetch)
        (uri (string-append "https://registry.npmjs.org/@trycua/cua-driver"
                            "/-/cua-driver-" version ".tgz"))
        (sha256
-        (base32 "0715sz453ay9a6gsvvswvmsghwaq6pmdw4rdm25sd7ns60bf0v9x"))))
+        (base32 "0fmvrfv4g471nv8s80isbl1212vqcaqbfyxkclmvz6y3jvrjk5zy"))))
     (build-system node-build-system)
     (arguments
      (list
@@ -1950,7 +1950,7 @@ offline.")
     (license license:expat)))
 
 (define %mcode-version
-  "0.8.8")
+  "0.9.2")
 
 ;;; The npm tarball IS the prebuilt artifact (bundled JS + wasm + native
 ;;; helpers); both `mcode' (node-build-system install) and `mcode-bin'
@@ -1960,7 +1960,7 @@ offline.")
     (method url-fetch)
     (uri (string-append "https://registry.npmjs.org/@minimax-ai/code"
                         "/-/code-" %mcode-version ".tgz"))
-    (sha256 (base32 "1p8c5fkcwfy352sx1wfwkq6y2pard48sbsakandaqyijg7340l3g"))))
+    (sha256 (base32 "0dxx9n9l3x0pr0r1irmqrqmx87mfslmyhnx6y383q8rjvbxpskdj"))))
 
 (define-public mcode
   (package
@@ -2226,7 +2226,7 @@ node-esbuild-linux-x64 input.")
     (license license:expat)))
 
 (define %codebuddy-version
-  "2.191.0")
+  "2.191.9")
 
 (define-public codebuddy-code-bin
   (package
@@ -2239,7 +2239,7 @@ node-esbuild-linux-x64 input.")
              "https://registry.npmjs.org/@tencent-ai/codebuddy-code/-/codebuddy-code-"
              %codebuddy-version ".tgz"))
        (sha256
-        (base32 "0v4m7bxd5r2i52a9lkrd4b4xkjisjswfn20yhi68f13jra6hnkaz"))))
+        (base32 "1vax346jhdbqkcnhpi80anxiwn3w4dm1k2i6q1zjsa6hi030bxcs"))))
     ;; copy-build-system, like mcode-bin: the tree is already bundled JS, and
     ;; running npm over it would only add offline optionalDependencies and
     ;; install scripts that a sandbox cannot honour.
@@ -2297,12 +2297,14 @@ exec ~a \"~a/bin/codebuddy\" \"$@\"
                             "codebuddy-lowmem"))))))))
     (inputs (list node node-esbuild))
     (home-page "https://www.npmjs.com/package/@tencent-ai/codebuddy-code")
-    (synopsis "Tencent CodeBuddy Code CLI (prebuilt npm artifact)")
+    (synopsis "Tencent WorkBuddy Code CLI (prebuilt npm artifact)")
     (description
-     "CodeBuddy Code is a terminal coding agent.  This installs the
-official npm release -- bundled JavaScript plus its vendored ripgrep -- without
-running npm: esbuild is symlinked from the store into the app's node_modules
-and the five CLI names start through wrappers around Node.js.")
+     "WorkBuddy Code (formerly CodeBuddy, renamed upstream 2026-12-15
+while the npm artifact keeps the @tencent-ai/codebuddy-code name) is a
+terminal coding agent.  This installs the official npm release -- bundled
+JavaScript plus its vendored ripgrep -- without running npm: esbuild is
+symlinked from the store into the app's node_modules and the five CLI names
+start through wrappers around Node.js.")
     (license license:expat)))
 
 ;;; ---------------------------------------------------------------------------
@@ -2315,7 +2317,7 @@ and the five CLI names start through wrappers around Node.js.")
 ;;; skipped since the plugin loads fine without them.
 ;;; ---------------------------------------------------------------------------
 (define %purple-discord-commit
-  "b1e606e4c187f5aa9d89fd7d70254289a4f7e511")
+  "aac56b94f5cf57fddb1dce463d4c38b649a9ff03")
 
 (define-public purple-discord
   (package
@@ -2323,7 +2325,7 @@ and the five CLI names start through wrappers around Node.js.")
     ;; Upstream declares DISCORD_PLUGIN_VERSION "1.0" in libdiscord.c at the
     ;; commit pinned below; the date suffix is that commit's date, since this
     ;; is a snapshot of a repository that tags nothing.
-    (version "1.0.2026.12.04") ;unstable-2026-12-04
+    (version "1.0.2026.12.24") ;unstable-2026-12-24
     (source
      (origin
        (method url-fetch)
@@ -2331,7 +2333,7 @@ and the five CLI names start through wrappers around Node.js.")
              "https://github.com/EionRobb/purple-discord/archive/"
              %purple-discord-commit ".tar.gz"))
        (sha256
-        (base32 "1r143vkx80hf15fnq5hn90s3spzhkcv37145h9byw2wbqipi91nx"))))
+        (base32 "106rhhjrr2vw8qmq7gmkyjkrbwpxrc4riqsa5cxbnsq4g5grclyr"))))
     (build-system gnu-build-system)
     (supported-systems '("x86_64-linux"))
     (arguments
@@ -2393,12 +2395,12 @@ from source against the store libpurple headers.")
 ;;; real script file and the data file must be installed adjacent.
 
 (define %rdircd-commit
-  "281c93a5f862699dde68060f28979c3e438f0577")
+  "4d61c5b0c5f1772da8b8cbbc23dd1c691310cf81")
 ;; Snapshot version of the commit above: YYYYMMDD of its author date, plus a
 ;; counter for the case where a day carries two bumps.  The previous value
 ;; read 20250913.0 for a commit dated 2026-09-13 -- the year was simply wrong.
 (define %rdircd-version
-  "20261209.0")
+  "20261217.0")
 
 (define-public rdircd
   (package
@@ -2411,7 +2413,7 @@ from source against the store libpurple headers.")
                            "reliable-discord-client-irc-daemon/archive/"
                            %rdircd-commit ".tar.gz"))
        (sha256
-        (base32 "0wnlwv5b8gqzfwg2kyxp15zgl0acqjxpbvkn4lfhcawng4xmj0cx"))))
+        (base32 "0fgkpqhv7wa6lwfxmlkplcyx18930wz7ijdijpk4likv21yprxqy"))))
     (build-system copy-build-system)
     (supported-systems '("x86_64-linux"))
     (arguments
@@ -3028,14 +3030,14 @@ build software, inspect code, and execute workflows.")
 (define-public qoder-desktop-bin
   (package
     (name "qoder-desktop-bin")
-    (version "0.6.8")
+    (version "0.6.12")
     (source
      (origin
        (method url-fetch)
        (uri (string-append "https://download.qoder.com/qoder-app/releases/"
                            version "/Qoder-linux-amd64.deb"))
        (sha256
-        (base32 "137ixmd2f77wrv0wr7zmx1fn2xmm2da8sylrmj9zc363j833y252"))))
+        (base32 "19i21l7syl8pk8wjznmx8hgynr1qxv415mzwrg36rxawc3p02rxp"))))
     (build-system copy-build-system)
     (supported-systems '("x86_64-linux"))
     (arguments
@@ -3305,7 +3307,7 @@ and is not endorsed by Guix upstream.")
 (define-public dsh
   (package
     (name "dsh")
-    (version "0.2.2-rc.5")
+    (version "0.3.0-rc.4")
     (source
      (origin
        (method url-fetch)
@@ -3313,7 +3315,7 @@ and is not endorsed by Guix upstream.")
              "https://registry.npmjs.org/@deepseek-ai/dsh/-/dsh-" version
              ".tgz"))
        (sha256
-        (base32 "0b55024jcqmkl48nyz082gyrjkm4wg86mv0fiqkwsilg8ly5mnk7"))))
+        (base32 "10l3rrd62gg9r2wj2s8qj3n634ywc8wy9nyspw7ssj923921vyxl"))))
     (build-system trivial-build-system)
     (inputs (list bash node procps))
     (native-inputs (append (list (list "tar" tar)
@@ -3444,7 +3446,7 @@ and is not endorsed by Guix upstream.")
 ;;; cua-cursor-theme helper relative to its own executable.
 
 (define %cua-driver-version
-  "0.73.7")
+  "0.85.0")
 
 (define %cua-driver-source
   (origin
@@ -3457,7 +3459,7 @@ and is not endorsed by Guix upstream.")
           "https://github.com/trycua/cua/releases/download/cua-driver-rs-v"
           %cua-driver-version "/cua-driver-rs-" %cua-driver-version
           "-linux-x86_64.tar.gz"))
-    (sha256 (base32 "0d2wscvx1w3b63v4v9k3q2i4pxxbvwi3zy8zcdf329qsxz70l8ww"))))
+    (sha256 (base32 "14qpzycp3k30nf0n9ilrp55qw0nf70fn35fbkcbqs43qq4n47qr8"))))
 
 (define-public cua-driver-bin
   (package
@@ -3546,7 +3548,7 @@ state live in @file{~/.cua-driver}.")
 ;;; reports no avx2 flag in /proc/cpuinfo at all.
 ;;; ---------------------------------------------------------------------------
 (define %cloudflared-version
-  "2026.12.0")
+  "2026.12.2")
 
 (define %cloudflared-source
   (origin
@@ -3554,7 +3556,7 @@ state live in @file{~/.cua-driver}.")
     (uri (string-append
           "https://github.com/cloudflare/cloudflared/releases/download/"
           %cloudflared-version "/cloudflared-linux-amd64"))
-    (sha256 (base32 "1vx3kgxw97clranj2jbch4svlr4kzzldi0yy7d5fx6xcvx03z9sm"))))
+    (sha256 (base32 "1hjivaqxq55ch7lf19k35p8rj2x8lx85x1lrd1d0jg7azpc9d1vm"))))
 
 (define-public cloudflared
   (package
@@ -3644,7 +3646,7 @@ nothing is written at install time.")
 ;;; kernel enables.
 ;;; ---------------------------------------------------------------------------
 (define %kilocode-version
-  "7.8.40")
+  "7.11.3")
 
 (define %kilocode-url
   "https://github.com/Kilo-Org/kilocode/releases/download/v")
@@ -3654,14 +3656,14 @@ nothing is written at install time.")
     (method url-fetch)
     (uri (string-append %kilocode-url %kilocode-version
                         "/kilo-linux-x64.tar.gz"))
-    (sha256 (base32 "1lghkd6sxg8jga4q3cv6v4j55ac71f0s24z651n30mqv5ybxikaw"))))
+    (sha256 (base32 "15sb67wkrv7y9dlbyp9a15jkli9ivkrg3q4s7ygzxkahrv2s46k9"))))
 
 (define kilocode-baseline-source
   (origin
     (method url-fetch)
     (uri (string-append %kilocode-url %kilocode-version
                         "/kilo-linux-x64-baseline.tar.gz"))
-    (sha256 (base32 "0mnniy868g1r8jh6f7hhd2myap2y89dvvjhgrwc9q7wc9mw3k7mr"))))
+    (sha256 (base32 "15zzig3kg2q355kqn9xgjr1psjllbn5vrxxnwb25mhshr2jy2glg"))))
 
 (define-public kilocode-bin
   (package

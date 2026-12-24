@@ -35,7 +35,7 @@
 
 (define %lightpanda-version
   ;; The .deb's binary reports this with `lightpanda version'.
-  "1.0.7")
+  "1.0.10")
 
 (define %lightpanda-source
   (origin
@@ -43,7 +43,7 @@
     (uri (string-append
           "https://github.com/lightpanda-io/browser/releases/download/"
           %lightpanda-version "/lightpanda_" %lightpanda-version "_amd64.deb"))
-    (sha256 (base32 "094lswmssil1yb2yvj9bliy220vz7v51azdhsmk8w2y12lzdvff4"))))
+    (sha256 (base32 "1fbpw74559j1cv8nm69m7n40x9f3xdrywrwh6048zl0d4mapis32"))))
 
 (define-public lightpanda-bin
   (package

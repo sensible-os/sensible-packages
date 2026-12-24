@@ -782,7 +782,7 @@ MCP client at the command directly; authentication reuses @code{gcloud}'s
 ;;; attempt just fails and the packaged pin stands.
 
 (define %google-antigravity-version
-  "1.5.29")
+  "1.6.4")
 
 (define %google-antigravity-source
   (origin
@@ -790,10 +790,10 @@ MCP client at the command directly; authentication reuses @code{gcloud}'s
     ;; Not the auto-updater manifest URL (a moving target and not a
     ;; tarball): the versioned GCS object the manifest resolves to.
     (uri
-     "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.29-4984632496750592/linux-x64/cli_linux_x64.tar.gz")
+     "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.6.4-4620199824064512/linux-x64/cli_linux_x64.tar.gz")
     (file-name (string-append "antigravity-cli-" %google-antigravity-version
                               ".tar.gz"))
-    (sha256 (base32 "0m9m4rdhgc25kk33kml54yw155jniw83v7fajv2dcyn7x0xvayk1"))))
+    (sha256 (base32 "1w3z876kcdhhb84ap6zf6f9az97qmv13242a8yzm16nqzf84q0v7"))))
 
 (define-public google-antigravity
   (package

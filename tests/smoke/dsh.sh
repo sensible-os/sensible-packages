@@ -64,7 +64,7 @@ done
 # chunk next to it (dump-config legitimately has two).
 [ -f "$lib/lib/profile-boot.js" ] ||
   { echo "dynamic import is missing $lib/lib/profile-boot.js" >&2; exit 1; }
-for base in profile-boot dump-config dump-config-schema plugin; do
+for base in profile-boot dump-config plugin; do
   found="$(find "$lib/lib" -maxdepth 1 -name "$base-*.js" -print -quit 2>/dev/null)"
   [ -n "$found" ] ||
     { echo "no $base-*.js chunk under $lib/lib (dynamic import target)" >&2; exit 1; }

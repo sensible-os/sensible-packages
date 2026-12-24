@@ -59,50 +59,50 @@ becomes \"node-modules-img-sharp-linux-x64\"."
    (list "@aws-sdk/client-bedrock-runtime" "3.1127.0"
          "1vdn38cnb7f6ys18l63yk7imhal9q2xs6k25kw5iva77w8b3d66b"
          "node_modules/@aws-sdk/client-bedrock-runtime")
-   (list "@aws-sdk/core" "3.981.4"
-         "1d7khmhnh4yarapaifq9imda8rjzkbcyziv71fdad3lkwqqb147b"
+   (list "@aws-sdk/core" "3.982.2"
+         "0r95vz7126vr1b41f35xwfqdhlln0xz3pxrfmgg9wkwyv42l9dcr"
          "node_modules/@aws-sdk/core")
-   (list "@aws-sdk/credential-provider-env" "3.972.88"
-         "0ck0igqx14gvh3l0zqn3jy3s2lp28zshf89fja112k1q2ig72agk"
+   (list "@aws-sdk/credential-provider-env" "3.972.91"
+         "13v3qsvizh7n7v2rnxjf56h21zk2kkvlns14qn8ilrify551cy1j"
          "node_modules/@aws-sdk/credential-provider-env")
-   (list "@aws-sdk/credential-provider-http" "3.972.91"
-         "0c7kv2r3fz5hl1ag27xcl30mxxs9nhx0ba0fv636rl1fd1zmkf2l"
+   (list "@aws-sdk/credential-provider-http" "3.973.2"
+         "09m55q3x12h0bs8576pk2mbpk7z47x2m97d7zfx3b6vf9kg1m56b"
          "node_modules/@aws-sdk/credential-provider-http")
    (list "@smithy/node-http-handler" "4.14.2"
          "0j0pj28p018pj5f4z9yrbylmdlbw4swnrwszd55ipl19yxw1ryc9"
          "node_modules/@aws-sdk/credential-provider-http/node_modules/@smithy/node-http-handler")
-   (list "@aws-sdk/credential-provider-ini" "3.973.35"
-         "05h2wg7mfk1xhpiw819s0zqd560hnm3604gsqbgqgizj1xybahfm"
+   (list "@aws-sdk/credential-provider-ini" "3.974.2"
+         "0jshhx6dpp4dy7vxc6g2q5b7q9rznzpcgxiwkkyiw4g4niv7dydv"
          "node_modules/@aws-sdk/credential-provider-ini")
-   (list "@aws-sdk/credential-provider-login" "3.972.96"
-         "128v5008ss4krzb8fiz6r0ppcmv9x0l63vqv38xlsq037jafvi9d"
+   (list "@aws-sdk/credential-provider-login" "3.973.2"
+         "1ivs2qd8s2w2mvzs455sgqbwsrsbqg7ba9243b5v8aircfqq5xca"
          "node_modules/@aws-sdk/credential-provider-login")
    (list "@aws-sdk/credential-provider-node" "3.972.82"
          "0310dcd92rkixcq6z7mbva9d4dw0ii9yqvxjzlvxq7inkqhk51rg"
          "node_modules/@aws-sdk/credential-provider-node")
-   (list "@aws-sdk/credential-provider-process" "3.972.88"
-         "0xklkvnhq4hr0zyniy2cyc08akpzs0sgvi12gb7gqcy2qk0vd6zz"
+   (list "@aws-sdk/credential-provider-process" "3.972.91"
+         "08dm6zq98sqnz24b09wdpr51pk7qm467fn8qff0ac1xn5hd99jgq"
          "node_modules/@aws-sdk/credential-provider-process")
-   (list "@aws-sdk/credential-provider-sso" "3.973.32"
-         "1xbv726fs39dw10ylkdclgpk4j4jbd7nrw94pdgh52w52rx3q0i2"
+   (list "@aws-sdk/credential-provider-sso" "3.974.2"
+         "12z50z6rpz508hslvnxmhn457skcq6cifhmhbc4ybpvhw7cwr9j2"
          "node_modules/@aws-sdk/credential-provider-sso")
-   (list "@aws-sdk/token-providers" "3.1188.0"
-         "08d5v5bb6wbm0yfkigrz8qq33kqmgc7lpkmxx22lx3j3fmxjini9"
+   (list "@aws-sdk/token-providers" "3.1197.0"
+         "03fmih5cap1fzvrcmkmimb622qf7s3isyvmyx835k9wchjpkp03j"
          "node_modules/@aws-sdk/credential-provider-sso/node_modules/@aws-sdk/token-providers")
-   (list "@aws-sdk/credential-provider-web-identity" "3.972.94"
-         "1wjam24k0arvasnlp3zn9wjdpylsavsh27j1qzrvdv8lysgqvrhq"
+   (list "@aws-sdk/credential-provider-web-identity" "3.973.2"
+         "0fh6bb5ysp5aicagcph424x42kxndghg4wrjmgnnqxapahl2a4zf"
          "node_modules/@aws-sdk/credential-provider-web-identity")
-   (list "@aws-sdk/eventstream-handler-node" "3.972.44"
-         "00akn13dkdh958x5yz9rjg4gmbrhspa30kfq22iwb8x1jyx9scpc"
+   (list "@aws-sdk/eventstream-handler-node" "3.972.46"
+         "1h6wi9pd51qj5y7f09i06j67s7dkg9jpiq31gbgf146bgh901gad"
          "node_modules/@aws-sdk/eventstream-handler-node")
-   (list "@aws-sdk/middleware-eventstream" "3.972.40"
-         "1zb94nqci2wivzqw4hhgbdnakq5ws222apcq4qpgwv09r1ybbhbq"
+   (list "@aws-sdk/middleware-eventstream" "3.972.42"
+         "0r4h2hf95diiziya8xsklwv5bhx617w2l9k26zwqncbg1059wlzm"
          "node_modules/@aws-sdk/middleware-eventstream")
-   (list "@aws-sdk/middleware-websocket" "3.972.70"
-         "11lxgrk3xx909gi915w4hznb6q7iaj3xb8cz2ph8j2w42yx9xvj2"
+   (list "@aws-sdk/middleware-websocket" "3.972.73"
+         "1hysj3vi1d2h0wa18p8zllj116sn8fsq3bjfnvz7il3c481vjwgq"
          "node_modules/@aws-sdk/middleware-websocket")
-   (list "@aws-sdk/nested-clients" "3.998.7"
-         "0czfsprjcynfnb4c9zkkzl2jnih0lg0cylwnzdz860dq3a8bd80d"
+   (list "@aws-sdk/nested-clients" "3.998.10"
+         "084h7cwi6d9413983lmzmvh9zp0kgf2nmrr73i49m4zsflk37sxw"
          "node_modules/@aws-sdk/nested-clients")
    (list "@smithy/node-http-handler" "4.14.2"
          "0j0pj28p018pj5f4z9yrbylmdlbw4swnrwszd55ipl19yxw1ryc9"
@@ -122,701 +122,857 @@ becomes \"node-modules-img-sharp-linux-x64\"."
    (list "@aws/lambda-invoke-store" "0.3.0"
          "0rxniijkjvx2qpbgd2d2s70j3i70dfqvbgb8jskkqikfy7bq9lcs"
          "node_modules/@aws/lambda-invoke-store")
-   (list "@babel/code-frame" "7.29.17"
-         "1kd5vx5nc3zpwrlfp2jag4ld57nq5dwj4fpl3mrjy1wvqi6zgy1g"
+   (list "@babel/code-frame" "7.29.20"
+         "155psyr7wvcnviibg14xka0ijl0pyr5kjyllcqc0hb6ffpcxidn4"
          "node_modules/@babel/code-frame")
-   (list "@babel/helper-validator-identifier" "7.29.17"
-         "1511hh6g9jzqgwb3qy8f27b1806ja3pipldzsbn9mz3b8cfadyvk"
+   (list "@babel/helper-validator-identifier" "7.29.20"
+         "07lcd66r02ip84jhiix93zhpcgdi534wyl81k649rmdxj0lrnwdh"
          "node_modules/@babel/helper-validator-identifier")
-   (list "@babel/runtime" "7.29.17"
-         "1r1xn870z4vqp3qghqhij6qkkyvrsw19bj6p7rkvvg7bl32bbll3"
+   (list "@babel/runtime" "7.29.20"
+         "1w0vbrx37xp4fpmjf1b88mdvmpxl641mp4296zjk7ry6j775sgc3"
          "node_modules/@babel/runtime")
-   (list "@deepseek-ai/cordis" "4.1.0"
-         "1jiffnkvqw8ilqdf2z8gd72rbq8sdz7jl14rw71m42wvmak9j01v"
+   (list "@deepseek-ai/cordis" "4.2.1"
+         "1v30f382yl5jkpplxdhgf8wd70hwzpgbw396g1xqmiyd9sy8pc25"
          "node_modules/@deepseek-ai/cordis")
-   (list "@deepseek-ai/cordis-plugin-group" "1.1.0"
-         "1l2gx8r3jy0vpb3rh01f1y3ngwjxacl4917d50dy7rq97cyxjqdc"
+   (list "@deepseek-ai/cordis-plugin-group" "1.2.1"
+         "04c844mslx95x3zxsh6vpyy5ypvv79776b04mg1vs9kd0njzgyzc"
          "node_modules/@deepseek-ai/cordis-plugin-group")
-   (list "@deepseek-ai/cordis-plugin-include" "1.1.0"
-         "0jj61cz66h5wd395bqyxaxldb3v1ylg2avnjdgfd19r5v9s6zszy"
+   (list "@deepseek-ai/cordis-plugin-include" "1.2.1"
+         "0dppchlfa7c1h88s12w5kyyn5r4dx2vyddz9fpz1lw26d6qrj2xq"
          "node_modules/@deepseek-ai/cordis-plugin-include")
-   (list "@deepseek-ai/cordis-plugin-loader" "1.1.0"
-         "17wkk74b8fsh7zhc5s7v1lkzqgzgj37wpkc8kawql7inhpy6gd5g"
+   (list "@deepseek-ai/cordis-plugin-loader" "1.2.1"
+         "16da507zp7cc2skzqg12vpis1vl3vazx0qicwp11jp3qjigg9z9j"
          "node_modules/@deepseek-ai/cordis-plugin-loader")
-   (list "@deepseek-ai/cordis-plugin-timer" "1.2.0"
-         "0wm2jmxlbn57kxm36qazfybp0kps4226j1yisspqcmid61bmq3nz"
+   (list "@deepseek-ai/cordis-plugin-timer" "1.3.1"
+         "1bzihwb4qsgrpkplyrryl6v1rlbyzbmivliqmplazma9jxcil70q"
          "node_modules/@deepseek-ai/cordis-plugin-timer")
-   (list "@deepseek-ai/cosmokit" "1.9.0"
-         "07gpgzhij1qq4spjgn3sjrvjb5scny0w6jqhrg3zcvvzphyh89b2"
+   (list "@deepseek-ai/cosmokit" "1.10.1"
+         "0dj6nmi6bvsr8yqyjna6j9ybcmnivyzq63x5i5qcdmlxinr3hycr"
          "node_modules/@deepseek-ai/cosmokit")
-   (list "@deepseek-ai/dsh-acp" "0.2.2-rc.5"
-         "0f6ysg9kmk1iqmfyp349dkyijqh0n3vg2x9jkw8rszyxq97jm437"
+   (list "@deepseek-ai/dsh-acp" "0.3.0-rc.4"
+         "0s8pqsfa4487sf8fdy8945b6s0q8qzpx5vz3r9w8jrrd2d41ymrr"
          "node_modules/@deepseek-ai/dsh-acp")
-   (list "@deepseek-ai/dsh-acp-app" "0.2.2-rc.5"
-         "0n1q9g4mgirp8klayi1wg4fwki7m27qrshfdpkjayqi9g5vga2cx"
+   (list "@deepseek-ai/dsh-acp-app" "0.3.0-rc.4"
+         "0zhgx8z78sc3m5pyki4blrdzwf4mx13gslymqpyxcppbgkn0kk39"
          "node_modules/@deepseek-ai/dsh-acp-app")
-   (list "@deepseek-ai/dsh-action-cards" "0.2.2-rc.5"
-         "15dxhz0i5r2b7asfkngxv7a6lh5m808vsaizc21zjinpry8q5cvi"
+   (list "zod" "4.6.6"
+         "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
+         "node_modules/@deepseek-ai/dsh-acp/node_modules/zod")
+   (list "@deepseek-ai/dsh-action-cards" "0.3.0-rc.4"
+         "1xp2aycl34ikjmmkdc48jqqb2sfjz505mqp8kvb1zgyx8bqyi8fw"
          "node_modules/@deepseek-ai/dsh-action-cards")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-action-cards/node_modules/zod")
-   (list "@deepseek-ai/dsh-agent" "0.2.2-rc.5"
-         "021dsvw10bmigkb82sqi0ph9lrqwawd5g30y38zr4vgadx127vs0"
+   (list "@deepseek-ai/dsh-agent" "0.3.0-rc.4"
+         "18iw0ifxa3akxljxqxqdrlm142a2rrsrrqaw6ajqsf4723s9cz24"
          "node_modules/@deepseek-ai/dsh-agent")
-   (list "@deepseek-ai/dsh-agent-default-model" "0.2.2-rc.5"
-         "031cbbq0m8hfkv2f0zldzwj0yfdpxfzkaagzvn4ibxlz52izz5sl"
+   (list "@deepseek-ai/dsh-agent-default-model" "0.3.0-rc.4"
+         "0ygc8b0dvmmpwc7n90y49v1vxqkz3z8xvdnb7kv7fcq3y68n2bzh"
          "node_modules/@deepseek-ai/dsh-agent-default-model")
-   (list "@deepseek-ai/dsh-agent-instructions" "0.2.2-rc.5"
-         "1i8ns5w729b381xg13lldrnlif0yvgiyxmk4v23hamr20rn37c5d"
+   (list "@deepseek-ai/dsh-agent-instructions" "0.3.0-rc.4"
+         "0s7k4fz2ikvrzxfpna4f1jb8jn1ln6c9jgap91x76yrkpzjf4qj9"
          "node_modules/@deepseek-ai/dsh-agent-instructions")
-   (list "@deepseek-ai/dsh-agent-loop" "0.2.2-rc.5"
-         "0yj5fj0phcnxwj6vxi3blapjj0zhy1mw94pq1q3zn35j8ziz5n7y"
+   (list "zod" "4.6.6"
+         "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
+         "node_modules/@deepseek-ai/dsh-agent-instructions/node_modules/zod")
+   (list "@deepseek-ai/dsh-agent-loop" "0.3.0-rc.4"
+         "07mm0dwvf6s67si2zxh2jg3h295srjvp5rq65cmh327ac5rr960z"
          "node_modules/@deepseek-ai/dsh-agent-loop")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-agent-loop/node_modules/zod")
-   (list "@deepseek-ai/dsh-agent-preset" "0.2.2-rc.5"
-         "03z7hd1clvg7jwwa3nchkdl6k5rpnqd90rw0vwxgs6wy6a3gimwv"
+   (list "@deepseek-ai/dsh-agent-preset" "0.3.0-rc.4"
+         "0za8dh8fknk7f0341fr9989lg31kqlnimsyksjqx6sc54sbdqicl"
          "node_modules/@deepseek-ai/dsh-agent-preset")
-   (list "@deepseek-ai/dsh-agent-preset-registry" "0.2.2-rc.5"
-         "1db869wwfd75a52ihvv0gllgw6747dpla1hmpvdffdchm7sa066x"
+   (list "@deepseek-ai/dsh-agent-preset-registry" "0.3.0-rc.4"
+         "0qh8hxx8n1ac7035iij7dal8gbdprxbm2frazcn7862p7vwvrg09"
          "node_modules/@deepseek-ai/dsh-agent-preset-registry")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-agent-preset-registry/node_modules/zod")
-   (list "@deepseek-ai/dsh-agent-team" "0.2.2-rc.5"
-         "1sqwn077mjr9jkzjg1plikp3ni7mmhng9kc8bv0c8j3c8k14n65p"
+   (list "@deepseek-ai/dsh-agent-team" "0.3.0-rc.4"
+         "0gbk94h3c87kxp739xgk95nyzhh5c1zfv3m0asx756wycy51jr2c"
          "node_modules/@deepseek-ai/dsh-agent-team")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-agent-team/node_modules/zod")
-   (list "@deepseek-ai/dsh-agent-tool-presentation" "0.2.2-rc.5"
-         "15svgxvc2i77wgapr9a95mrwd18r4mji82dqrv2l5873gy9pma2m"
+   (list "@deepseek-ai/dsh-agent-tool-presentation" "0.3.0-rc.4"
+         "13si94rfcjzy5z6wcpniai6009jjd6f9n1j3c4hz9h73ysrfj3ms"
          "node_modules/@deepseek-ai/dsh-agent-tool-presentation")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-agent/node_modules/zod")
-   (list "@deepseek-ai/dsh-anonymous-user-id" "0.2.2-rc.5"
-         "0dlgkqnfqcqa5c2cix96rylxw9z58nc8d6p7zgx36vm5g2pfn889"
+   (list "@deepseek-ai/dsh-anonymous-user-id" "0.3.0-rc.4"
+         "0pf08aswplf8caiygbcr4jm6n40asfxrss26vic0ahmmfzy56xdn"
          "node_modules/@deepseek-ai/dsh-anonymous-user-id")
-   (list "@deepseek-ai/dsh-api-gateway" "0.2.2-rc.5"
-         "1zy4r08s1bdppscylbrn9l5s859iwxj42xjhp1yv1ryak2dfapq6"
+   (list "@deepseek-ai/dsh-api-gateway" "0.3.0-rc.4"
+         "1xvja1jm77lakaqzs96hkf161nywwhcgp7cxj0l5iszhiflkwrcz"
          "node_modules/@deepseek-ai/dsh-api-gateway")
-   (list "@deepseek-ai/dsh-api-job-controller" "0.2.2-rc.5"
-         "004blc49akb3ra0jf47why06hr6frw1l074xp2f72x6flkw0ahq1"
+   (list "@deepseek-ai/dsh-api-job-controller" "0.3.0-rc.4"
+         "0ilcgi5lvzcssgzb97rrymf68pd57l1s5nv52l32k0nwjgd38mph"
          "node_modules/@deepseek-ai/dsh-api-job-controller")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-api-job-controller/node_modules/zod")
-   (list "@deepseek-ai/dsh-api-remote-access" "0.2.2-rc.5"
-         "0m4nkg52k1imxmzh7jcivlrqa45cgbgnjr3ifw2qslvdy61hq064"
+   (list "@deepseek-ai/dsh-api-remote-access" "0.3.0-rc.4"
+         "1cy2i86g2dwxrf1jjbd1wmvw4s5jfr2rpq0fqgdswliyv4kcrfg9"
          "node_modules/@deepseek-ai/dsh-api-remote-access")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-api-remote-access/node_modules/zod")
-   (list "@deepseek-ai/dsh-api-remotes" "0.2.2-rc.5"
-         "1sb885cpx3r537bln2ihaffimx8d1g593vjg757ajzgg62wy0abh"
+   (list "@deepseek-ai/dsh-api-remotes" "0.3.0-rc.4"
+         "0gvx7rdrcas0pj3qjpw56w0485ycwm7zxkb2w89ibrr42hjrfrbh"
          "node_modules/@deepseek-ai/dsh-api-remotes")
-   (list "@deepseek-ai/dsh-api-session-controller" "0.2.2-rc.5"
-         "1ax8hr4ljq78mq2p0i9c5n1qkxav7x88n21qs8hk23m2d9kg04f7"
+   (list "@deepseek-ai/dsh-api-session-controller" "0.3.0-rc.4"
+         "1yyb21z8crvz4iqs8va1dam4p9c40928a8ii3h48rardpqvlsqj5"
          "node_modules/@deepseek-ai/dsh-api-session-controller")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-api-session-controller/node_modules/zod")
-   (list "@deepseek-ai/dsh-api-settings-controller" "0.2.2-rc.5"
-         "0317qa97rgfgchin188xffyvyrv85dqhml910vr9f68cvf38vs49"
+   (list "@deepseek-ai/dsh-api-settings-controller" "0.3.0-rc.4"
+         "0y35k1lnq53gs7lb807awam4das2xizx0gzbnyfdx8vfryr6jnjf"
          "node_modules/@deepseek-ai/dsh-api-settings-controller")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-api-settings-controller/node_modules/zod")
-   (list "@deepseek-ai/dsh-api-terminal-controller" "0.2.2-rc.5"
-         "0pwj68jwx1gdvj8ymamscy9zmqznxrp4cwdf30414ppa6790sz2a"
+   (list "@deepseek-ai/dsh-api-terminal-controller" "0.3.0-rc.4"
+         "0w24qi6i7yz3v2vc1dy6qakvqi5i5baca1pqvmbwl97cm2f22png"
          "node_modules/@deepseek-ai/dsh-api-terminal-controller")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-api-terminal-controller/node_modules/zod")
-   (list "@deepseek-ai/dsh-api-workspace-controller" "0.2.2-rc.5"
-         "1cqjn99i3hws8v9zlzd1lw4qj57zlbdk6wzlj2vibq8si5n9i9iy"
+   (list "@deepseek-ai/dsh-api-workspace-controller" "0.3.0-rc.4"
+         "19hzwqj1hqfdf688vgz0hhhkk18ij96k16sfss6g9x47qdyn272s"
          "node_modules/@deepseek-ai/dsh-api-workspace-controller")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-api-workspace-controller/node_modules/zod")
-   (list "@deepseek-ai/dsh-api-workspace-files" "0.2.2-rc.5"
-         "1ywc39wq0aqiwrn9bmp3mlqxgcyryychwr6lxa5dndipgm0gs9i2"
+   (list "@deepseek-ai/dsh-api-workspace-files" "0.3.0-rc.4"
+         "0m9rfcxprfas7wkzqgf56s36mjcpcfi285kqrjw4gsp5vfkr2p60"
          "node_modules/@deepseek-ai/dsh-api-workspace-files")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-api-workspace-files/node_modules/zod")
-   (list "@deepseek-ai/dsh-app-boot" "0.2.2-rc.5"
-         "14z689xjk618w4j0yg3r2qcphnvrvnhpjw3v251m2rpf2c0xasf8"
+   (list "@deepseek-ai/dsh-app-boot" "0.3.0-rc.4"
+         "1w106bd4kcss2brp35pa1v5qd3w2l87y5glqfgxslc2gwrkvh807"
          "node_modules/@deepseek-ai/dsh-app-boot")
-   (list "@deepseek-ai/dsh-atomic-write" "0.2.2-rc.5"
-         "0400la4x4fmpqg2cl9lws5yc6yvp28mhj29184hja9zvpwywx9yr"
+   (list "@deepseek-ai/dsh-app-cast" "0.3.0-rc.4"
+         "01232k0nvwfw491ld0345cpvdw3iqsmvy2rvw19kqa2dk94mwxk7"
+         "node_modules/@deepseek-ai/dsh-app-cast")
+   (list "zod" "4.6.6"
+         "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
+         "node_modules/@deepseek-ai/dsh-app-cast/node_modules/zod")
+   (list "@deepseek-ai/dsh-atomic-write" "0.3.0-rc.4"
+         "1dv118jadbb80wqklr1vkj306x68ij9ginywf4hcvrgfir5a2jhv"
          "node_modules/@deepseek-ai/dsh-atomic-write")
-   (list "@deepseek-ai/dsh-attachment" "0.2.2-rc.5"
-         "1yrjnpm1bxikvk2wdj9np2qxkcj7dn422av0864qrwjl87m980qr"
+   (list "@deepseek-ai/dsh-attachment" "0.3.0-rc.4"
+         "1rzd47zhwixbi2f3qjm9h0d2gzf6d614dlxdwjizlm0q6208qx1w"
          "node_modules/@deepseek-ai/dsh-attachment")
-   (list "@deepseek-ai/dsh-attachment-local" "0.2.2-rc.5"
-         "02naa693b1lw7g6wkylmfnbzgb8hsyy4xqsxljrhk35xrf2g0az4"
+   (list "@deepseek-ai/dsh-attachment-local" "0.3.0-rc.4"
+         "0phbcsql110aqb85ksr3yzbpbsvwn5rzfyxpvkvf71bf0n9g79jw"
          "node_modules/@deepseek-ai/dsh-attachment-local")
-   (list "@deepseek-ai/dsh-authorization" "0.2.2-rc.5"
-         "17d05ahv2gk0islbql0pw2yjjjsk97yci3yqi1hs37xi5zqhax6p"
+   (list "@deepseek-ai/dsh-authorization" "0.3.0-rc.4"
+         "1y9wnxbrxkcvjfsfk4bq51z5wxblh3yf02zc2qr49hmrdkdncbih"
          "node_modules/@deepseek-ai/dsh-authorization")
-   (list "@deepseek-ai/dsh-base" "0.2.2-rc.5"
-         "19zvk7v0k75m1lqnzxwwmqy9ril8k3c8rhfc0m8vj0gnr84rjbsn"
+   (list "@deepseek-ai/dsh-base" "0.3.0-rc.4"
+         "1dy90lwdvr514mlr4sz8r1238s7kk9n3nh15r3rpnsq4psc7fvwv"
          "node_modules/@deepseek-ai/dsh-base")
-   (list "@deepseek-ai/dsh-bash-local" "0.2.2-rc.5"
-         "0vgfgqbxla9qh8nwz4qs2g2r7z3s0xzndbi00h6ndr57yr1qnaaf"
+   (list "@deepseek-ai/dsh-bash-local" "0.3.0-rc.4"
+         "05h6z0lq6104p72hi1xajgqr0i6pjjscsygh832k0xl6rkr55xlg"
          "node_modules/@deepseek-ai/dsh-bash-local")
-   (list "@deepseek-ai/dsh-bash-sandbox" "0.2.2-rc.5"
-         "1f3lyv31dv5aj9ky2gzy3wycc84yma7vwrqnmm7sadl043y1639q"
+   (list "@deepseek-ai/dsh-bash-sandbox" "0.3.0-rc.4"
+         "121nlllis652qvr7yrwlkd29mzkpms166fi1k4q7f58m1638j36h"
          "node_modules/@deepseek-ai/dsh-bash-sandbox")
-   (list "@deepseek-ai/dsh-brand" "0.2.2-rc.5"
-         "0rva95anjwwqfascx2gwq5x5f1r5mvgdkk0669h13dbhzdyqy5c0"
+   (list "@deepseek-ai/dsh-brand" "0.3.0-rc.4"
+         "00wqjydx7lzhj0rk2clpxjwl69wg8jfqqg0fnxzbizijyf250nxk"
          "node_modules/@deepseek-ai/dsh-brand")
-   (list "@deepseek-ai/dsh-chunked-list" "0.2.2-rc.5"
-         "0w7xbgi50cg1krr92y8vfhwv8y1xn3m35b1pb96qs5xjrknfx9rn"
+   (list "@deepseek-ai/dsh-chunked-list" "0.3.0-rc.4"
+         "01pwiisg2ngxgka9i4fmn8qf590ddqx2qxizwrqw2f2gh0dfcnwk"
          "node_modules/@deepseek-ai/dsh-chunked-list")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-chunked-list/node_modules/zod")
-   (list "@deepseek-ai/dsh-client-connection" "0.2.2-rc.5"
-         "1smgi7bd8ny03fgqdj01vazqb3zbpsczabga14xbf69qz84x2gzc"
+   (list "@deepseek-ai/dsh-cli-account" "0.3.0-rc.4"
+         "0rg5j7l4mjqw0m9fbw93bzl35hxn9waw71yk43r8nzvv4p7iw4l5"
+         "node_modules/@deepseek-ai/dsh-cli-account")
+   (list "@deepseek-ai/dsh-client-connection" "0.3.0-rc.4"
+         "0n1vl2dj947shbn0ijp5x57g02i671gn8r8qc8wcsxjzqhwb2kic"
          "node_modules/@deepseek-ai/dsh-client-connection")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-client-connection/node_modules/zod")
-   (list "@deepseek-ai/dsh-client-file-upload" "0.2.2-rc.5"
-         "014xbmh1cprqvajiwr3dqarb7nzb1wfpw925g3xslbbh06dj178y"
+   (list "@deepseek-ai/dsh-client-file-upload" "0.3.0-rc.4"
+         "10hm3s95cc3fdb8c1iin3ai8fv8f8jk87xjf5z471mql9w50knxq"
          "node_modules/@deepseek-ai/dsh-client-file-upload")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-client-file-upload/node_modules/zod")
-   (list "@deepseek-ai/dsh-client-hmr" "0.2.2-rc.5"
-         "1b3r6ba67vrxh7jfdqdj1lgjj9bwjk3d9jykb2b34asyimv2v88v"
+   (list "@deepseek-ai/dsh-client-hmr" "0.3.0-rc.4"
+         "0hmlzsfl10f6b55flz4ippx3kifiiw5h2c2v98y7idy82r5s2a1r"
          "node_modules/@deepseek-ai/dsh-client-hmr")
-   (list "@deepseek-ai/dsh-client-locale" "0.2.2-rc.5"
-         "1wkciqqxs19v7x7hw0hd52xaidbprvq7jbk1x00rrls16zf121fj"
+   (list "zod" "4.6.6"
+         "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
+         "node_modules/@deepseek-ai/dsh-client-hmr/node_modules/zod")
+   (list "@deepseek-ai/dsh-client-locale" "0.3.0-rc.4"
+         "0bazqjsf0hfghb3ds70a1j9856j7fjp0njlbglhrjfxxcmrqwc06"
          "node_modules/@deepseek-ai/dsh-client-locale")
-   (list "@deepseek-ai/dsh-client-modules" "0.2.2-rc.5"
-         "1qdqqdp29biby9q8c9q6dnxff2d2lnqaiy9wzfqvgcpikrg875yj"
+   (list "@deepseek-ai/dsh-client-modules" "0.3.0-rc.4"
+         "1s1spr6kggyfvz72d101scasybl2jrml5qlrjac2fp3ylkr9ydiw"
          "node_modules/@deepseek-ai/dsh-client-modules")
-   (list "@deepseek-ai/dsh-client-product-analytics" "0.2.2-rc.5"
-         "1gqnyxyqnl0hrh7wpc5s5c4hqxf4v29kv8sy1gn4iyjpsx61z986"
+   (list "@deepseek-ai/dsh-client-product-analytics" "0.3.0-rc.4"
+         "1gn3frjwfy4k9abh0zr13p3rkqrh8sm7nxp7cafiqnghxmvb375g"
          "node_modules/@deepseek-ai/dsh-client-product-analytics")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-client-product-analytics/node_modules/zod")
-   (list "@deepseek-ai/dsh-client-resources" "0.2.2-rc.5"
-         "15gpf2fx2f3jrwr28zv3didnpi5k87s1v6k4v562mb25qxjsivrl"
+   (list "@deepseek-ai/dsh-client-remote-connection" "0.3.0-rc.4"
+         "0rs23flcfhfvq4724k1fvcxwdbyfyv0fwx2vbmn3cb9cxjha4mq6"
+         "node_modules/@deepseek-ai/dsh-client-remote-connection")
+   (list "zod" "4.6.6"
+         "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
+         "node_modules/@deepseek-ai/dsh-client-remote-connection/node_modules/zod")
+   (list "@deepseek-ai/dsh-client-resources" "0.3.0-rc.4"
+         "1hxi251h8wfa11liwiqqrd7r4dyz016r7ibjc5smp8404f9zalbv"
          "node_modules/@deepseek-ai/dsh-client-resources")
-   (list "@deepseek-ai/dsh-client-shortcuts" "0.2.2-rc.5"
-         "0v6swzzj190dn20b6cpkvx91fxqf63r1k5da25jalxah90znc6zz"
+   (list "@deepseek-ai/dsh-client-script-realm" "0.3.0-rc.4"
+         "0f2qq96zi2jh691alsskfrwidlmw2r1wsvwph2ynlkqf0mfrl173"
+         "node_modules/@deepseek-ai/dsh-client-script-realm")
+   (list "@deepseek-ai/dsh-client-script-realm-iframe" "0.3.0-rc.4"
+         "16cpgh86i8yvv18fx9wdq0bwn1m5lmzf59kpv8x8zk1skcj83g16"
+         "node_modules/@deepseek-ai/dsh-client-script-realm-iframe")
+   (list "@deepseek-ai/dsh-client-shortcuts" "0.3.0-rc.4"
+         "1dbm9in43kvnvc8vgybcyfi3wcjnkglswashczm3gk97fnl5wagw"
          "node_modules/@deepseek-ai/dsh-client-shortcuts")
-   (list "@deepseek-ai/dsh-client-ui-account-notifications" "0.2.2-rc.5"
-         "1yx8sf4a6ljy88cygb719wvd71i0d620bagq49imz8mky911ifys"
+   (list "@deepseek-ai/dsh-client-ui-account-notifications" "0.3.0-rc.4"
+         "1fm7k9ra8zfzccd0410v91g8ak1hpsy8md5f90q2rkhgd29va69g"
          "node_modules/@deepseek-ai/dsh-client-ui-account-notifications")
-   (list "@deepseek-ai/dsh-client-ui-action-cards" "0.2.2-rc.5"
-         "0dn9dah1qmxv8sh1n20g7w174j5bd5wfmq96ikxrkh6r30s850l8"
+   (list "@deepseek-ai/dsh-client-ui-action-cards" "0.3.0-rc.4"
+         "0wvrndxpfjrc1x95i49b6w66qxp0q77w3d4imcinsfmkmal1ci3g"
          "node_modules/@deepseek-ai/dsh-client-ui-action-cards")
-   (list "@deepseek-ai/dsh-client-ui-agent-preset" "0.2.2-rc.5"
-         "0v9xm1mm6rh6zc9zd7hplgrmwlvhwyqkjdv716z64i36kni3j8ik"
+   (list "@deepseek-ai/dsh-client-ui-agent-preset" "0.3.0-rc.4"
+         "1avhbfywrg0gqx5akxidfnbjhyp06lsby8nsghrzdyj2pmvgyw0k"
          "node_modules/@deepseek-ai/dsh-client-ui-agent-preset")
-   (list "@deepseek-ai/dsh-client-ui-agent-team" "0.2.2-rc.5"
-         "1fc4s3bqicyj6py3is1z59zh5dvy4qgpv3cvprzjmy25bgff5rin"
+   (list "@deepseek-ai/dsh-client-ui-agent-team" "0.3.0-rc.4"
+         "0s86w91crwzqirri3868qd5vvp1bpgyxjrznqvngdh8j9gagfhca"
          "node_modules/@deepseek-ai/dsh-client-ui-agent-team")
-   (list "@deepseek-ai/dsh-client-ui-approval" "0.2.2-rc.5"
-         "024k94jfdxdbx764nay2zn5q57zx0v28qr7f32dcq1zhf5wm9876"
+   (list "@deepseek-ai/dsh-client-ui-approval" "0.3.0-rc.4"
+         "09fskyc18cvjd41p536rx88ay8dxbj2zk6chyfbypgni8lvkw7bb"
          "node_modules/@deepseek-ai/dsh-client-ui-approval")
-   (list "@deepseek-ai/dsh-client-ui-attachment" "0.2.2-rc.5"
-         "06x8gfln4jxdd98ljyxgg8s33fgqja1clqd7i60lam4v5ygr4p5z"
+   (list "@deepseek-ai/dsh-client-ui-attachment" "0.3.0-rc.4"
+         "1jhrz26q7k27g2chs40s3n1hdc4byy6102pmd99s2ad0jmsaz3d6"
          "node_modules/@deepseek-ai/dsh-client-ui-attachment")
-   (list "@deepseek-ai/dsh-client-ui-brand-official" "0.2.2-rc.5"
-         "185z6dm7wgar76s17ccw4i60j7a9abvq1jxyv25ch2862961vdmj"
+   (list "@deepseek-ai/dsh-client-ui-brand-official" "0.3.0-rc.4"
+         "0wdqc0lj1wb3w8xjvxi6naphfxahnbxslpr2g9w1pwn6d945xr1l"
          "node_modules/@deepseek-ai/dsh-client-ui-brand-official")
-   (list "@deepseek-ai/dsh-client-ui-chat" "0.2.2-rc.5"
-         "1h0hl322xzb1b3gwgkycilvz9vznhln6pga38fxnmwx9810dyzm6"
+   (list "@deepseek-ai/dsh-client-ui-chat" "0.3.0-rc.4"
+         "0g9jmb95zbk8f773gsg9rayfqyy3czwjm7avr9j1qdakga3nvq0n"
          "node_modules/@deepseek-ai/dsh-client-ui-chat")
-   (list "@deepseek-ai/dsh-client-ui-commands" "0.2.2-rc.5"
-         "1crrbzyqx56d3h0adjxvxj33gp79mwhrs7v1az8sqhxlvaq9wzxb"
+   (list "@deepseek-ai/dsh-client-ui-commands" "0.3.0-rc.4"
+         "0cjqjczip29vvdw9ly51ki93bhrh7fya96c4dk4rijl4cgi69zmn"
          "node_modules/@deepseek-ai/dsh-client-ui-commands")
-   (list "@deepseek-ai/dsh-client-ui-context-menu" "0.2.2-rc.5"
-         "0fp7ma5fkbjyx39yg2d5zk0rbx7khk86ax094xz8min3idaipy5y"
+   (list "@deepseek-ai/dsh-client-ui-connector-account" "0.3.0-rc.4"
+         "1x9akz93zbf431vswvsjf1a224rz7rmmyrdmr897rbaqpdq8d90x"
+         "node_modules/@deepseek-ai/dsh-client-ui-connector-account")
+   (list "zod" "4.6.6"
+         "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
+         "node_modules/@deepseek-ai/dsh-client-ui-connector-account/node_modules/zod")
+   (list "@deepseek-ai/dsh-client-ui-connectors" "0.3.0-rc.4"
+         "16hi0dabhkl4j03z2w0rq701czl5r8ma9s3ml18jyz6lqgk9xbxb"
+         "node_modules/@deepseek-ai/dsh-client-ui-connectors")
+   (list "zod" "4.6.6"
+         "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
+         "node_modules/@deepseek-ai/dsh-client-ui-connectors/node_modules/zod")
+   (list "@deepseek-ai/dsh-client-ui-context-menu" "0.3.0-rc.4"
+         "1rrnqy5dfd678m07c7y80a6p0kpbwrxn3pjchp56vbli5awja5vz"
          "node_modules/@deepseek-ai/dsh-client-ui-context-menu")
-   (list "@deepseek-ai/dsh-client-ui-conversation" "0.2.2-rc.5"
-         "0m4y8z0fckgwdypb1pipsibr0z98j1zirv3g7k1cahch44yci4qq"
+   (list "@deepseek-ai/dsh-client-ui-conversation" "0.3.0-rc.4"
+         "04anisq7slrgxrdwvg8kxfmcn3x2z6i2m51lndjw2rmcz9mgpzhj"
          "node_modules/@deepseek-ai/dsh-client-ui-conversation")
-   (list "@deepseek-ai/dsh-client-ui-cordis" "0.2.2-rc.5"
-         "1pzddgxpydmi8rig8cl53vlb2dkd0rjblrqxwqlgc98kzcy85k9k"
+   (list "@deepseek-ai/dsh-client-ui-cordis" "0.3.0-rc.4"
+         "19kw3byb50jzdbh7p3x6q5yl81w57rbwnw72p1v6fg3f5jfj6ffn"
          "node_modules/@deepseek-ai/dsh-client-ui-cordis")
-   (list "@deepseek-ai/dsh-client-ui-creation-recommendations" "0.2.2-rc.5"
-         "1rqnbj5zkq8xams1ym16nx0l83g48si0wsj3xsmx32fzmh63as52"
+   (list "@deepseek-ai/dsh-client-ui-creation-recommendations" "0.3.0-rc.4"
+         "12mk1lw88ws7yvyvwgmizmrwm7ld31im8cywzk5m79jvzrcqzm46"
          "node_modules/@deepseek-ai/dsh-client-ui-creation-recommendations")
-   (list "@deepseek-ai/dsh-client-ui-deliverables" "0.2.2-rc.5"
-         "1amkv3qfvwv202dj1cw1wpnf223qsrv8ialmh87abn716xb8m8pa"
+   (list "@deepseek-ai/dsh-client-ui-deliverables" "0.3.0-rc.4"
+         "0l3irssrk8s8mdqacamrl3x1wdf7dyp1an008vpwci7rqq4yf9gv"
          "node_modules/@deepseek-ai/dsh-client-ui-deliverables")
-   (list "@deepseek-ai/dsh-client-ui-directory-picker-browse" "0.2.2-rc.5"
-         "0gsvm2dsbp3afjgmymfnsl4kfs978mlbdi3l46900bgv6srb2nzl"
+   (list "@deepseek-ai/dsh-client-ui-device-info" "0.3.0-rc.4"
+         "00pdlykmr142gifmgf9jsjcr8g60fqwkx3a8yg8nzyiysllyd6y6"
+         "node_modules/@deepseek-ai/dsh-client-ui-device-info")
+   (list "@deepseek-ai/dsh-client-ui-directory-picker-browse" "0.3.0-rc.4"
+         "1mcq0v0h07dw7xf852z6bd9vcf363xlkmqrjwc4n33isqp4qjnw1"
          "node_modules/@deepseek-ai/dsh-client-ui-directory-picker-browse")
-   (list "@deepseek-ai/dsh-client-ui-directory-picker-native" "0.2.2-rc.5"
-         "1yv1alb86lx9vf3xqvslh0xcjr905il7cyjk3psnlh6jjs5l2l9n"
+   (list "@deepseek-ai/dsh-client-ui-directory-picker-native" "0.3.0-rc.4"
+         "0ys760w9y7rr4qf3li8ivflzldrw9hncz7wp1c5kjqpbv7sp9pzl"
          "node_modules/@deepseek-ai/dsh-client-ui-directory-picker-native")
-   (list "@deepseek-ai/dsh-client-ui-entry-customization" "0.2.2-rc.5"
-         "0n22dg71k31anwb1x6bhk95z4dyfnh83g5r9dz2nh79l2p9jciw9"
+   (list "@deepseek-ai/dsh-client-ui-dockkit" "0.3.0-rc.4"
+         "02zgw6k68hvwncr2m7vs5gx6n0pbn1rvd897zvg0sq9f00xnc974"
+         "node_modules/@deepseek-ai/dsh-client-ui-dockkit")
+   (list "@deepseek-ai/dsh-client-ui-entry-customization" "0.3.0-rc.4"
+         "0xvvlgxgfrckq0d9c1aig2rxgs9izcxx7nmmgdbq1pgnvpdl6lci"
          "node_modules/@deepseek-ai/dsh-client-ui-entry-customization")
-   (list "@deepseek-ai/dsh-client-ui-file-actions" "0.2.2-rc.5"
-         "0d87xiwb7l6vq761zric55i13b1vbc4v2azcdy0wrzgwz21aaimz"
+   (list "@deepseek-ai/dsh-client-ui-exec-host" "0.3.0-rc.4"
+         "1h1qrnai6kgd1m9xk47lc02a1s8sf43848rwj776s3zraz1cgfjc"
+         "node_modules/@deepseek-ai/dsh-client-ui-exec-host")
+   (list "zod" "4.6.6"
+         "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
+         "node_modules/@deepseek-ai/dsh-client-ui-exec-host/node_modules/zod")
+   (list "@deepseek-ai/dsh-client-ui-file-actions" "0.3.0-rc.4"
+         "0m68dm7sw058bf3kjpmk6pbppcn5s2nvp9jccix9avq5684pqf2z"
          "node_modules/@deepseek-ai/dsh-client-ui-file-actions")
-   (list "@deepseek-ai/dsh-client-ui-file-drag" "0.2.2-rc.5"
-         "0cp151czla862zm577v3fy5m423iq85wz09cvkf7fwm727hfzlgl"
+   (list "@deepseek-ai/dsh-client-ui-file-drag" "0.3.0-rc.4"
+         "0b7d3v26fmxjjdy3ym29yh4b5m5f6fs2bim6g1hv6whf9j97fvw6"
          "node_modules/@deepseek-ai/dsh-client-ui-file-drag")
-   (list "@deepseek-ai/dsh-client-ui-goal" "0.2.2-rc.5"
-         "0m4b9m40y951f0gcfgjdqd8613xf95wf8vbyazly9fzm56ln4wp4"
+   (list "@deepseek-ai/dsh-client-ui-goal" "0.3.0-rc.4"
+         "09bkh92w5f0qn9acalnzl116qb7azlj5wx6pwsj10l48r1kns2q3"
          "node_modules/@deepseek-ai/dsh-client-ui-goal")
-   (list "@deepseek-ai/dsh-client-ui-input-trigger" "0.2.2-rc.5"
-         "0rl701lmcylx3m0mnzf3cvsxaic153rx403ynfr7zh5abvj69nlw"
+   (list "@deepseek-ai/dsh-client-ui-input-trigger" "0.3.0-rc.4"
+         "1kkaxdd4nhlmgpyj73j5kw2qx45g589p54wn0dim8j5xrl63z6k4"
          "node_modules/@deepseek-ai/dsh-client-ui-input-trigger")
-   (list "@deepseek-ai/dsh-client-ui-jobs" "0.2.2-rc.5"
-         "0qwrxg1ckqxf5ba5g5p1kmhiv2r22lilcy00qxv3k0s6z8vcqbij"
+   (list "@deepseek-ai/dsh-client-ui-jobs" "0.3.0-rc.4"
+         "0m9xx1wclflacwcb7bx40qxi6bcp77nix01wji7ks72qhdipan02"
          "node_modules/@deepseek-ai/dsh-client-ui-jobs")
-   (list "@deepseek-ai/dsh-client-ui-layout" "0.2.2-rc.5"
-         "16cdgj56ziypkf8im1kddcc8dsllb77d8kfpp9jyphm0v50r654q"
+   (list "@deepseek-ai/dsh-client-ui-layout" "0.3.0-rc.4"
+         "150pc2x1jbr6jk0ldy60pc15gwc0zk38sddz7z9s2ix753zp7xc2"
          "node_modules/@deepseek-ai/dsh-client-ui-layout")
-   (list "@deepseek-ai/dsh-client-ui-message-feedback" "0.2.2-rc.5"
-         "07xr14xiavcmqv50l7nbal5hchnff9w4fj3qg9jv1hyqxhj8fa9m"
+   (list "@deepseek-ai/dsh-client-ui-message-feedback" "0.3.0-rc.4"
+         "11nmwrf9imdqdzmdcb61zcsa6ingmfdmhal85zdgc6hhmcgjlfcr"
          "node_modules/@deepseek-ai/dsh-client-ui-message-feedback")
-   (list "@deepseek-ai/dsh-client-ui-model-selection" "0.2.2-rc.5"
-         "1p873lfljqlvbfid654qm3kb61n1jl8wm6z3z7p64xw39iaiij58"
+   (list "@deepseek-ai/dsh-client-ui-model-selection" "0.3.0-rc.4"
+         "1378a5d2kmllhkpbh4q0qiwr888nrwj0rm0jh5p69m4lg459kc52"
          "node_modules/@deepseek-ai/dsh-client-ui-model-selection")
-   (list "@deepseek-ai/dsh-client-ui-open-in-app" "0.2.2-rc.5"
-         "0k9hs6931173vcl70kb871vavijd179y89q9xr76ci0vplkbc87i"
+   (list "@deepseek-ai/dsh-client-ui-office-frame-forwarding" "0.3.0-rc.4"
+         "1cr6sp3rql91iyzflk57l0l2vlr4n963wbkjnq8p5sj6a09dpdf0"
+         "node_modules/@deepseek-ai/dsh-client-ui-office-frame-forwarding")
+   (list "zod" "4.6.6"
+         "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
+         "node_modules/@deepseek-ai/dsh-client-ui-office-frame-forwarding/node_modules/zod")
+   (list "@deepseek-ai/dsh-client-ui-open-in-app" "0.3.0-rc.4"
+         "0zq3x4jl8d8d7kdjs9lx31lj4aw55qcq6r2nr15h05rchazyw8w8"
          "node_modules/@deepseek-ai/dsh-client-ui-open-in-app")
-   (list "@deepseek-ai/dsh-client-ui-permission-presets" "0.2.2-rc.5"
-         "07r7nl9jiydmmpwbpyn3l78d58clq7rgi903ijwq4wgvg8b824dm"
+   (list "@deepseek-ai/dsh-client-ui-permission-presets" "0.3.0-rc.4"
+         "1v4fh5gjyalm23bpd0pjq1952n4pcx1d68xfi9a13dpwmzzib3ya"
          "node_modules/@deepseek-ai/dsh-client-ui-permission-presets")
-   (list "@deepseek-ai/dsh-client-ui-plan" "0.2.2-rc.5"
-         "0fb3wiy21gimb24zb9qn7g79pyhmdcxnk1v1jy5b88b4x7zcxawj"
+   (list "@deepseek-ai/dsh-client-ui-plan" "0.3.0-rc.4"
+         "1mj0gjnjqaj9vwpyl2iz408dh1vx895ns8yjzq7xqjs60vc0c33q"
          "node_modules/@deepseek-ai/dsh-client-ui-plan")
-   (list "@deepseek-ai/dsh-client-ui-plugin-manager" "0.2.2-rc.5"
-         "0glv4vvshvvzlhkqrcqrzk1clwjkdzbvsqvda69i8fdy2d15gxy3"
+   (list "@deepseek-ai/dsh-client-ui-plugin-manager" "0.3.0-rc.4"
+         "0qzw2dvq3yrmjgc03hdpf2fh6psna37l0f5v7aicx4yzmjbm9v5x"
          "node_modules/@deepseek-ai/dsh-client-ui-plugin-manager")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-client-ui-plugin-manager/node_modules/zod")
-   (list "@deepseek-ai/dsh-client-ui-plugin-market" "0.2.2-rc.5"
-         "1yzjc8pvdanhq8mg2i0wr8c446qi7fld6z6jqa4rnxwb9rydgpcy"
+   (list "@deepseek-ai/dsh-client-ui-plugin-market" "0.3.0-rc.4"
+         "12gp6n59wdnp2ffkpx76hgmx05d3xfv3r2nx7h9rw73wsbs7wpd7"
          "node_modules/@deepseek-ai/dsh-client-ui-plugin-market")
-   (list "@deepseek-ai/dsh-client-ui-plugin-recommendations" "0.2.2-rc.5"
-         "0mgy68s1a2b4wy32s1idniscwnqv5mx4lfggz7rdqv6al48spyiv"
+   (list "@deepseek-ai/dsh-client-ui-plugin-recommendations" "0.3.0-rc.4"
+         "0mscgpdfa00nhslpsgcs0y0fs8q29r7zlm4r1h29mfbismqqvniz"
          "node_modules/@deepseek-ai/dsh-client-ui-plugin-recommendations")
-   (list "@deepseek-ai/dsh-client-ui-reference" "0.2.2-rc.5"
-         "16jw7429anx1vf95pq9p3zjpypfk7ih6zqrf6hnihga5vxkij27b"
+   (list "@deepseek-ai/dsh-client-ui-primitives" "0.3.0-rc.4"
+         "0a5zs7q84d07d0gpk2niznfmlqwpndk1b6375807zsw7mdmf7d1i"
+         "node_modules/@deepseek-ai/dsh-client-ui-primitives")
+   (list "@deepseek-ai/dsh-client-ui-react" "0.3.0-rc.4"
+         "1535fkd7lk6i28lhhi8285w23qbb8phys6v860nbz3wkdpivym4h"
+         "node_modules/@deepseek-ai/dsh-client-ui-react")
+   (list "@deepseek-ai/dsh-client-ui-read-aloud" "0.3.0-rc.4"
+         "189miqqm8d94zdcyw57jxrd2qdnp33dw4ngazkcsna4d8gadmisi"
+         "node_modules/@deepseek-ai/dsh-client-ui-read-aloud")
+   (list "@deepseek-ai/dsh-client-ui-reference" "0.3.0-rc.4"
+         "1xlsji6158i05lciv7292ynqdlw93qg6k6aril2siqb5b88gmn5x"
          "node_modules/@deepseek-ai/dsh-client-ui-reference")
-   (list "@deepseek-ai/dsh-client-ui-renderer" "0.2.2-rc.5"
-         "0m4f2y3chzk1i1lhb6khdfx3m5cvm422fxljn55cpw21hwfdhj9n"
+   (list "@deepseek-ai/dsh-client-ui-renderer" "0.3.0-rc.4"
+         "09qdfkphly9ggafy00rw4idf883i4h8glng6fj83lad27q6ysvvs"
          "node_modules/@deepseek-ai/dsh-client-ui-renderer")
-   (list "@deepseek-ai/dsh-client-ui-schedule" "0.2.2-rc.5"
-         "1w09rqnwxb3qad1b0607lh8mw0chn2pz4f4qbz3whqz7d6ycgs6s"
+   (list "@deepseek-ai/dsh-client-ui-responsive" "0.3.0-rc.4"
+         "047bb6vb9x144c6z7il7zrr8prviahp0yv6c6f27qjlm6m81zk88"
+         "node_modules/@deepseek-ai/dsh-client-ui-responsive")
+   (list "@deepseek-ai/dsh-client-ui-schedule" "0.3.0-rc.4"
+         "1d71hvwkfdafxjyxj416hkn4zxgxmk4mn40cf9hzwqnhvw6l6zjk"
          "node_modules/@deepseek-ai/dsh-client-ui-schedule")
-   (list "@deepseek-ai/dsh-client-ui-secret-mask" "0.2.2-rc.5"
-         "0yvjyijhjkj8hq7xi49p6pnziy10hg9fy76mc18qqmbfbirzqz52"
+   (list "@deepseek-ai/dsh-client-ui-secret-mask" "0.3.0-rc.4"
+         "03vxlia9kjg7gnxqlj8z1w0wm7kbg67wc557k488p6n87ilmj3b0"
          "node_modules/@deepseek-ai/dsh-client-ui-secret-mask")
-   (list "@deepseek-ai/dsh-client-ui-session" "0.2.2-rc.5"
-         "19w19pl2azb31pl9p6qlz0zliciks4gfls26hz0pr5rvpv9lwjv0"
+   (list "@deepseek-ai/dsh-client-ui-session" "0.3.0-rc.4"
+         "1rgh6x43dn77h3hqq00gqj70dqdq6mw37qmzbckg3j1bqc7vr7kh"
          "node_modules/@deepseek-ai/dsh-client-ui-session")
-   (list "@deepseek-ai/dsh-client-ui-settings" "0.2.2-rc.5"
-         "1h025msn3jzgjsgy7zv6ymy7kw3snlwn7fpqpma44gvyvpj7sicq"
+   (list "@deepseek-ai/dsh-client-ui-session-panel" "0.3.0-rc.4"
+         "1q5jh4fd6bmcd8lk007dbcaicbz6racjyki08y058p8pys773ckz"
+         "node_modules/@deepseek-ai/dsh-client-ui-session-panel")
+   (list "@deepseek-ai/dsh-client-ui-session-status" "0.3.0-rc.4"
+         "0iiqxfsbdyk2f2xwambp6qqk8gi31cabvpjlwzmvq738y8xjy7xx"
+         "node_modules/@deepseek-ai/dsh-client-ui-session-status")
+   (list "zod" "4.6.6"
+         "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
+         "node_modules/@deepseek-ai/dsh-client-ui-session-status/node_modules/zod")
+   (list "@deepseek-ai/dsh-client-ui-settings" "0.3.0-rc.4"
+         "1n6z3ygbsy9qg5034vg2a99db9n5b6wvhiz8nsvavqpbnpafbyjq"
          "node_modules/@deepseek-ai/dsh-client-ui-settings")
-   (list "@deepseek-ai/dsh-client-ui-settings-account" "0.2.2-rc.5"
-         "0d73w55qbxkf903sbb7nsb2sb1a3nrqqrhxahw5qwcfil8ql415q"
+   (list "@deepseek-ai/dsh-client-ui-settings-account" "0.3.0-rc.4"
+         "17hxm74khrn8fdlzmwy8gakcfyi63vv5479sjlcfmwpncdpzf7mg"
          "node_modules/@deepseek-ai/dsh-client-ui-settings-account")
-   (list "@deepseek-ai/dsh-client-ui-settings-agent-loop" "0.2.2-rc.5"
-         "11anxwm8x7x4z2pfs8mbhnl29wh2wpxvxfrkxbgjr98pwhnfvnhi"
+   (list "@deepseek-ai/dsh-client-ui-settings-agent-loop" "0.3.0-rc.4"
+         "1qw64vggf0gymmi80jpxzvi4b66g7s25ykj7272h1cdxq1pfy3xw"
          "node_modules/@deepseek-ai/dsh-client-ui-settings-agent-loop")
-   (list "@deepseek-ai/dsh-client-ui-settings-general" "0.2.2-rc.5"
-         "1d2npw0r5jm7dlnyp1qvm9y14d86w727fhi5lmmh4d4drhfy08yl"
+   (list "@deepseek-ai/dsh-client-ui-settings-general" "0.3.0-rc.4"
+         "07f25pkpy8icxdi8jacgl4chdvcjdd4gvi8rl05v8pdh20zm7056"
          "node_modules/@deepseek-ai/dsh-client-ui-settings-general")
-   (list "@deepseek-ai/dsh-client-ui-settings-models" "0.2.2-rc.5"
-         "1dw62rx9z4i92h61gq1sbavl2hlkim55f9xi2znks91p0pxfdcsc"
+   (list "@deepseek-ai/dsh-client-ui-settings-models" "0.3.0-rc.4"
+         "15ql807vwsbndgh3ykyljjih9ar1b3i90jfnaknm288hcg664f84"
          "node_modules/@deepseek-ai/dsh-client-ui-settings-models")
-   (list "@deepseek-ai/dsh-client-ui-settings-plugin-inventory" "0.2.2-rc.5"
-         "1sb6pfgjmrvncp6g6vrxw2hjxlgwhf71fpvab3rv3iq1qhjj1kwg"
-         "node_modules/@deepseek-ai/dsh-client-ui-settings-plugin-inventory")
-   (list "@deepseek-ai/dsh-client-ui-settings-plugins" "0.2.2-rc.5"
-         "1l9y9p6xlrxbiwi5hh28fvz8ln21cvgycbgq5fqx359iprvlwqfr"
-         "node_modules/@deepseek-ai/dsh-client-ui-settings-plugins")
-   (list "@deepseek-ai/dsh-client-ui-settings-session-log" "0.2.2-rc.5"
-         "1z74ijnjr2zw8x8cqxync30bjxrhc77pb3xpmr0hjqwfrszfz08v"
+   (list "@deepseek-ai/dsh-client-ui-settings-session-log" "0.3.0-rc.4"
+         "1svyiy3vxaj41bi1g74xp0y3xfyfglh7bqwm7g86vyl63kpqdcq9"
          "node_modules/@deepseek-ai/dsh-client-ui-settings-session-log")
-   (list "@deepseek-ai/dsh-client-ui-settings-shell" "0.2.2-rc.5"
-         "0rq0n0a28irzy2838vdg2db8k54cxzrf5z3a2hfaxlj2vi1vqyrx"
+   (list "@deepseek-ai/dsh-client-ui-settings-shell" "0.3.0-rc.4"
+         "04j3a352hwrisrkrdfcd2nn6d6k1lqgg3lhb4d9hkynz1kc1v4ka"
          "node_modules/@deepseek-ai/dsh-client-ui-settings-shell")
-   (list "@deepseek-ai/dsh-client-ui-settings-subagent" "0.2.2-rc.5"
-         "0k9sid16dxsypw4zi4hncvfrjn2w3k42x803cirn7s1hnnami96y"
+   (list "@deepseek-ai/dsh-client-ui-settings-subagent" "0.3.0-rc.4"
+         "138xblk6cbxih7z5dzbwg3lipajl2aclz7aa3p52skra1x3vnhk4"
          "node_modules/@deepseek-ai/dsh-client-ui-settings-subagent")
-   (list "@deepseek-ai/dsh-client-ui-settings-web-search" "0.2.2-rc.5"
-         "1zdmg4nwj32xi34libc7f4hw53hhpd5g10kqg9hkaammb8s5xg27"
+   (list "@deepseek-ai/dsh-client-ui-settings-web-search" "0.3.0-rc.4"
+         "1273hxhj0c2w116r2sb01k1kjrah67byg5mvcwwdxwgzkskg1a8k"
          "node_modules/@deepseek-ai/dsh-client-ui-settings-web-search")
-   (list "@deepseek-ai/dsh-client-ui-shortcuts" "0.2.2-rc.5"
-         "04np591rsjhr76c5dnh5ygfjhn9hai4ipa1b30nfn3lly8b8a2sd"
+   (list "@deepseek-ai/dsh-client-ui-shortcuts" "0.3.0-rc.4"
+         "1pn6i320zd38jasagfrpz5yshgj14rgaqbsbsa23hz9lj642y6i7"
          "node_modules/@deepseek-ai/dsh-client-ui-shortcuts")
-   (list "@deepseek-ai/dsh-client-ui-sidebar" "0.2.2-rc.5"
-         "1nk0jygn3y4chb289khqp8n2kwyipqrkjisa0qrb4qn5fi6ya0vn"
+   (list "@deepseek-ai/dsh-client-ui-sidebar" "0.3.0-rc.4"
+         "1vhs7axs02nfib74g9yv2pg43j7jmvdbyhdfzdxg6npf1j6rfcbi"
          "node_modules/@deepseek-ai/dsh-client-ui-sidebar")
-   (list "@deepseek-ai/dsh-client-ui-sidebar-browser" "0.2.2-rc.5"
-         "1ykcm8mn9z5m0ybvky8amvxi49hgmkdwk1xhxm1fah84gxyrj80a"
+   (list "@deepseek-ai/dsh-client-ui-sidebar-browser" "0.3.0-rc.4"
+         "1fp47s3fpwxv2sx59n4h4na6clck53bvagfyqm0zxnly54541ghh"
          "node_modules/@deepseek-ai/dsh-client-ui-sidebar-browser")
-   (list "@deepseek-ai/dsh-client-ui-sidebar-documentpreview" "0.2.2-rc.5"
-         "164h97s004djr5slx62ra4q72ap2j5aiyw8ah0bb1954pgynx4l5"
+   (list "@deepseek-ai/dsh-client-ui-sidebar-documentpreview" "0.3.0-rc.4"
+         "0a4llnwpx8zmgzrkmf55w4j7s9ibfhihy9wv8kal0v9k07wv4d78"
          "node_modules/@deepseek-ai/dsh-client-ui-sidebar-documentpreview")
-   (list "@deepseek-ai/dsh-client-ui-sidebar-files" "0.2.2-rc.5"
-         "1rdycbryqh3rg3lq3ajx7mvhd749infamcccjqj6l9k9c1vv89sy"
+   (list "@deepseek-ai/dsh-client-ui-sidebar-files" "0.3.0-rc.4"
+         "02dvdqwq54lmxfw3zydlc1zhm911jzl1dnrpp9a3km698h7hhw42"
          "node_modules/@deepseek-ai/dsh-client-ui-sidebar-files")
-   (list "@deepseek-ai/dsh-client-ui-sidebar-right" "0.2.2-rc.5"
-         "0bryb8l2snm8yiv025m6m1xgx5alrbjg8hd2d4yrn7h88l21bd8p"
+   (list "@deepseek-ai/dsh-client-ui-sidebar-right" "0.3.0-rc.4"
+         "1fyyjsla02mrskk7bbj63j9pb4y62ynibv7889nh2a5q6ys8ha02"
          "node_modules/@deepseek-ai/dsh-client-ui-sidebar-right")
-   (list "@deepseek-ai/dsh-client-ui-sidebar-terminal" "0.2.2-rc.5"
-         "0c0094yc9ckigk41g2m0l1ay79mm2a2spxba3lfk691q61ys5za5"
+   (list "@deepseek-ai/dsh-client-ui-sidebar-terminal" "0.3.0-rc.4"
+         "1cgjgdrr6nfsfcn022q0wdwjr4zh8g9rnshlkhhspkhxqwcqdccq"
          "node_modules/@deepseek-ai/dsh-client-ui-sidebar-terminal")
-   (list "@deepseek-ai/dsh-client-ui-skill" "0.2.2-rc.5"
-         "1c7689j0r25zavigkbzy80g3vqxcsaj3z189bm67jjc9qx8nm0vb"
+   (list "@deepseek-ai/dsh-client-ui-skill" "0.3.0-rc.4"
+         "1jdm355grv4jfz6cjx5il2dcz439g703di3yfpydl2n9hanvqq5z"
          "node_modules/@deepseek-ai/dsh-client-ui-skill")
-   (list "@deepseek-ai/dsh-client-ui-subagent" "0.2.2-rc.5"
-         "1ixrnh65k6hxm1g2l526kjqhvlib81bi53icysbsr9808gkyr00h"
+   (list "@deepseek-ai/dsh-client-ui-slot-inspector" "0.3.0-rc.4"
+         "0imcyxfkscc9yr91kgjv8lm5702b4v5a1qml3hp6ivlkin1mvlmg"
+         "node_modules/@deepseek-ai/dsh-client-ui-slot-inspector")
+   (list "@deepseek-ai/dsh-client-ui-slots" "0.3.0-rc.4"
+         "12lhy59mv4ibmawzdhdaf8qmqcss5hixphli355p91g1gkcxqzh0"
+         "node_modules/@deepseek-ai/dsh-client-ui-slots")
+   (list "@deepseek-ai/dsh-client-ui-subagent" "0.3.0-rc.4"
+         "1gyyw8npiq9sk552qp76cyq2zgkp40p3mzwmgdb97mh000wrb6a4"
          "node_modules/@deepseek-ai/dsh-client-ui-subagent")
-   (list "@deepseek-ai/dsh-client-ui-theme" "0.2.2-rc.5"
-         "10ja31rd5vcgldbb8cw1i0kb9gvmk9gir1sj8y0zymkd5pywk0ib"
+   (list "@deepseek-ai/dsh-client-ui-theme" "0.3.0-rc.4"
+         "1hnd9zk1laszj1fylq1j1gqhdq1hxxhndglv3dp9ip3z38p286z9"
          "node_modules/@deepseek-ai/dsh-client-ui-theme")
-   (list "@deepseek-ai/dsh-client-ui-tool" "0.2.2-rc.5"
-         "1if0vkwn34xfifcqxaj1whlchgqmjfqxfqbsy9ispap837m8czj6"
+   (list "@deepseek-ai/dsh-client-ui-tool" "0.3.0-rc.4"
+         "1hj72kfi16i3yldxz2krqn60kgrb7lwdingx7042lcxw8i1q4ls5"
          "node_modules/@deepseek-ai/dsh-client-ui-tool")
-   (list "@deepseek-ai/dsh-client-ui-trajectory" "0.2.2-rc.5"
-         "086z0dnhpm44ivk3442034andcavvxclc1cirzhdgvbw72xf5r24"
+   (list "@deepseek-ai/dsh-client-ui-trajectory" "0.3.0-rc.4"
+         "14kjiqinyl7z6px6f0009rysbia8jhz5qd3fh1b6l80k2dzrmz0b"
          "node_modules/@deepseek-ai/dsh-client-ui-trajectory")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-client-ui-trajectory/node_modules/zod")
-   (list "@deepseek-ai/dsh-client-ui-user-questions" "0.2.2-rc.5"
-         "0m0lvxy4nfdx7is50j224j7l985g0bx0yp345dxy35zr00q4sn6w"
+   (list "@deepseek-ai/dsh-client-ui-user-questions" "0.3.0-rc.4"
+         "0hcp2n3qh98p0frfjs5acrg24s1958j6b4pi3hkak43a7yg1jpfy"
          "node_modules/@deepseek-ai/dsh-client-ui-user-questions")
-   (list "@deepseek-ai/dsh-client-ui-workflow-run" "0.2.2-rc.5"
-         "02walclyj1x0hrngcx9wad5xlny9hmmsl518xqk82fia16acml1y"
+   (list "@deepseek-ai/dsh-client-ui-workflow-run" "0.3.0-rc.4"
+         "1ana0dlyrrfg83lh6qp2ga3ppg89d7n5sw274m1gjhhkxjjr8cg2"
          "node_modules/@deepseek-ai/dsh-client-ui-workflow-run")
-   (list "@deepseek-ai/dsh-client-ui-workspace" "0.2.2-rc.5"
-         "0giwsq4m3lkjgpi48hiyk41llwbrz0ibih0nnhvv0smz6g6j6y8s"
+   (list "@deepseek-ai/dsh-client-ui-workspace" "0.3.0-rc.4"
+         "0l8q9dpxscdvjd6fz2sf20k6xyvlygjm0rf94day88jmaxi1dlbj"
          "node_modules/@deepseek-ai/dsh-client-ui-workspace")
-   (list "@deepseek-ai/dsh-cmdline" "0.2.2-rc.5"
-         "0yp89syqlgndjqmjfsn5wwdbpvjghyznpq6449cfvs67mzf65ggw"
+   (list "@deepseek-ai/dsh-cmdline" "0.3.0-rc.4"
+         "0mv5pl3wplrj8czd08nq6ch0msswsh2l0yargxikkfas5ib1z4mz"
          "node_modules/@deepseek-ai/dsh-cmdline")
-   (list "@deepseek-ai/dsh-command-compact" "0.2.2-rc.5"
-         "1xnw5wvmf8g2jx1xfn2930l7pxbqdywm1spfwiw8bg9nz9zc6r0b"
+   (list "@deepseek-ai/dsh-command-compact" "0.3.0-rc.4"
+         "1ikngkmkq45mi542a8236r2llpbir9m1dmnigld8qww8pidr5n7g"
          "node_modules/@deepseek-ai/dsh-command-compact")
-   (list "@deepseek-ai/dsh-command-feedback" "0.2.2-rc.5"
-         "0fn0pvdfjk07g3yajd8v84cvl71cjlilywsafzah8yvyh5g01q0j"
+   (list "@deepseek-ai/dsh-command-feedback" "0.3.0-rc.4"
+         "1w0y1x957v60qnp33k1vkbq8hlf0ikj68mab2ylanplsc71xkam6"
          "node_modules/@deepseek-ai/dsh-command-feedback")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-command-feedback/node_modules/zod")
-   (list "@deepseek-ai/dsh-command-goal" "0.2.2-rc.5"
-         "0kvxfwsxjbh2fwdqcyrspmgdz354968j5ma5if25dm538ndcz4v6"
+   (list "@deepseek-ai/dsh-command-goal" "0.3.0-rc.4"
+         "1b6rvcs4sn113ks14ly0nyhymj3c9mji7c8cmwdhixxhdihzx7vm"
          "node_modules/@deepseek-ai/dsh-command-goal")
-   (list "@deepseek-ai/dsh-commands" "0.2.2-rc.5"
-         "1lrnfyiyd82rliamivrr93nxzbzarq3jz4kwcs5w8xs5zs9zdimk"
+   (list "@deepseek-ai/dsh-commands" "0.3.0-rc.4"
+         "0cgmsgrgk5v2icxjafmf90bz9wpggcr2i44ar2fzpfk8qnnz8pxh"
          "node_modules/@deepseek-ai/dsh-commands")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-commands/node_modules/zod")
-   (list "@deepseek-ai/dsh-compaction" "0.2.2-rc.5"
-         "0mz22jz1wynlpf0w7a5malwcij7bld9gil291qa0jbxdm8s1npqz"
+   (list "@deepseek-ai/dsh-compaction" "0.3.0-rc.4"
+         "0rfh7c9jwi0zr6p4vccsxssvhz8s0mychsnfm9j026lq6h9rp3vd"
          "node_modules/@deepseek-ai/dsh-compaction")
-   (list "@deepseek-ai/dsh-compaction-basic" "0.2.2-rc.5"
-         "127fdzri8l4wlv8gqk0ip30n8lm7022fs7h07lpcq30wii386la4"
+   (list "@deepseek-ai/dsh-compaction-basic" "0.3.0-rc.4"
+         "0f3mlvjl16m6n6qjv4yfddh5qiwy9i9j8821kvb78jf1h8wkib9w"
          "node_modules/@deepseek-ai/dsh-compaction-basic")
-   (list "@deepseek-ai/dsh-compaction-image-offload" "0.2.2-rc.5"
-         "0g724vg07k3cf8s5q5i43nw31i2a9lpmwzzv1pg6998snif8k62f"
+   (list "zod" "4.6.6"
+         "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
+         "node_modules/@deepseek-ai/dsh-compaction-basic/node_modules/zod")
+   (list "@deepseek-ai/dsh-compaction-image-offload" "0.3.0-rc.4"
+         "0ldza73f3a919rjhmqnq5dlfvdjnalicgw4m6azl4w26yxcs0a0g"
          "node_modules/@deepseek-ai/dsh-compaction-image-offload")
-   (list "@deepseek-ai/dsh-compaction-tool-result-pruner" "0.2.2-rc.5"
-         "1bq956p3pqb5y3av4nyphb589781ybh6hsid7sxlyjn455kgi99p"
+   (list "@deepseek-ai/dsh-compaction-tool-result-pruner" "0.3.0-rc.4"
+         "0khrnvknhna1pr26ph1a42zshfxcbb112zr71cqxif1jwqdnw6iz"
          "node_modules/@deepseek-ai/dsh-compaction-tool-result-pruner")
-   (list "@deepseek-ai/dsh-computer-use" "0.2.2-rc.5"
-         "0mpc50qmy1gzbbxlxapl4cd4ycvp88pjacnlsbjx2kvakri0imwc"
+   (list "@deepseek-ai/dsh-computer-use" "0.3.0-rc.4"
+         "1amc0rmly42c3mqn2mgsg6aawpz12fi81i1522wzh2cvxi40fz2c"
          "node_modules/@deepseek-ai/dsh-computer-use")
-   (list "@deepseek-ai/dsh-config-editor" "0.2.2-rc.5"
-         "0y3bbgl2fvx56hjchsazmss3nk7gl736497zmlhfivlv06p3j3hs"
+   (list "@deepseek-ai/dsh-config-editor" "0.3.0-rc.4"
+         "14v46cir7pg72a5wsngb3r2lq4sglmz5pazn0syfq7lpqzvg3c4y"
          "node_modules/@deepseek-ai/dsh-config-editor")
-   (list "@deepseek-ai/dsh-cordis-client-runner" "0.2.2-rc.5"
-         "15g1cd75c1icqmwmr92h028vhwgsds4g9h08djyr7z4ylvlaf3lz"
+   (list "@deepseek-ai/dsh-cordis-client-runner" "0.3.0-rc.4"
+         "0af4p60x4r8vs7k54brcidymx92k6ng9mfa7609zlkc19l7g8qw2"
          "node_modules/@deepseek-ai/dsh-cordis-client-runner")
-   (list "@deepseek-ai/dsh-cordis-host-runner" "0.2.2-rc.5"
-         "0fhjdvq5yc03fk3v984vjvza0wp9q9smg4d06icg79bz1gd5cj48"
+   (list "@deepseek-ai/dsh-cordis-host-runner" "0.3.0-rc.4"
+         "0p4plrh1b1c8z4dmhfx9dv99ivk0aigpzzavvgncaz074q4fxvpn"
          "node_modules/@deepseek-ai/dsh-cordis-host-runner")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-cordis-host-runner/node_modules/zod")
-   (list "@deepseek-ai/dsh-creation-recommendations" "0.2.2-rc.5"
-         "06hj1hdzcs1yain4q49f56dsq35backa639ipq96lv9c7380qphx"
+   (list "@deepseek-ai/dsh-creation-recommendations" "0.3.0-rc.4"
+         "1sq1gfnh32y7lqhpdwqv48yavs55fx79ph55yz71r5fc5ypbkz3i"
          "node_modules/@deepseek-ai/dsh-creation-recommendations")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-creation-recommendations/node_modules/zod")
-   (list "@deepseek-ai/dsh-credentials" "0.2.2-rc.5"
-         "1jv3h64raxvwajaq8skz9fp3mj29anrnl1xi9n1p73cd9f91a060"
+   (list "@deepseek-ai/dsh-credentials" "0.3.0-rc.4"
+         "1pksas00mbgy0qz27kh3ragfdkhlvl5m9lrcjh0sypc6y3f880wa"
          "node_modules/@deepseek-ai/dsh-credentials")
-   (list "@deepseek-ai/dsh-credentials-local" "0.2.2-rc.5"
-         "0niv6xgcnk4madcybgd13wsm99akahw9ks2ywn7ldmfxwvlrnvj3"
+   (list "@deepseek-ai/dsh-credentials-local" "0.3.0-rc.4"
+         "09g8281qdq25z4h8wbj48dkniqh2yjnyj2m78x7ncmpayghc3pic"
          "node_modules/@deepseek-ai/dsh-credentials-local")
-   (list "@deepseek-ai/dsh-cua" "0.2.2-rc.5"
-         "12pjfk0l8bkgn268r0fqk6vm9id5v5c9wib2746shgs7a5jl1aad"
+   (list "@deepseek-ai/dsh-cua" "0.3.0-rc.4"
+         "1fk5n6101l5xaz23zv470gqzlwq5gk7yvfwsyjv6vlidnw1q811q"
          "node_modules/@deepseek-ai/dsh-cua")
-   (list "@deepseek-ai/dsh-cua-bundle" "0.2.2-rc.5"
-         "0sh051lkdm4068qffm4sa0ysqbsas1p41bksxywryxhf2fhsf45j"
-         "node_modules/@deepseek-ai/dsh-cua-bundle")
+   (list "@deepseek-ai/dsh-cua-animations" "0.3.0-rc.4"
+         "15sa2w292fvdcjs2c6zj2qb283x9ndpdp35in3j79lnm7wi8gp7c"
+         "node_modules/@deepseek-ai/dsh-cua-animations")
+   (list "zod" "4.6.6"
+         "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
+         "node_modules/@deepseek-ai/dsh-cua-animations/node_modules/zod")
+   (list "zod" "4.6.6"
+         "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
+         "node_modules/@deepseek-ai/dsh-cua-macos/node_modules/zod")
+   (list "@deepseek-ai/dsh-cua-mcp" "0.3.0-rc.4"
+         "0p6h5nb327vy3qz29mn5fpvpal7v0sm5nqpim3dx69wjv3i2l7pc"
+         "node_modules/@deepseek-ai/dsh-cua-mcp")
+   (list "@deepseek-ai/dsh-cua-windows" "0.3.0-rc.4"
+         "1hd5r8ndzll784dfc1dnsfsw7fz8dprjvizw5p9194jcwhjngxd0"
+         "node_modules/@deepseek-ai/dsh-cua-windows")
+   (list "zod" "4.6.6"
+         "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
+         "node_modules/@deepseek-ai/dsh-cua-windows/node_modules/zod")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-cua/node_modules/zod")
-   (list "@deepseek-ai/dsh-deepseek-account" "0.2.2-rc.5"
-         "02ds1lgzdygc61ar81x22jsrbqzgwqici4yqa4fr59vxddsny9cn"
+   (list "@deepseek-ai/dsh-deepseek-account" "0.3.0-rc.4"
+         "12qp204vscnbam6bx4wpc856w5zrh75ksgk3llxzxnr6sii177sk"
          "node_modules/@deepseek-ai/dsh-deepseek-account")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-deepseek-account/node_modules/zod")
-   (list "@deepseek-ai/dsh-deepseek-chat-import" "0.2.2-rc.5"
-         "1lpgrd3vc96ba2slpif3amsiyslxm9j7fzbhm8wip6wx8dw02jqc"
+   (list "@deepseek-ai/dsh-deepseek-auth" "0.3.0-rc.4"
+         "19k91sf99rpn0izd4hklzf88pw9hf1rwcavabnfid0424m8jkxac"
+         "node_modules/@deepseek-ai/dsh-deepseek-auth")
+   (list "@deepseek-ai/dsh-deepseek-chat-import" "0.3.0-rc.4"
+         "0mvizradvs1c4rbq35smh6g2r8bbj3ldi3lyxh59ig5gx0a35jfc"
          "node_modules/@deepseek-ai/dsh-deepseek-chat-import")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-deepseek-chat-import/node_modules/zod")
-   (list "@deepseek-ai/dsh-deepseek-llm-api-extensions" "0.2.2-rc.5"
-         "0z7685lslgwpwrks5ynxink2gsral3l9835mc25qsrbsqfmd53s6"
+   (list "@deepseek-ai/dsh-deepseek-llm-api-extensions" "0.3.0-rc.4"
+         "0ghbg10vbgkzx45k1hsv5np6ij6w8n5c3anifwzwmzbgrr4c000j"
          "node_modules/@deepseek-ai/dsh-deepseek-llm-api-extensions")
-   (list "@deepseek-ai/dsh-deliverable-file-references" "0.2.2-rc.5"
-         "0s1y4jnias4x6gy25b4z2gl8y6fwiwg37jq5wczi77qar34jnfyq"
+   (list "@deepseek-ai/dsh-deliverable-file-references" "0.3.0-rc.4"
+         "0kd3jrl8s8f9vmy5hzi2fca07jln0j4al9wkikpd6a9yg3amhspj"
          "node_modules/@deepseek-ai/dsh-deliverable-file-references")
-   (list "@deepseek-ai/dsh-deque" "0.2.2-rc.5"
-         "03a6idbzawpgj5djx68kxxsb8k2sgdafpqch30xlvhyq18sqz9w3"
+   (list "@deepseek-ai/dsh-deque" "0.3.0-rc.4"
+         "06rz1dfzkspbsxlmc7dpncfjigpagliz7ql85xlds5a99fj3651c"
          "node_modules/@deepseek-ai/dsh-deque")
-   (list "@deepseek-ai/dsh-error" "0.2.2-rc.5"
-         "1dzfsx591gq6l921hhm9xj2yf6xypam3sz4awp6vs4njpjais6bd"
+   (list "@deepseek-ai/dsh-device-hub" "0.3.0-rc.4"
+         "043bgljrqfw1phbfjbni712c11f55n48zcdm0q6a4whkz6wd72kv"
+         "node_modules/@deepseek-ai/dsh-device-hub")
+   (list "zod" "4.6.6"
+         "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
+         "node_modules/@deepseek-ai/dsh-device-hub/node_modules/zod")
+   (list "@deepseek-ai/dsh-error" "0.3.0-rc.4"
+         "1gh18njnam6vfnfrlxvglcz18x2s4alvjl6z4nnzp6k4vaim7g7q"
          "node_modules/@deepseek-ai/dsh-error")
-   (list "@deepseek-ai/dsh-experimental-api-speech-to-text" "0.2.2-rc.5"
-         "0zkjkalnh5393j3cq88f5zsgj08wssdj1byn228n7i80sl8sqy7j"
+   (list "@deepseek-ai/dsh-exec-host" "0.3.0-rc.4"
+         "14agf4qfcy3amxh7s52drp4xrb60qb4gaqz5nfsr9x9fwzqrdsqb"
+         "node_modules/@deepseek-ai/dsh-exec-host")
+   (list "@deepseek-ai/dsh-exec-host-ssh" "0.3.0-rc.4"
+         "1d58y0jaicj82dayh8kdd1f4p7mrpzg3hpmd0q9vba71fw5z9w1f"
+         "node_modules/@deepseek-ai/dsh-exec-host-ssh")
+   (list "@deepseek-ai/dsh-exec-host-ssh-config" "0.3.0-rc.4"
+         "1a33f9vxjfvgzixgzvvyfl34x8ksg604s6lrmf8i37y694rphlki"
+         "node_modules/@deepseek-ai/dsh-exec-host-ssh-config")
+   (list "zod" "4.6.6"
+         "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
+         "node_modules/@deepseek-ai/dsh-exec-host-ssh-config/node_modules/zod")
+   (list "zod" "4.6.6"
+         "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
+         "node_modules/@deepseek-ai/dsh-exec-host-ssh/node_modules/zod")
+   (list "zod" "4.6.6"
+         "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
+         "node_modules/@deepseek-ai/dsh-exec-host/node_modules/zod")
+   (list "@deepseek-ai/dsh-experimental-api-speech-to-text" "0.3.0-rc.4"
+         "1xl0nid1vyb270fxnr72p9jp5mfvdvsz3nc5g0aamgirzksim1v5"
          "node_modules/@deepseek-ai/dsh-experimental-api-speech-to-text")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-experimental-api-speech-to-text/node_modules/zod")
-   (list "@deepseek-ai/dsh-experimental-auto-review" "0.2.2-rc.5"
-         "0ay267alrm4yns4pw3as49yffa6hjbwmj5vby26kr3b23jxyg4q7"
+   (list "@deepseek-ai/dsh-experimental-auto-review" "0.3.0-rc.4"
+         "083v2p5pphrabp27y9i9iwfcvg2zaa1qj3x01yr9vcfl803fkz9q"
          "node_modules/@deepseek-ai/dsh-experimental-auto-review")
-   (list "@deepseek-ai/dsh-experimental-badge-skill-bundle" "0.2.2-rc.5"
-         "0j07xqxr9zm5mmxrvz2g1xqn7rjc2zxaz650cakbz4kn81drydjk"
+   (list "@deepseek-ai/dsh-experimental-badge-skill-bundle" "0.3.0-rc.4"
+         "0wa1cl8qnj024kmxrlp5s7v1gxkmchj2xfllpdla188ckak3x0ma"
          "node_modules/@deepseek-ai/dsh-experimental-badge-skill-bundle")
-   (list "@deepseek-ai/dsh-experimental-client-ui-cot-translation" "0.2.2-rc.5"
-         "1pjkv2mfs8m6vi40252bwqkcsb3gb71zmxg5ibhp7y45jzi2dj3r"
+   (list "@deepseek-ai/dsh-experimental-client-ui-cot-translation" "0.3.0-rc.4"
+         "08f5y1v508xkx58damdwslij7960pqsl819lzbxpp9ydi9c017sg"
          "node_modules/@deepseek-ai/dsh-experimental-client-ui-cot-translation")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-experimental-client-ui-cot-translation/node_modules/zod")
-   (list "@deepseek-ai/dsh-experimental-client-ui-forge" "0.2.2-rc.5"
-         "0rz5c8k0w95rapbkz2zg0wsnz2fkjdfxghdwa9q5d95hi3ljjl01"
+   (list "@deepseek-ai/dsh-experimental-client-ui-forge" "0.3.0-rc.4"
+         "0wr1j6sb4hx35jmhbra2alz7qvdhqlbbx0gqh1bnskxhp51nl89g"
          "node_modules/@deepseek-ai/dsh-experimental-client-ui-forge")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-experimental-client-ui-forge/node_modules/zod")
-   (list "@deepseek-ai/dsh-experimental-client-ui-stats" "0.2.2-rc.5"
-         "19c1q6a23r89dw7blfbgvs5wrqwlhhck0syq96jdq004r57al5c2"
+   (list "@deepseek-ai/dsh-experimental-client-ui-stats" "0.3.0-rc.4"
+         "07ncy23nva65pc78fnsf8m0lpqkl73h2brhfmq2qfl0cz1zhyzrd"
          "node_modules/@deepseek-ai/dsh-experimental-client-ui-stats")
-   (list "@deepseek-ai/dsh-experimental-client-ui-voice-input" "0.2.2-rc.5"
-         "0jj4yf3s9yv36d1f6warlybm11dpim1aw2px1rn4n0bzybj45mpm"
+   (list "@deepseek-ai/dsh-experimental-client-ui-voice-input" "0.3.0-rc.4"
+         "0invcmfjvjkdih5grvfwjpzv82b3zg5k6w3afz1c3dhfjghxbddh"
          "node_modules/@deepseek-ai/dsh-experimental-client-ui-voice-input")
-   (list "@deepseek-ai/dsh-experimental-cot-translation-bundle" "0.2.2-rc.5"
-         "1gzryb8cn78gl7m2796l68sidj8nqnydl4v9xbzz5k1w61wqaqns"
+   (list "@deepseek-ai/dsh-experimental-cot-translation-bundle" "0.3.0-rc.4"
+         "0h07g6bm1baid1gcigrmhwi1pmi5dnxc59vwj2hvbz5k34srn9ln"
          "node_modules/@deepseek-ai/dsh-experimental-cot-translation-bundle")
-   (list "zod" "4.6.6"
-         "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
-         "node_modules/@deepseek-ai/dsh-experimental-cua-macos/node_modules/zod")
-   (list "@deepseek-ai/dsh-experimental-forge" "0.2.2-rc.5"
-         "1fri946fv56rc71xly0p0wvhj7l4byac8823439h6875jm5zmxpw"
+   (list "@deepseek-ai/dsh-experimental-forge" "0.3.0-rc.4"
+         "09xz29z3xpx8n02chawh7ygm8ww08igr2r0xsqq7kx2kypawzslq"
          "node_modules/@deepseek-ai/dsh-experimental-forge")
-   (list "@deepseek-ai/dsh-experimental-forge-bundle" "0.2.2-rc.5"
-         "1z7n01rhqldvph0g1ad7rd9qqw2p44zyw885sz7cag2w4srxz786"
+   (list "@deepseek-ai/dsh-experimental-forge-bundle" "0.3.0-rc.4"
+         "1l8vnqagx73c843z9yk10511hmg2yf6csmbwxzf4gc9n53wbrs25"
          "node_modules/@deepseek-ai/dsh-experimental-forge-bundle")
-   (list "@deepseek-ai/dsh-experimental-forge-github" "0.2.2-rc.5"
-         "0pnh4z6gr5949ls83310qnkqpa2xnlwq12s81n398iqpvxpznb51"
+   (list "@deepseek-ai/dsh-experimental-forge-github" "0.3.0-rc.4"
+         "18q4q3a7m55v2pwz9dj39462vfwp6vkjbn5c67f9y659bvs52xp1"
          "node_modules/@deepseek-ai/dsh-experimental-forge-github")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-experimental-forge-github/node_modules/zod")
-   (list "@deepseek-ai/dsh-experimental-forge-session" "0.2.2-rc.5"
-         "0am4skbjwwq4xcp1wzcwpv50ibcgzfxvxvyn1kva05590g85jn1n"
+   (list "@deepseek-ai/dsh-experimental-forge-session" "0.3.0-rc.4"
+         "1jviqqan4fysm9i15jqdclxzz36qar7p26a468331i7q1y4hdkvd"
          "node_modules/@deepseek-ai/dsh-experimental-forge-session")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-experimental-forge-session/node_modules/zod")
-   (list "@deepseek-ai/dsh-experimental-inspector" "0.2.2-rc.5"
-         "0sv9cy90kyd2myy9x1my4m29qgrs6yz6ifyfv3r8sl0nj4g1ckxj"
+   (list "@deepseek-ai/dsh-experimental-inspector" "0.3.0-rc.4"
+         "0bbjji9fn97v5dbiyl2mk29w27qhfg9sskv8a60zpvpzx9cy5zfa"
          "node_modules/@deepseek-ai/dsh-experimental-inspector")
-   (list "@deepseek-ai/dsh-experimental-inspector-profile" "0.2.2-rc.5"
-         "1hqmh2d34nan30q6lk0fhxbz6nji60djp4911z4dya4q5r2pnnd3"
+   (list "@deepseek-ai/dsh-experimental-inspector-profile" "0.3.0-rc.4"
+         "12ns9krp2hwfj8g4qh1l1zwnwsy2wbbzdcawjmxs1jdvw0vbgl0f"
          "node_modules/@deepseek-ai/dsh-experimental-inspector-profile")
-   (list "@deepseek-ai/dsh-experimental-liveshare" "0.2.2-rc.5"
-         "14jyis9xfxi13bnz9rc2xxma59wdi75samgn5vbn4cw43fcjgdj3"
+   (list "@deepseek-ai/dsh-experimental-liveshare" "0.3.0-rc.4"
+         "10p6nmxzra8aj61vzjk03fklv3mnab1xqfb3xc2ikah5dpr0bnmv"
          "node_modules/@deepseek-ai/dsh-experimental-liveshare")
-   (list "@deepseek-ai/dsh-experimental-liveshare-protocol" "0.2.2-rc.5"
-         "10agk2m2gjv97x3l5iwcgw5z3h179wrm4jkvp6d425ppb37vaknl"
+   (list "@deepseek-ai/dsh-experimental-liveshare-protocol" "0.3.0-rc.4"
+         "1gcm85iwmrxw9p0aa9g7yjl4gx5xs8cmryy5y4gnsisf625fpmqr"
          "node_modules/@deepseek-ai/dsh-experimental-liveshare-protocol")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-experimental-liveshare/node_modules/zod")
-   (list "@deepseek-ai/dsh-experimental-plugin-market-bundle" "0.2.2-rc.5"
-         "16clgpx0cjfzvsnk5akafir6za6lvf8lxhyd6fv880gw64rx5qbp"
+   (list "@deepseek-ai/dsh-experimental-plugin-market-bundle" "0.3.0-rc.4"
+         "15cn21chjryszmkcrx00fbfjdfrnc3w45l7l1pv3kawv0ir00a3b"
          "node_modules/@deepseek-ai/dsh-experimental-plugin-market-bundle")
-   (list "@deepseek-ai/dsh-experimental-ralph-bundle" "0.2.2-rc.5"
-         "1q7dgw3a8ymalz8k46mmc13ifdnb5i28znxn87c89ryvyfi229db"
+   (list "@deepseek-ai/dsh-experimental-ralph-bundle" "0.3.0-rc.4"
+         "05b370amjarnnwbd30cl6vklcj7h4hy6fpdi4h261ac356qir78l"
          "node_modules/@deepseek-ai/dsh-experimental-ralph-bundle")
-   (list "@deepseek-ai/dsh-experimental-session-inspector" "0.2.2-rc.5"
-         "1y9pvivda91qjvj593lif3dc82w3iww1k4blyw76p6kr5m0alpgh"
+   (list "@deepseek-ai/dsh-experimental-session-inspector" "0.3.0-rc.4"
+         "07anv80zlrakkx3xjbsb1xzpvpvv1a131hbnyx8fwypi8c0zxgh3"
          "node_modules/@deepseek-ai/dsh-experimental-session-inspector")
-   (list "@deepseek-ai/dsh-experimental-session-search" "0.2.2-rc.5"
-         "0p9d226lydz7hcind3dhi2as6l08sya6zbsiv7112i3mn7lhxchw"
+   (list "@deepseek-ai/dsh-experimental-session-search" "0.3.0-rc.4"
+         "0jfpiamdszylzs1qy1ifv15dmcjildk9dnhisgas5v1akvbzq419"
          "node_modules/@deepseek-ai/dsh-experimental-session-search")
-   (list "@deepseek-ai/dsh-experimental-session-titles-bundle" "0.2.2-rc.5"
-         "0djf69w44z7ph1sq1al98c5w214qfly0qy6mn2n1r967h6vj6wql"
+   (list "@deepseek-ai/dsh-experimental-session-titles-bundle" "0.3.0-rc.4"
+         "19fd8dnjid2r8clc428d5lilbm4f0q7n5dqd5hnla8jz8q88pb3l"
          "node_modules/@deepseek-ai/dsh-experimental-session-titles-bundle")
-   (list "@deepseek-ai/dsh-experimental-speech-to-text" "0.2.2-rc.5"
-         "0fsqlq5yyrj4l9pjxhgbmvl6m0rr0ch8nm9akdflkqzg89k2f7wr"
+   (list "@deepseek-ai/dsh-experimental-speech-to-text" "0.3.0-rc.4"
+         "1bxc7ylayj5kcqzhc1n8888iaxl6sizsqai707wdhd4wqjkpaav3"
          "node_modules/@deepseek-ai/dsh-experimental-speech-to-text")
-   (list "@deepseek-ai/dsh-experimental-speech-to-text-sensevoice" "0.2.2-rc.5"
-         "1fh0hics73zvyadh1bi8kk5cg7h1y6ilvkd0yqbaszilz9wbdhs7"
+   (list "@deepseek-ai/dsh-experimental-speech-to-text-sensevoice" "0.3.0-rc.4"
+         "0mad52hhi98ryl0c96bh2a75zagxqys0izd46z61647fwpa7mhhk"
          "node_modules/@deepseek-ai/dsh-experimental-speech-to-text-sensevoice")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-experimental-speech-to-text-sensevoice/node_modules/zod")
-   (list "@deepseek-ai/dsh-experimental-terminal-bundle" "0.2.2-rc.5"
-         "02l1lzaz056zynjbsgzwqvw4g5bya80qfbimdgi58dsyxds9vjn3"
+   (list "@deepseek-ai/dsh-experimental-terminal-bundle" "0.3.0-rc.4"
+         "0rvg61f1vmi7aj2cdrjvbn86awxfcf6x5zsb4rs2gakl2zjwwwrm"
          "node_modules/@deepseek-ai/dsh-experimental-terminal-bundle")
-   (list "@deepseek-ai/dsh-experimental-tool-worktree" "0.2.2-rc.5"
-         "0pj873xwag9bzrwg4gphql01d7q9zhl0f8rv2xic34dvyxsk18gp"
+   (list "@deepseek-ai/dsh-experimental-tool-worktree" "0.3.0-rc.4"
+         "158im1fr244wqk2agncish4xj8rfw7ikiw1yv4i0wcjrjfp3ivb2"
          "node_modules/@deepseek-ai/dsh-experimental-tool-worktree")
-   (list "@deepseek-ai/dsh-experimental-translator" "0.2.2-rc.5"
-         "0ddqpqg1zcp3bnkim81vg1kycb7rwmxfvrl3cdxa22wlkz20dmxg"
+   (list "@deepseek-ai/dsh-experimental-translator" "0.3.0-rc.4"
+         "0fdfd9ap5jal7yn1cwciqv7ndvm3lmyp2klk1h0wa7c08hyn1y1z"
          "node_modules/@deepseek-ai/dsh-experimental-translator")
-   (list "@deepseek-ai/dsh-experimental-voice-input-bundle" "0.2.2-rc.5"
-         "1z7z14vwa0vagcl5pys8x4xln9k140y6brvhsn525khsp38j5841"
+   (list "@deepseek-ai/dsh-experimental-voice-input-bundle" "0.3.0-rc.4"
+         "1bd88i0psrcir9kqrkpn3757mzai5sla46jjd2lm7xsry8j0ha7i"
          "node_modules/@deepseek-ai/dsh-experimental-voice-input-bundle")
-   (list "@deepseek-ai/dsh-experimental-worktree" "0.2.2-rc.5"
-         "1fcapkn29b64y47kyjb3vx1glnyz1qjm1hzxb1jzsph4g92l5yfn"
+   (list "@deepseek-ai/dsh-experimental-worktree" "0.3.0-rc.4"
+         "1hf8k759xaq1ydl8pyfiwzm9vrjxqd7s820927cfcabxpwdx9j3f"
          "node_modules/@deepseek-ai/dsh-experimental-worktree")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-experimental-worktree/node_modules/zod")
-   (list "@deepseek-ai/dsh-file-reference" "0.2.2-rc.5"
-         "10g8lrn1gzcs7jxi3z0b7zh2kqpylr0ivfmsdj7vmqc5xb4rv3vf"
+   (list "@deepseek-ai/dsh-file-reference" "0.3.0-rc.4"
+         "1gk0ssdlm7m7xcmcbf74pccz5zv4xwx620zcqj8sbjzj0356bqcr"
          "node_modules/@deepseek-ai/dsh-file-reference")
-   (list "@deepseek-ai/dsh-file-reference-local" "0.2.2-rc.5"
-         "1rvj8p94x9i3sf4v97an00yh5bhd1sx01i6bgpsdhh0krfblaz6h"
+   (list "@deepseek-ai/dsh-file-reference-local" "0.3.0-rc.4"
+         "14f59r1fyn4aay0hv9435ikirmqmsvfhbj7hwy5g4xcly0b390lj"
          "node_modules/@deepseek-ai/dsh-file-reference-local")
-   (list "@deepseek-ai/dsh-fs" "0.2.2-rc.5"
-         "0hh4yy2pnwbniy63alxzbdanvms3fiy88g4r73fj4dvjh60j8nl6"
+   (list "@deepseek-ai/dsh-forge-gitlab" "0.3.0-rc.4"
+         "1rsviffccsmhp1wzc66sfp151naa7c06wg997mlvd3si269ns6np"
+         "node_modules/@deepseek-ai/dsh-forge-gitlab")
+   (list "zod" "4.6.6"
+         "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
+         "node_modules/@deepseek-ai/dsh-forge-gitlab/node_modules/zod")
+   (list "@deepseek-ai/dsh-frame-forwarding" "0.3.0-rc.4"
+         "09kg7y60jnai5y8d64i1bks9xdxy9fc1pb01cvq22lmcf5krk293"
+         "node_modules/@deepseek-ai/dsh-frame-forwarding")
+   (list "zod" "4.6.6"
+         "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
+         "node_modules/@deepseek-ai/dsh-frame-forwarding/node_modules/zod")
+   (list "@deepseek-ai/dsh-fs" "0.3.0-rc.4"
+         "10sh1fmb7mwqashv2xrbkwhywakn61300jczi745r4b7an2iq010"
          "node_modules/@deepseek-ai/dsh-fs")
-   (list "@deepseek-ai/dsh-fs-local" "0.2.2-rc.5"
-         "05rq5hfmdvvqv4xmv6mvwihprxb4h2kv57mx8qy0g8wyg3r8i61h"
+   (list "@deepseek-ai/dsh-fs-exec-host" "0.3.0-rc.4"
+         "1v50ci0ml0j74cq74ndv8dpvbhkvbga7d7lwkvhws1z4adv4x36r"
+         "node_modules/@deepseek-ai/dsh-fs-exec-host")
+   (list "zod" "4.6.6"
+         "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
+         "node_modules/@deepseek-ai/dsh-fs-exec-host/node_modules/zod")
+   (list "@deepseek-ai/dsh-fs-local" "0.3.0-rc.4"
+         "1h4f6096q1gds52kww8ivg08v9q74c5wkxk79bgsbk8hfmn9kvsp"
          "node_modules/@deepseek-ai/dsh-fs-local")
-   (list "@deepseek-ai/dsh-fs-observation-policy" "0.2.2-rc.5"
-         "091wbb4ya33ik72q24slbkzk7rnxcg2g11wvagshcdfnw95hy1g3"
+   (list "@deepseek-ai/dsh-fs-observation-policy" "0.3.0-rc.4"
+         "1vaipnpsyl10ylgnkiqr67ddxvcwpm3wcf2hrfc79i4qm01saa1s"
          "node_modules/@deepseek-ai/dsh-fs-observation-policy")
-   (list "@deepseek-ai/dsh-fs-patch" "0.2.2-rc.5"
-         "035lrfa423c9v309hcyrms6b8kk14y8j0fbrzb0b8ikjv6xpm7gj"
+   (list "@deepseek-ai/dsh-fs-patch" "0.3.0-rc.4"
+         "09d2qw13firqwgicvcdn9wpqz9893prg69j7x9mjnyd98s0yqqy9"
          "node_modules/@deepseek-ai/dsh-fs-patch")
-   (list "@deepseek-ai/dsh-fs-sandbox" "0.2.2-rc.5"
-         "0pqj650mvdzg1asmwy4fdbmm59m2rl1jrvh2k72nvvqjj1whw5mx"
+   (list "@deepseek-ai/dsh-fs-sandbox" "0.3.0-rc.4"
+         "0lp9ilb6yxwv03xqd4fif16l2avgvn70k93ficccy77ywmpcmf3k"
          "node_modules/@deepseek-ai/dsh-fs-sandbox")
-   (list "@deepseek-ai/dsh-goal" "0.2.2-rc.5"
-         "0i94pmk3r7y3vvi6klmdvnz6mhygwfygvssglahrrl8alq8wsl95"
+   (list "@deepseek-ai/dsh-goal" "0.3.0-rc.4"
+         "0925sl994nq62m9wdd7hsxcavqp8zb548sgs683k4q3m3rpchagl"
          "node_modules/@deepseek-ai/dsh-goal")
-   (list "@deepseek-ai/dsh-goal-round-driver" "0.2.2-rc.5"
-         "0z6k6v0fw29m3xhqc1jhi337v81jzjh9bxh4lax2agp4pf51aga6"
+   (list "@deepseek-ai/dsh-goal-round-driver" "0.3.0-rc.4"
+         "1v3ywaa5mlwgqdidwkj3c4p1fsvw9xis24g3dzq3d9ynacy8i08m"
          "node_modules/@deepseek-ai/dsh-goal-round-driver")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-goal/node_modules/zod")
-   (list "@deepseek-ai/dsh-harness-dev-context" "0.2.2-rc.5"
-         "0zb8y43283ri8fj5si25lc007wwjz12prfiliwgnjgi4fqq9gfw3"
+   (list "@deepseek-ai/dsh-harness-dev-context" "0.3.0-rc.4"
+         "0zj9faads5kja9x9zz4lnyg862zmwd2c81265px66pmvddk9fvi6"
          "node_modules/@deepseek-ai/dsh-harness-dev-context")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-harness-dev-context/node_modules/zod")
-   (list "@deepseek-ai/dsh-headless" "0.2.2-rc.5"
-         "0l7270bqifp5m4scb5l4i1ldb283gnab8299dca0rjx8wy4c2ipg"
+   (list "@deepseek-ai/dsh-headless" "0.3.0-rc.4"
+         "11b7szdx6aa4qavdqnkymi69jzags7g65xfl6bfmfbs0mmq9b320"
          "node_modules/@deepseek-ai/dsh-headless")
-   (list "@deepseek-ai/dsh-hmr" "0.2.2-rc.5"
-         "0jq8wf7qshnfj9l7yncmrq0915ln9qlajvknrknhyrpd57lsfkw4"
+   (list "@deepseek-ai/dsh-hmr" "0.3.0-rc.4"
+         "04n3w6wdma3insky8yspnpa5clvsb4qx5z3qm9p0k9wij2bc5k28"
          "node_modules/@deepseek-ai/dsh-hmr")
-   (list "@deepseek-ai/dsh-home-paths" "0.2.2-rc.5"
-         "0ccdcffpcs69bmz82qnxhwcxzv6bd3gzk5cqlvznqi8w4812nmrv"
+   (list "@deepseek-ai/dsh-home-paths" "0.3.0-rc.4"
+         "0f2cpmhf7f5q5w4zhnl9ci6jmriyqciic5mdrvwd82jvnlis2jy9"
          "node_modules/@deepseek-ai/dsh-home-paths")
-   (list "@deepseek-ai/dsh-host-directory-picker" "0.2.2-rc.5"
-         "0s36q5wk07xqmsx7z5aspaj5b9sd28i5f8vnw7jzxif1vjj9817y"
+   (list "@deepseek-ai/dsh-host-authentication-token" "0.3.0-rc.4"
+         "1fy6r0287m8l1z9cc41fax966h69jaljapwdw107mycilk0qrn1d"
+         "node_modules/@deepseek-ai/dsh-host-authentication-token")
+   (list "zod" "4.6.6"
+         "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
+         "node_modules/@deepseek-ai/dsh-host-authentication-token/node_modules/zod")
+   (list "@deepseek-ai/dsh-host-directory-picker" "0.3.0-rc.4"
+         "1w030b71hc8ly5c7n62m9cmb4iybirk4lpllgrpamlhkpskdiw5b"
          "node_modules/@deepseek-ai/dsh-host-directory-picker")
-   (list "@deepseek-ai/dsh-host-directory-picker-auto" "0.2.2-rc.5"
-         "0xfsivdi1v0i9y3walscp8w39kh24f2x8p0vm9f7bggbjyp10mhq"
+   (list "@deepseek-ai/dsh-host-directory-picker-auto" "0.3.0-rc.4"
+         "1f20f8j9bvb87h6f95vxq4fksac96sl0sb2i3l71d71hyfb8yx70"
          "node_modules/@deepseek-ai/dsh-host-directory-picker-auto")
-   (list "@deepseek-ai/dsh-host-directory-picker-browse" "0.2.2-rc.5"
-         "0afpavyzsn9rxxx5c68x3baplf7kc2fs97bx316h8l5h1r291rb8"
+   (list "@deepseek-ai/dsh-host-directory-picker-browse" "0.3.0-rc.4"
+         "1palscv27jk8cy1mrlchmcv7fazv0qj8ykcv1qwpig3wpsirdcwb"
          "node_modules/@deepseek-ai/dsh-host-directory-picker-browse")
-   (list "@deepseek-ai/dsh-host-directory-picker-native" "0.2.2-rc.5"
-         "1nlrx3m5pb6qz02gxjs29s7zj5h4qh0wldr42hzcv469935qwx88"
+   (list "@deepseek-ai/dsh-host-directory-picker-native" "0.3.0-rc.4"
+         "0rwxppwa9cylqw9s6vcyy412apr467whpwy88zfg30sqqgap9m73"
          "node_modules/@deepseek-ai/dsh-host-directory-picker-native")
-   (list "@deepseek-ai/dsh-host-frontend-static" "0.2.2-rc.5"
-         "1pk58ng9iv9fhbd27ndg1xa1ysmfidf8a1881ibjkwi11j5221pq"
+   (list "@deepseek-ai/dsh-host-environment" "0.3.0-rc.4"
+         "0jp25nhkyi2cjlwf5scr9z4qxhyhlnds76b895q7d9g9699qy6za"
+         "node_modules/@deepseek-ai/dsh-host-environment")
+   (list "zod" "4.6.6"
+         "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
+         "node_modules/@deepseek-ai/dsh-host-environment/node_modules/zod")
+   (list "@deepseek-ai/dsh-host-frontend-static" "0.3.0-rc.4"
+         "0cq4hqj5nh5pv9yrljjhb59b0nk25ahq9vrirrir23vw1sr4h8r9"
          "node_modules/@deepseek-ai/dsh-host-frontend-static")
-   (list "@deepseek-ai/dsh-host-open-in-app" "0.2.2-rc.5"
-         "1aj1jffcw6j409556bivarzz39nd33yzgbljjznmcywgppplpkba"
+   (list "@deepseek-ai/dsh-host-open-in-app" "0.3.0-rc.4"
+         "0pan312nck8h7ivi2yk2f6kpxrvp14vrsvxl64zki11wvxc62mip"
          "node_modules/@deepseek-ai/dsh-host-open-in-app")
-   (list "@deepseek-ai/dsh-host-plugin-inventory" "0.2.2-rc.5"
-         "02y0a560zj4xls85hd43jvx6imgxqw0igd2b8l64xlgvhq7slbbd"
+   (list "@deepseek-ai/dsh-host-plugin-inventory" "0.3.0-rc.4"
+         "1ckvj7fawqc864al02wb4z965mz9rsffsfd0yrpi2vdi6vsmcs4c"
          "node_modules/@deepseek-ai/dsh-host-plugin-inventory")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-host-plugin-inventory/node_modules/zod")
-   (list "@deepseek-ai/dsh-host-product-telemetry-otel" "0.2.2-rc.5"
-         "1gwbca2nhbd02ldnvl5mn2aaa3r5lb19p7ki5ksfgw42ppl4c1iv"
+   (list "@deepseek-ai/dsh-host-product-telemetry-otel" "0.3.0-rc.4"
+         "16vld58w4h1knfwnyqqnja4lky87v9fg9jff7p37lzz11l8q3gg5"
          "node_modules/@deepseek-ai/dsh-host-product-telemetry-otel")
-   (list "@deepseek-ai/dsh-host-webserver" "0.2.2-rc.5"
-         "1vx823c1gf016slxv7fki6cwvs1md75m33cxk0nx96bwhd7jk67x"
+   (list "@deepseek-ai/dsh-host-webserver" "0.3.0-rc.4"
+         "12j04hsgdp14j2v28ls1yhj8ak0z0gidpyw6s2w6hivnwyn37xjh"
          "node_modules/@deepseek-ai/dsh-host-webserver")
-   (list "@deepseek-ai/dsh-http-proxy" "0.2.2-rc.5"
-         "19788zizzffi3xamb81vk8zjz3dixdsi14j3fhzqj3kivknvcmvk"
+   (list "@deepseek-ai/dsh-http-proxy" "0.3.0-rc.4"
+         "1i8inxqnlggr4grb5knj3psyxc3c3j1yrd1bxq50dn2lwy9pis2l"
          "node_modules/@deepseek-ai/dsh-http-proxy")
-   (list "@deepseek-ai/dsh-jobs" "0.2.2-rc.5"
-         "1nwif1f57mp5n1h61wxzhl2l06x5dbc0zxss1q68f3s89m1wzfl1"
+   (list "@deepseek-ai/dsh-jobs" "0.3.0-rc.4"
+         "1q1w081a189niq0pnxzf1y78li444ln01s3rjq7x1x5mvf32r2zy"
          "node_modules/@deepseek-ai/dsh-jobs")
-   (list "@deepseek-ai/dsh-jobs-local" "0.2.2-rc.5"
-         "0l6crv18ifcibvz75i9hz31g7l406amwz240nq5h7bi83pfra490"
+   (list "@deepseek-ai/dsh-jobs-local" "0.3.0-rc.4"
+         "0cpgfvs7z57iiinxfsjmpip4m8l4a37rw0yvhb979qmxq2s4zmnp"
          "node_modules/@deepseek-ai/dsh-jobs-local")
-   (list "@deepseek-ai/dsh-launch-environment" "0.2.2-rc.5"
-         "1qidi1fa5h5n1pbhvi3d2wgidc3gcmc1lg0cm2k0a319sk0s6p0s"
+   (list "@deepseek-ai/dsh-latest-reminder" "0.3.0-rc.4"
+         "1g8niaaa9kl0g50zrfrvpk5wr9n4is5cj5v2scl181lhxi9yxq4d"
+         "node_modules/@deepseek-ai/dsh-latest-reminder")
+   (list "@deepseek-ai/dsh-launch-environment" "0.3.0-rc.4"
+         "1rhvvjdw0zgnrdkg8z3mim5vapq9xlbff8jzi5hjysaxh8f3fsx2"
          "node_modules/@deepseek-ai/dsh-launch-environment")
-   (list "@deepseek-ai/dsh-lazy-require" "0.2.2-rc.5"
-         "06xmq1pgh09zahbd9bhmjg964kmas2wnarrwfcmr7cvz1k4wybnv"
+   (list "@deepseek-ai/dsh-lazy-require" "0.3.0-rc.4"
+         "1n8jk82pwsyhraj6754lg5n7mdixb47gmgw0rhr75255m8nw1xdz"
          "node_modules/@deepseek-ai/dsh-lazy-require")
-   (list "@deepseek-ai/dsh-llm" "0.2.2-rc.5"
-         "1xqkdssz2i1gcy3qlkfb9z4ha0nwr29c3p6ffx140lsgkk77zj9y"
+   (list "@deepseek-ai/dsh-llm" "0.3.0-rc.4"
+         "0srhv5f7kc1jz4wwb0d7dx3vsmfx34d86zxfsmgd3fa4jlxga49m"
          "node_modules/@deepseek-ai/dsh-llm")
-   (list "@deepseek-ai/dsh-llm-deepseek" "0.2.2-rc.5"
-         "015f1mj22kn3zhp7r9i3m37l0mgns5mjn8lz5f26dclip631yls9"
+   (list "@deepseek-ai/dsh-llm-deepseek" "0.3.0-rc.4"
+         "1qg6jmgac5l0zc00ds36vdxfxcgpgp4835dlkfikd28w95l2vd1m"
          "node_modules/@deepseek-ai/dsh-llm-deepseek")
-   (list "@deepseek-ai/dsh-llm-deepseek-account" "0.2.2-rc.5"
-         "0pf683n2w3ind5ba4lc0r9z41yxmm4ffj56aqkks1jb98r5c5i55"
+   (list "@deepseek-ai/dsh-llm-deepseek-account" "0.3.0-rc.4"
+         "1qr2kkg8x5iinzxywvfijgiwc13y2i1nrkq6qffw4bd5jsdykcbj"
          "node_modules/@deepseek-ai/dsh-llm-deepseek-account")
-   (list "@deepseek-ai/dsh-llm-deepseek-api-key" "0.2.2-rc.5"
-         "13as1wh378grc6ayfwbyjkn0qqwrg1k4i6nqqbb9sm8jbqjqdivr"
+   (list "@deepseek-ai/dsh-llm-deepseek-api-key" "0.3.0-rc.4"
+         "0ayry3a6lk8ixvp0j9q39jx7narhafgm2xdc73v9n8nnai305mji"
          "node_modules/@deepseek-ai/dsh-llm-deepseek-api-key")
-   (list "@deepseek-ai/dsh-llm-pi-ai" "0.2.2-rc.5"
-         "0sr8rnk16ijgqjacbscymql81q9409fxhb4bshql7knxpk67f06g"
+   (list "@deepseek-ai/dsh-llm-pi-ai" "0.3.0-rc.4"
+         "1bw70jjd1yvw5jin50mp0vw9rcb0m2acbz77jgkasipj7pmpiwxv"
          "node_modules/@deepseek-ai/dsh-llm-pi-ai")
-   (list "@deepseek-ai/dsh-llm-retry" "0.2.2-rc.5"
-         "15nqzlmp8ifcf2f53wdpdcs9cnynljc70mnxwjjx7h81670h7afh"
+   (list "@deepseek-ai/dsh-llm-retry" "0.3.0-rc.4"
+         "006dyxchy9cvdgzsyf1p6ib49jn4nffr68sn4sib3fhnhmd6z6fi"
          "node_modules/@deepseek-ai/dsh-llm-retry")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
@@ -824,185 +980,227 @@ becomes \"node-modules-img-sharp-linux-x64\"."
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-llm/node_modules/zod")
-   (list "@deepseek-ai/dsh-mcp-client" "0.2.2-rc.5"
-         "0zh9hlzxqcr9c0s64yjgmcyxg063rs8prbz9jsms4nhsz0b53fzm"
+   (list "@deepseek-ai/dsh-mcp-account" "0.3.0-rc.4"
+         "0r11vzqyhp8pq5ag1fk41vp5f020yjj2ily5fr91wnc6rhp26gqm"
+         "node_modules/@deepseek-ai/dsh-mcp-account")
+   (list "@deepseek-ai/dsh-mcp-client" "0.3.0-rc.4"
+         "1rdwyq8pbrqvy9z8kq9azbz2n35hlivcfpxbr1yxmsdir0ij28mn"
          "node_modules/@deepseek-ai/dsh-mcp-client")
-   (list "@deepseek-ai/dsh-mcp-manager" "0.2.2-rc.5"
-         "12ix3q9m5j76rn7l1zzz682240brv22zckb6xdxjr5nnggrav7c2"
+   (list "zod" "4.6.6"
+         "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
+         "node_modules/@deepseek-ai/dsh-mcp-client/node_modules/zod")
+   (list "@deepseek-ai/dsh-mcp-manager" "0.3.0-rc.4"
+         "0i1fp185rbvssjnr9cpkmkacp3vjr428jkxa00gz9gn0iqvqjczs"
          "node_modules/@deepseek-ai/dsh-mcp-manager")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-mcp-manager/node_modules/zod")
-   (list "@deepseek-ai/dsh-mcp-resources" "0.2.2-rc.5"
-         "1jc4a6r7qlm5y1mcbnkw77bjxbwp0qc61sb5yv2hy939fbyvy5l4"
+   (list "@deepseek-ai/dsh-mcp-resources" "0.3.0-rc.4"
+         "06fxw8fwfn4y43y4630mxcr5jaxr188dz6g74qnhgpp6r951lrb9"
          "node_modules/@deepseek-ai/dsh-mcp-resources")
-   (list "@deepseek-ai/dsh-message-feedback" "0.2.2-rc.5"
-         "028aa9imz3i5w6pmz5bmw5bmh82rijd6kmfpjbd1l59w6fqlsc1c"
+   (list "@deepseek-ai/dsh-message-feedback" "0.3.0-rc.4"
+         "0y86d6zy3bhwn49x74jfpgfi3bgrd8yqqqb4yaqvf2hkbv8l5nng"
          "node_modules/@deepseek-ai/dsh-message-feedback")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-message-feedback/node_modules/zod")
-   (list "@deepseek-ai/dsh-message-quotes" "0.2.2-rc.5"
-         "09zz5v4v5x06brs4vladbj65qrjh7ncx4q624nysicwmyxyg221q"
+   (list "@deepseek-ai/dsh-message-quotes" "0.3.0-rc.4"
+         "1v995z86n1qp6kjqvv3ccwb8wqh362588vg2zxxk26jir8f88nbz"
          "node_modules/@deepseek-ai/dsh-message-quotes")
-   (list "@deepseek-ai/dsh-native-command" "0.2.2-rc.5"
-         "0vn2ijfcp7lr9ac7b26sb9dmpxjv56ip4q480c31n91pk5kc5abq"
+   (list "@deepseek-ai/dsh-native-command" "0.3.0-rc.4"
+         "1rk64lqyndphm3x8wvy6cwwh7s6d19fz4hfi5n81287vgdq39pnm"
          "node_modules/@deepseek-ai/dsh-native-command")
-   (list "@deepseek-ai/dsh-office-kit" "0.2.2-rc.5"
-         "1gh95j8rvdniz2hryihgxyh4d8n34xf4vpl6vbnria75sjqdvb8y"
+   (list "@deepseek-ai/dsh-office-frame-forwarding-bundle" "0.3.0-rc.4"
+         "08jwj6yccw9wrc8mi3bj1g3ijkf0c1x8jw8c46nh4n0jpany96sb"
+         "node_modules/@deepseek-ai/dsh-office-frame-forwarding-bundle")
+   (list "@deepseek-ai/dsh-office-kit" "0.3.0-rc.4"
+         "101irhrwivlhsqz7978v4lwyl4nf5k8zqzlg4ks7w9gqgfwbkrb5"
          "node_modules/@deepseek-ai/dsh-office-kit")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-office-kit/node_modules/zod")
-   (list "@deepseek-ai/dsh-official-bundles" "0.2.2-rc.5"
-         "083d9mkf40qspd1zfmlv24sg244afi3ynrh114g6d9zx7cnbqfzy"
+   (list "@deepseek-ai/dsh-official-bundles" "0.3.0-rc.4"
+         "073dhf672p9355pi9ccqrx8f9wrsclnvnnj6wscprg2l701di0nl"
          "node_modules/@deepseek-ai/dsh-official-bundles")
-   (list "@deepseek-ai/dsh-otel" "0.2.2-rc.5"
-         "180frivrh8gm149d03hbs2hsz1w1b24a24nv6ag7xnkp307z99qy"
+   (list "@deepseek-ai/dsh-otel" "0.3.0-rc.4"
+         "08qfhks247b2716l2gr6lc1gamr6gaw6v6rphfikx03rhk90rkf9"
          "node_modules/@deepseek-ai/dsh-otel")
-   (list "@deepseek-ai/dsh-output-retention" "0.2.2-rc.5"
-         "0dc6jx0mfws0q1miapfj1152a3n2ahiyl1iplsncr3jsjhk23x85"
+   (list "@deepseek-ai/dsh-output-retention" "0.3.0-rc.4"
+         "0sm5a4n7n968lygyx23ccsr7r7pyak27kbvfdi62va2vsc34yq7y"
          "node_modules/@deepseek-ai/dsh-output-retention")
-   (list "@deepseek-ai/dsh-package-manifest" "0.2.2-rc.5"
-         "0swvdgdk26v8xr7vp9zpbdbwm3bjnh8g8yg9yl5kha38dbfqhhxs"
+   (list "@deepseek-ai/dsh-package-manifest" "0.3.0-rc.4"
+         "0a3rvqffnrvmgjyvikzp6i22bclv6k3zzikphkbi1zm08c18f29n"
          "node_modules/@deepseek-ai/dsh-package-manifest")
-   (list "@deepseek-ai/dsh-permission-presets" "0.2.2-rc.5"
-         "0lmvvivd9p83h38rj67x8gp05zbswrhrii2zjs4fqg84jcdpcvvj"
+   (list "@deepseek-ai/dsh-permission-presets" "0.3.0-rc.4"
+         "14i1bfyj6f88nix9g309s4mrfrphhxncbaycbm1gi6jckx1sxa9j"
          "node_modules/@deepseek-ai/dsh-permission-presets")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-permission-presets/node_modules/zod")
-   (list "@deepseek-ai/dsh-persona" "0.2.2-rc.5"
-         "0pb6zqqlnbf59gc8n9y970pcwhdfpxi2zhvpn3rbpa6nkkmq5fmx"
+   (list "@deepseek-ai/dsh-persona" "0.3.0-rc.4"
+         "0r1lqs0s4jdwljn5fpw5g8v0z4fc298mnjbcq3g9y0075yd80wnq"
          "node_modules/@deepseek-ai/dsh-persona")
-   (list "@deepseek-ai/dsh-personalized-recommendations" "0.2.2-rc.5"
-         "16c7693dhcx6bjg5mhr1g2yic982aj3qsq3bw2g6mn48ly46rdkd"
-         "node_modules/@deepseek-ai/dsh-personalized-recommendations")
-   (list "@deepseek-ai/dsh-plan-mode" "0.2.2-rc.5"
-         "0nv8q70qgzprkbfj7k2s1gnjxyphbm1yv4dxdraxc88lsxl3596c"
+   (list "@deepseek-ai/dsh-plan-mode" "0.3.0-rc.4"
+         "0c5ik8dpjqpvnbndf87cy9qw9wi3zqvl62ad31f5m1dvi34bkvpc"
          "node_modules/@deepseek-ai/dsh-plan-mode")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-plan-mode/node_modules/zod")
-   (list "@deepseek-ai/dsh-plugin-detail" "0.2.2-rc.5"
-         "128ajahhvw9178hf6v2qyxd8jdv39pcxblygzmgkbqf0fny5xpps"
+   (list "@deepseek-ai/dsh-plugin-detail" "0.3.0-rc.4"
+         "04zhasx476g8610k6p7rhljyh48zk41d3rirc1d1zxqvrkm9b9ph"
          "node_modules/@deepseek-ai/dsh-plugin-detail")
-   (list "@deepseek-ai/dsh-plugin-manager" "0.2.2-rc.5"
-         "0qh9xfg8lv49824v5im5jayakfp2v6q2blckv38yymi5s2l9nsnr"
+   (list "@deepseek-ai/dsh-plugin-manager" "0.3.0-rc.4"
+         "0fagw33hfd4601a4vpl76n9ahzwmzfa1wy4v6cinp6grxfksanqv"
          "node_modules/@deepseek-ai/dsh-plugin-manager")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-plugin-manager/node_modules/zod")
-   (list "@deepseek-ai/dsh-plugin-market" "0.2.2-rc.5"
-         "0y4m7xhxr3bcinldc5h8xnlb1qsfh7rislbdqmxmf74hkrwqp8lp"
+   (list "@deepseek-ai/dsh-plugin-market" "0.3.0-rc.4"
+         "01rgl739r53imh9qfdwlfsxqws8zla5rsqqqinkg3s44qlbbgwri"
          "node_modules/@deepseek-ai/dsh-plugin-market")
-   (list "@deepseek-ai/dsh-plugin-market-index" "0.2.2-rc.5"
-         "0703gy5rrkcn2fvlsdfkng35lsw1pm337nbm2wfmdp7cy4wmxgg4"
+   (list "@deepseek-ai/dsh-plugin-market-index" "0.3.0-rc.4"
+         "0zi9d8a8r3inrm1c91knwaqcqc8v6wr2kzj8kz1sc4h11b52wib7"
          "node_modules/@deepseek-ai/dsh-plugin-market-index")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-plugin-market/node_modules/zod")
-   (list "@deepseek-ai/dsh-plugin-package-inventory-deepseek" "0.2.2-rc.5"
-         "1aarzs6m98ki64dcpg8jr3ly9jbsqaf4vka4b8p555sixjvzxamc"
+   (list "@deepseek-ai/dsh-plugin-package-inventory-deepseek" "0.3.0-rc.4"
+         "1w8a7zxnasxpf30aq81ncdbm9ipcvggygwj18fibasgbkj65y0y7"
          "node_modules/@deepseek-ai/dsh-plugin-package-inventory-deepseek")
-   (list "@deepseek-ai/dsh-plugin-recommendations" "0.2.2-rc.5"
-         "034h6mbm8sbrpq7zzca1mcyfdhpyfri2gxmygpvvlm870vs1pzxv"
+   (list "@deepseek-ai/dsh-plugin-recommendations" "0.3.0-rc.4"
+         "14y08c5iild7xc1binaqrfdj91d46al762phfgww3p3zas96hkyq"
          "node_modules/@deepseek-ai/dsh-plugin-recommendations")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-plugin-recommendations/node_modules/zod")
-   (list "@deepseek-ai/dsh-ptc-runtime" "0.2.2-rc.5"
-         "03lb19n516drplw2m6k8jgc9gn40671nlapk6g85hzb9k4x8pgkr"
+   (list "@deepseek-ai/dsh-ptc-runtime" "0.3.0-rc.4"
+         "1scxg76v01v99dgc1a88ixdk5v1qsvb4s3rrq9g4x4ga1wscb2rg"
          "node_modules/@deepseek-ai/dsh-ptc-runtime")
-   (list "@deepseek-ai/dsh-ptc-runtime-node" "0.2.2-rc.5"
-         "1wnhgbdpb9gxpdpzbmyhnphgzv9npjgk89ir84xri77f1jp6vdma"
+   (list "@deepseek-ai/dsh-ptc-runtime-node" "0.3.0-rc.4"
+         "1vdp76f3z67h2phkmmw2lnihnscfvkxpwk4yzxvwrmapxaqcndk3"
          "node_modules/@deepseek-ai/dsh-ptc-runtime-node")
-   (list "@deepseek-ai/dsh-pwsh-local" "0.2.2-rc.5"
-         "075npf4zfh1g1dzn2rpv6hr69qrm87sy9vnsd7h62pal0snvka6w"
+   (list "@deepseek-ai/dsh-pwsh-local" "0.3.0-rc.4"
+         "00jbniisl4a9ng6zdsaq0fqqp8lvk8vsydsz7cmsl5gi2id3ncgs"
          "node_modules/@deepseek-ai/dsh-pwsh-local")
-   (list "@deepseek-ai/dsh-pwsh-sandbox" "0.2.2-rc.5"
-         "09p2ng1f292jga7ldklz06v866mirbvrqajq6kjzjyk594lnzgxq"
+   (list "@deepseek-ai/dsh-pwsh-sandbox" "0.3.0-rc.4"
+         "003jsjpyx972shpx2h5lfi8kzgj170p56lx7wqdkaxix8y7hnjmj"
          "node_modules/@deepseek-ai/dsh-pwsh-sandbox")
-   (list "@deepseek-ai/dsh-repeat-tool-reminder" "0.2.2-rc.5"
-         "14h2nbznl1qdhx2l3j0dzqqlxhfbqcgy4qs9ff2sq2gqa0s104ik"
+   (list "@deepseek-ai/dsh-read-aloud" "0.3.0-rc.4"
+         "003xgn2f3mgdzfmq77szzdjv78hl7d6a7yk485vc8wm691aa8yyh"
+         "node_modules/@deepseek-ai/dsh-read-aloud")
+   (list "@deepseek-ai/dsh-read-aloud-bundle" "0.3.0-rc.4"
+         "1g9azq6viz3f3p0n2mx92flki3pamimqbmmnbgznkgm7lq8cd7yj"
+         "node_modules/@deepseek-ai/dsh-read-aloud-bundle")
+   (list "zod" "4.6.6"
+         "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
+         "node_modules/@deepseek-ai/dsh-read-aloud/node_modules/zod")
+   (list "@deepseek-ai/dsh-repeat-tool-reminder" "0.3.0-rc.4"
+         "10whnwh6dhl3rfkrxw77sx4297379aws4y19hwyp36jvmcww6si4"
          "node_modules/@deepseek-ai/dsh-repeat-tool-reminder")
-   (list "@deepseek-ai/dsh-sandbox" "0.2.2-rc.5"
-         "0wh133ii4nn5c63l48yiyhs82ihbz1mbgxnyd76vy7118411cnk4"
+   (list "@deepseek-ai/dsh-sandbox" "0.3.0-rc.4"
+         "0mysvj9yi2b1nh815qik38lllwh7k8ln9r3qpxan5rl087bmscb5"
          "node_modules/@deepseek-ai/dsh-sandbox")
-   (list "@deepseek-ai/dsh-sandbox-local" "0.2.2-rc.5"
-         "070yfvln6rw1zcsj2cfcwj7d796ihzp5bf037cwvd05d4zc9cy35"
+   (list "@deepseek-ai/dsh-sandbox-local" "0.3.0-rc.4"
+         "1vjx3lcwcjsdp05x9z076qrvndwhfbc2m9ly0j2lpgqz47p3ixqx"
          "node_modules/@deepseek-ai/dsh-sandbox-local")
-   (list "@deepseek-ai/dsh-sandbox-policy" "0.2.2-rc.5"
-         "1gv07mh4r17ackmi3p7x8wkwx77x9pd76avyl8h3pcvyv1k83zwn"
+   (list "@deepseek-ai/dsh-sandbox-policy" "0.3.0-rc.4"
+         "1azr06z1vnrwfvmymy02w1adn0h0hnh0z1sk0wz5f2cwvy5iwhg9"
          "node_modules/@deepseek-ai/dsh-sandbox-policy")
+   (list "@deepseek-ai/dsh-sandbox-policy-git" "0.3.0-rc.4"
+         "1v529v8jr9f5lw03zkrrbh8nmns3y5mwfl2pm49i77d6yj2i7k30"
+         "node_modules/@deepseek-ai/dsh-sandbox-policy-git")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-sandbox-policy/node_modules/zod")
-   (list "@deepseek-ai/dsh-sandbox-windows-acl" "0.2.2-rc.5"
-         "1hfv1a696jcxal0jnvc26ca1q4n441f2170nkc0kyyhi0j1y6ij1"
+   (list "@deepseek-ai/dsh-sandbox-windows-acl" "0.3.0-rc.4"
+         "0vi13jya4qj34d1nz4gb90mjmnglkh4d8jrv3y5jlr1bmjk29f41"
          "node_modules/@deepseek-ai/dsh-sandbox-windows-acl")
-   (list "@deepseek-ai/dsh-schedule" "0.2.2-rc.5"
-         "1qkb31vjnwc8j5m45y3472sd31pf9mi7l90n17fvlks08zib5i7n"
+   (list "@deepseek-ai/dsh-schedule" "0.3.0-rc.4"
+         "0cbh88wv215v534cfyzjg5fg20v0qg7as8qlyh3pv24sh2qm7j6y"
          "node_modules/@deepseek-ai/dsh-schedule")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-schedule/node_modules/zod")
-   (list "@deepseek-ai/dsh-scope" "0.2.2-rc.5"
-         "0fjbfnkqc8l44ann1wvvagf4hxnr3h4s2i4s2i740hjnpxvfp9ys"
+   (list "@deepseek-ai/dsh-scope" "0.3.0-rc.4"
+         "1li12brqz0qliqx3m8w75i8y6mpi95sr7h848sbrh8acq19flydr"
          "node_modules/@deepseek-ai/dsh-scope")
-   (list "@deepseek-ai/dsh-sdk-app" "0.2.2-rc.5"
-         "0jhqz54sj5cprwp3prq89z4d8rf6c2xsqczw2hb25g85c90x7s9c"
+   (list "@deepseek-ai/dsh-sdk-app" "0.3.0-rc.4"
+         "1fwlrldsyfxwx5l5nm6cyrjwnplp57dcm6i3v8hilvfc7qj01q2a"
          "node_modules/@deepseek-ai/dsh-sdk-app")
-   (list "@deepseek-ai/dsh-sdk-jsonrpc-server" "0.2.2-rc.5"
-         "16w2d9dfaxv5smlfzz9wyph0br835rrjpmjbyrfwxh1hrd2jaxp3"
+   (list "@deepseek-ai/dsh-sdk-jsonrpc-server" "0.3.0-rc.4"
+         "0815gp3prma1lamm4h7cxllvyl762fnmg74zz9g5g0vfc3dmnd2l"
          "node_modules/@deepseek-ai/dsh-sdk-jsonrpc-server")
-   (list "@deepseek-ai/dsh-sdk-minimal" "0.2.2-rc.5"
-         "1yncndn6gqv0bhfh2vd8yppxrqjxkd1clyiscf9fd0ymb4glrghk"
+   (list "@deepseek-ai/dsh-sdk-minimal" "0.3.0-rc.4"
+         "1fgbjgcxlbahqd6y64101bfhnc78b1gqr5fc30bpdfdhr57v0ihw"
          "node_modules/@deepseek-ai/dsh-sdk-minimal")
-   (list "@deepseek-ai/dsh-sdk-protocol" "0.2.2-rc.5"
-         "1anvn8j9z63ikmgd413dldbz26cmg67s4rap9kzsn4gfh070pv1z"
+   (list "@deepseek-ai/dsh-sdk-preset" "0.3.0-rc.4"
+         "1cnpyqlmdd15yxazlw7mawg16yfcrjn6y1qab1rnx0qbs31mf9vf"
+         "node_modules/@deepseek-ai/dsh-sdk-preset")
+   (list "@deepseek-ai/dsh-sdk-protocol" "0.3.0-rc.4"
+         "19aqg272rhi9y7204hhr4m559ng148rsz44vy4ch3kbkjy5p96fz"
          "node_modules/@deepseek-ai/dsh-sdk-protocol")
-   (list "@deepseek-ai/dsh-session" "0.2.2-rc.5"
-         "1cyxizg6c87fh7g4rl3zlizf74kf876iiz332vrfkb8xhd9xcaai"
+   (list "@deepseek-ai/dsh-session" "0.3.0-rc.4"
+         "0fpniy196zfbg4dwvcyc0hn8wbywmk3q3kjhnc79vqwxy3j7inb5"
          "node_modules/@deepseek-ai/dsh-session")
-   (list "@deepseek-ai/dsh-session-checkpoint-policy" "0.2.2-rc.5"
-         "0vhbhqvjdsvls9mcrgw67kiiv1l913023ircaxs3lcshq3dpz4yr"
+   (list "@deepseek-ai/dsh-session-auto-resume" "0.3.0-rc.4"
+         "1b707qgcdd94rx3qb5znza2f6jy2shp71i15mn3dfxpjrb0rsvwc"
+         "node_modules/@deepseek-ai/dsh-session-auto-resume")
+   (list "zod" "4.6.6"
+         "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
+         "node_modules/@deepseek-ai/dsh-session-auto-resume/node_modules/zod")
+   (list "@deepseek-ai/dsh-session-checkpoint-policy" "0.3.0-rc.4"
+         "0ny44gz3080wrjgkxwg6dinfhfljn8h8i8idp4840yw209iaydc0"
          "node_modules/@deepseek-ai/dsh-session-checkpoint-policy")
-   (list "@deepseek-ai/dsh-session-format" "0.2.2-rc.5"
-         "0wdacmz5fp4i9lmyhiiza2hj57abb2iw5zqiyvk5w0nhnsd0wj8g"
+   (list "@deepseek-ai/dsh-session-data" "0.3.0-rc.4"
+         "02rigxv5hb5nd2df9jrmjm1q9mjl2s8cnizhldg023clspcaxs64"
+         "node_modules/@deepseek-ai/dsh-session-data")
+   (list "@deepseek-ai/dsh-session-data-persisted" "0.3.0-rc.4"
+         "109pb69c08dgf4mvhzbcydlbvpk1vnqbdsdd2zlyyz06cz4ij4nc"
+         "node_modules/@deepseek-ai/dsh-session-data-persisted")
+   (list "zod" "4.6.6"
+         "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
+         "node_modules/@deepseek-ai/dsh-session-data/node_modules/zod")
+   (list "@deepseek-ai/dsh-session-format" "0.3.0-rc.4"
+         "05filb14lp528m402y81kr30lv0mpk1k5mzaymx6ylva8bpvzimr"
          "node_modules/@deepseek-ai/dsh-session-format")
-   (list "@deepseek-ai/dsh-session-format-catalog" "0.2.2-rc.5"
-         "0ibz2walr4iyyid7a7xxlv96f3ihialwy0zyvhsl1mgbjqj4w0w4"
+   (list "@deepseek-ai/dsh-session-format-catalog" "0.3.0-rc.4"
+         "16j2rbqmzaqrxjmzb6nwl32xdsl1md5w7zpapmwqm5jv4hwrhgbq"
          "node_modules/@deepseek-ai/dsh-session-format-catalog")
-   (list "@deepseek-ai/dsh-session-format-v0-to-v1" "0.2.2-rc.5"
-         "1afrwin4fhkqjssvcm4r6bwis1hj196kc1552546a2g8rhyksd9j"
+   (list "@deepseek-ai/dsh-session-format-v0-to-v1" "0.3.0-rc.4"
+         "05dfh60m14770cmbmq56vimsqvh9s8fiizamxmlmriz7fx1h1jps"
          "node_modules/@deepseek-ai/dsh-session-format-v0-to-v1")
-   (list "@deepseek-ai/dsh-session-format-v1-to-v2" "0.2.2-rc.5"
-         "01j84dzzyv4f26gzc7dca7nxcmwpkwmyfmpd68753yar375l9fh4"
+   (list "@deepseek-ai/dsh-session-format-v1-to-v2" "0.3.0-rc.4"
+         "0wlcd0xy3bczb2n9b40y3087cg12i44jyfhdzr05yj1inzmwj92g"
          "node_modules/@deepseek-ai/dsh-session-format-v1-to-v2")
-   (list "@deepseek-ai/dsh-session-format-v2-to-v3" "0.2.2-rc.5"
-         "1vjh26fxkr66xvlfi6lz7s0q9214cblpbhsjw5qdig91g8cwjy21"
+   (list "@deepseek-ai/dsh-session-format-v2-to-v3" "0.3.0-rc.4"
+         "1ns4fd4yx6969naxq7sx2p68799h2w5v3gs2ss76fcmy8j2ff4za"
          "node_modules/@deepseek-ai/dsh-session-format-v2-to-v3")
-   (list "@deepseek-ai/dsh-session-format-v3-to-v4" "0.2.2-rc.5"
-         "14zddc3vcbbl7if6jmsi5wfh61m194f4crzpmb5vs7y1baf7xmlb"
+   (list "@deepseek-ai/dsh-session-format-v3-to-v4" "0.3.0-rc.4"
+         "1g5qlkz2ql0bjgzl4mhqk6yrd7342myk8vb605xpz2dird28pm7a"
          "node_modules/@deepseek-ai/dsh-session-format-v3-to-v4")
-   (list "@deepseek-ai/dsh-session-log-deepseek" "0.2.2-rc.5"
-         "1q05mm60gy4fg98y5m91pc1sv6dk219f4jk336syp0appg4chq22"
+   (list "@deepseek-ai/dsh-session-log-deepseek" "0.3.0-rc.4"
+         "0scs3m9barvjfsqxfb4ym08iyp6cv9k927as1aixjkk7i8f1a0dg"
          "node_modules/@deepseek-ai/dsh-session-log-deepseek")
-   (list "@deepseek-ai/dsh-session-log-export" "0.2.2-rc.5"
-         "0ab8zqbjfycq0kds702blkjam9ah60n2kqvqlc87css0xhf2g0d1"
+   (list "@deepseek-ai/dsh-session-log-export" "0.3.0-rc.4"
+         "1jdyjqd4mljslw9d535gfnvc9cb1qass5gijxpjyy4c54fl9dryy"
          "node_modules/@deepseek-ai/dsh-session-log-export")
-   (list "@deepseek-ai/dsh-session-persistence" "0.2.2-rc.5"
-         "1cjr0k5z6ix22snbhk40kbqlncf7xwq7i1nlrzbc0mn2mng6bby1"
+   (list "@deepseek-ai/dsh-session-persistence" "0.3.0-rc.4"
+         "1x7i1nvdl74mcx9w8y0c96s59fcmrb2i535wac9ayy53xwh00k4x"
          "node_modules/@deepseek-ai/dsh-session-persistence")
-   (list "@deepseek-ai/dsh-session-persistence-jsonl" "0.2.2-rc.5"
-         "177a575mb1zgmig33h8bs4sara6vz42619l4hzr9phcpf59mi9xk"
+   (list "@deepseek-ai/dsh-session-persistence-jsonl" "0.3.0-rc.4"
+         "0a8hn1xqpdsdy25rbw1nmzidagn0b3g1qb1iaqw3cd1gbs1dp02a"
          "node_modules/@deepseek-ai/dsh-session-persistence-jsonl")
-   (list "@deepseek-ai/dsh-session-projection" "0.2.2-rc.5"
-         "0glps8cj53wadawr1hk31m7hh0bz0vbl774mzhh8w79940d4a1zm"
+   (list "@deepseek-ai/dsh-session-persistence-sqlite" "0.3.0-rc.4"
+         "1xy1fiv0cq388xc6q8961ahycd6a3gkxhprxafv6svh0spygv377"
+         "node_modules/@deepseek-ai/dsh-session-persistence-sqlite")
+   (list "zod" "4.6.6"
+         "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
+         "node_modules/@deepseek-ai/dsh-session-persistence-sqlite/node_modules/zod")
+   (list "@deepseek-ai/dsh-session-projection" "0.3.0-rc.4"
+         "1w1m80wpl6ppj1slidwmj6mknsrprigng6dhbwd35jchj7zyykbr"
          "node_modules/@deepseek-ai/dsh-session-projection")
-   (list "@deepseek-ai/dsh-session-projection-cache" "0.2.2-rc.5"
-         "134v1vaq52iil2f5h36775zkv07sh2j1bzr8bwjap7lcz8w6za2k"
+   (list "@deepseek-ai/dsh-session-projection-cache" "0.3.0-rc.4"
+         "0nwia5z7d0s3rcglhp479j0ikn1jv4awlslvmihyp12k6m6ghbr3"
          "node_modules/@deepseek-ai/dsh-session-projection-cache")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
@@ -1010,333 +1208,396 @@ becomes \"node-modules-img-sharp-linux-x64\"."
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-session-projection/node_modules/zod")
-   (list "@deepseek-ai/dsh-session-query" "0.2.2-rc.5"
-         "0zqxpk58w75wk9fj2z9x6j6ibp8fm3dq1cljrpnl1x5fx9glqzwg"
+   (list "@deepseek-ai/dsh-session-query" "0.3.0-rc.4"
+         "0061adjdms13pylyp2q7s3qd7n7lxzilzgainfg0141vk8awacpp"
          "node_modules/@deepseek-ai/dsh-session-query")
-   (list "@deepseek-ai/dsh-session-query-sqlite" "0.2.2-rc.5"
-         "0vq8hsd5wbz242g2ak1j71s67ds28l1vrkylc12icl4vwg2rm250"
+   (list "@deepseek-ai/dsh-session-query-sqlite" "0.3.0-rc.4"
+         "022fzgv31c6ibv3q6r4yg63hh96z2mb2axba7przmq2fpmvfm8r7"
          "node_modules/@deepseek-ai/dsh-session-query-sqlite")
-   (list "@deepseek-ai/dsh-session-reference" "0.2.2-rc.5"
-         "032xzlmiaa6c5xdlwfs8ayylmmsn50rasjpxf3y47bfc1d8szy34"
+   (list "zod" "4.6.6"
+         "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
+         "node_modules/@deepseek-ai/dsh-session-query/node_modules/zod")
+   (list "@deepseek-ai/dsh-session-reference" "0.3.0-rc.4"
+         "0qvvqjig2hklflk8j3gsr8w8hxnx5nn2cfn5bq5grsy6nlwqwzag"
          "node_modules/@deepseek-ai/dsh-session-reference")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-session-reference/node_modules/zod")
-   (list "@deepseek-ai/dsh-session-stats" "0.2.2-rc.5"
-         "0ca09bhb533ix1cwq2hndsvr7w38gb9xhhplgs75vdkw7f3kad9n"
+   (list "@deepseek-ai/dsh-session-stats" "0.3.0-rc.4"
+         "0wlkdvfp73ylmsa224cmdlwfacyp8s2d65zk70y0shc894nk5wkn"
          "node_modules/@deepseek-ai/dsh-session-stats")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-session-stats/node_modules/zod")
-   (list "@deepseek-ai/dsh-session-telemetry" "0.2.2-rc.5"
-         "1qkxqnya0d81dswr9wz5fghanvlb5ns982vg8x0mijyamcz4ms46"
+   (list "@deepseek-ai/dsh-session-store" "0.3.0-rc.4"
+         "0vlr8sksgpx1f6f4f2z1llmd5g5vcjvqdqq3gbpxmjvqcgxl3l0q"
+         "node_modules/@deepseek-ai/dsh-session-store")
+   (list "@deepseek-ai/dsh-session-telemetry" "0.3.0-rc.4"
+         "1nfkjvb082gw70ysc913ismvgx1dws4rjr8famy56mg7d7x4fkh6"
          "node_modules/@deepseek-ai/dsh-session-telemetry")
-   (list "@deepseek-ai/dsh-session-telemetry-otel" "0.2.2-rc.5"
-         "07mxd9dqc19f58k4aav5bcdqdjg082gvx3qxhxnywvwhr4pnxybs"
+   (list "@deepseek-ai/dsh-session-telemetry-otel" "0.3.0-rc.4"
+         "0mray2gis2b4gd5lkpzbc6cb3w1glbbpw1gl8qi3ygxxccpn6fz4"
          "node_modules/@deepseek-ai/dsh-session-telemetry-otel")
-   (list "@deepseek-ai/dsh-session-title" "0.2.2-rc.5"
-         "1k9c9iav7r9hr874n0biacwx5wfc04q63hvz8qam38pvz6ghm7ch"
+   (list "@deepseek-ai/dsh-session-title" "0.3.0-rc.4"
+         "01c9inkffz5axhzxz9s8409z8x4b7ljvv0kwsbwfd9c9zsjxciq2"
          "node_modules/@deepseek-ai/dsh-session-title")
-   (list "@deepseek-ai/dsh-session-title-all-prompts-llm" "0.2.2-rc.5"
-         "1hp9g1vb62lnh36dlqjnbdyvqaz0rripqrnxzfjbz76zbvvrn99g"
+   (list "@deepseek-ai/dsh-session-title-all-prompts-llm" "0.3.0-rc.4"
+         "11k9r0w3rii17dmg7iz0bxnkn2jsxhvyjypsxv7jhng07v6jgh79"
          "node_modules/@deepseek-ai/dsh-session-title-all-prompts-llm")
-   (list "@deepseek-ai/dsh-session-title-first-prompt-llm" "0.2.2-rc.5"
-         "1dczgpc10fd7wqfa279n6jsryqhzrb2a20hf7x4gk9pfzgwz153y"
+   (list "@deepseek-ai/dsh-session-title-first-prompt-llm" "0.3.0-rc.4"
+         "0f7d2d2001m8gc31p5kg01in0i9yw9gskc55768arz1cpzmvrcq1"
          "node_modules/@deepseek-ai/dsh-session-title-first-prompt-llm")
-   (list "@deepseek-ai/dsh-session-title-llm" "0.2.2-rc.5"
-         "13fki17cryb10rp8x3952yph3z44mlkcydbsm755xc0xqsdx2j1g"
+   (list "@deepseek-ai/dsh-session-title-llm" "0.3.0-rc.4"
+         "0p5n8shp1spz5pcjnzsr0n1yc4llikap0qaj16x21l4kkxjpsgza"
          "node_modules/@deepseek-ai/dsh-session-title-llm")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-session-title/node_modules/zod")
-   (list "@deepseek-ai/dsh-session-turn-outline" "0.2.2-rc.5"
-         "0i2am0piz8pafrhryiabxj5v68ssaz7s0rvlkyiqx1zdf99zd8gf"
+   (list "@deepseek-ai/dsh-session-turn-outline" "0.3.0-rc.4"
+         "11jvx861c6bdshypw9yb21jmc2xnxnjb23yvcy4kgpvdanyw3lhv"
          "node_modules/@deepseek-ai/dsh-session-turn-outline")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-session-turn-outline/node_modules/zod")
-   (list "@deepseek-ai/dsh-settings" "0.2.2-rc.5"
-         "1zppl8w7anh8yzlac15spjjkq62zwn131g97vxfzpghhxngwqj7r"
+   (list "@deepseek-ai/dsh-settings" "0.3.0-rc.4"
+         "014ir30wl20bs4340r1jhng01kkypm7r91x3rqahrclh6360rqg4"
          "node_modules/@deepseek-ai/dsh-settings")
-   (list "@deepseek-ai/dsh-shell" "0.2.2-rc.5"
-         "0hhd6yi562klx8c7zd3zkc5gsaqmva97g424lv946xr2p6a593ia"
+   (list "@deepseek-ai/dsh-shared-texture" "0.3.0-rc.4"
+         "0l4xiga35npfc3kkh6bbx64kv425y2wfkpnw36jwx2qynf9zz9m6"
+         "node_modules/@deepseek-ai/dsh-shared-texture")
+   (list "@deepseek-ai/dsh-shell" "0.3.0-rc.4"
+         "1jmqy8plpy6zls8ny5j96pr0zzzahch94jszs73k7sxacxh2irvw"
          "node_modules/@deepseek-ai/dsh-shell")
-   (list "@deepseek-ai/dsh-shell-env" "0.2.2-rc.5"
-         "022l5r184klqn8aziwj56wzcy9grgg1vwk3v9xd8jfs16n5qpvyc"
+   (list "@deepseek-ai/dsh-shell-env" "0.3.0-rc.4"
+         "0rryyc2pcz9r345jgqnqygw1yi174vrr2m79m8ww917583zppw1g"
          "node_modules/@deepseek-ai/dsh-shell-env")
-   (list "@deepseek-ai/dsh-skill" "0.2.2-rc.5"
-         "1bp7nn986vvdm2wnmmdcc5yx31cjw79yz8jl3l6y7mcaq9zgvbjk"
+   (list "@deepseek-ai/dsh-skill" "0.3.0-rc.4"
+         "1305asyjmyx669fxl2c5b1rz8qgjn1xxcyngw55274hl3pkk25hq"
          "node_modules/@deepseek-ai/dsh-skill")
-   (list "@deepseek-ai/dsh-skill-badge" "0.2.2-rc.5"
-         "0jkamkv9n375nskax07gr88hc8cx9s6hl128mx2akih9xc8wa8ng"
+   (list "@deepseek-ai/dsh-skill-badge" "0.3.0-rc.4"
+         "1ryny13fi8f250445ii5pmd5cd6avrqwg4cxabmnnn4qa23xbdib"
          "node_modules/@deepseek-ai/dsh-skill-badge")
-   (list "@deepseek-ai/dsh-skill-filesystem" "0.2.2-rc.5"
-         "03qm2hn8zcr0ggzschfnlnkh7mbn8kxfaf8bbx29bb7wa8ys8xm2"
+   (list "@deepseek-ai/dsh-skill-filesystem" "0.3.0-rc.4"
+         "0430kg74j87apnlmi5m4gs6wc8yzyhvfn6hcj4h9x3m8pmi1i0df"
          "node_modules/@deepseek-ai/dsh-skill-filesystem")
-   (list "@deepseek-ai/dsh-skill-office" "0.2.2-rc.5"
-         "0s858pqgkacwv6hi3xbh4gk1d0szicfncb5l3zmcn3cbnkz1i74d"
+   (list "zod" "4.6.6"
+         "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
+         "node_modules/@deepseek-ai/dsh-skill-filesystem/node_modules/zod")
+   (list "@deepseek-ai/dsh-skill-office" "0.3.0-rc.4"
+         "0fafr310xkq6x51jx8g7jkg7z0sjksh5fxcjsnyp7qbbgyp95x0s"
          "node_modules/@deepseek-ai/dsh-skill-office")
-   (list "@deepseek-ai/dsh-spill" "0.2.2-rc.5"
-         "11l30a0divc488q8sbf7np0xv2la4bdbgc45f83x148bipw5xr9n"
+   (list "@deepseek-ai/dsh-speech-to-text-deepseek" "0.3.0-rc.4"
+         "1xlh15syl0y0bgjjj1g661fgq2xnfws3rckn93c44gig001hxfn6"
+         "node_modules/@deepseek-ai/dsh-speech-to-text-deepseek")
+   (list "zod" "4.6.6"
+         "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
+         "node_modules/@deepseek-ai/dsh-speech-to-text-deepseek/node_modules/zod")
+   (list "@deepseek-ai/dsh-spill" "0.3.0-rc.4"
+         "0zjin39fwy5w8f3zwi89d6y8kd67mv2mips426yj6hibibhxhkrq"
          "node_modules/@deepseek-ai/dsh-spill")
-   (list "@deepseek-ai/dsh-spill-local" "0.2.2-rc.5"
-         "1sj32d56vp6zgqvbdcfkbs1fc5hc4fhc1x3iwl8wwr0mvf3pri3z"
+   (list "@deepseek-ai/dsh-spill-local" "0.3.0-rc.4"
+         "15m7w0gax3s6qhzqz7v8dpn0qvrwhyskz2vx3rdqp154bc8fi4vl"
          "node_modules/@deepseek-ai/dsh-spill-local")
-   (list "@deepseek-ai/dsh-spill-policy" "0.2.2-rc.5"
-         "1g51a4vdgzrcs8a1180bca1kh9by6i00n4d5y305i5jpwp87iklh"
+   (list "@deepseek-ai/dsh-spill-policy" "0.3.0-rc.4"
+         "1sa8d86gp1py31las2yysdl2nb96grfyjblhq65fbd8jxsfxv14b"
          "node_modules/@deepseek-ai/dsh-spill-policy")
-   (list "@deepseek-ai/dsh-storage" "0.2.2-rc.5"
-         "1c9rlkcas024ivcngjcznqrd3g55skbhg29i2rn6wa0d27m3mbw3"
+   (list "@deepseek-ai/dsh-storage" "0.3.0-rc.4"
+         "1hzgjkp093pmhf2p8ypwzdcxrsaxj26vvfrsb1x7lk6r6y2wq4mn"
          "node_modules/@deepseek-ai/dsh-storage")
-   (list "@deepseek-ai/dsh-storage-domain" "0.2.2-rc.5"
-         "17rl5m6vbqzl0pkdkc8mlpw5kz0iy1hsq32m9d88ahadqy8yl0cq"
+   (list "@deepseek-ai/dsh-storage-domain" "0.3.0-rc.4"
+         "164iiz6vqnq3mnnlxnx5qhv6yk3pjv6cc4v9y03p7za193xwjsd9"
          "node_modules/@deepseek-ai/dsh-storage-domain")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-storage-domain/node_modules/zod")
-   (list "@deepseek-ai/dsh-storage-json" "0.2.2-rc.5"
-         "0nrrbrqja6smnc4ykmnyabla73dyk1cf1jmnqsm1s2l6yc0sr88c"
+   (list "@deepseek-ai/dsh-storage-json" "0.3.0-rc.4"
+         "196wd7np8835dbdd6lnl0wlmbbxw9w0ykslfys7s4cynqmhnrp7a"
          "node_modules/@deepseek-ai/dsh-storage-json")
-   (list "@deepseek-ai/dsh-subagent" "0.2.2-rc.5"
-         "05y3ip6qspwr6bjyqrhrjhrgfkrddk7gj01j4ap7bk7xaqpmq8h9"
+   (list "@deepseek-ai/dsh-subagent" "0.3.0-rc.4"
+         "1cfrvyrqqrgcfwcwdvl5a8qcl4yy098wqky4zjyb4l5a9gz5bmgz"
          "node_modules/@deepseek-ai/dsh-subagent")
-   (list "@deepseek-ai/dsh-subagent-fork-in-process" "0.2.2-rc.5"
-         "04l76v6nnarlkh6xhqixc5v9rj2w6q7c7s8x95x63z0jgv54rcx6"
+   (list "@deepseek-ai/dsh-subagent-fork-in-process" "0.3.0-rc.4"
+         "0hisgr5280f649np5s7lwlhhivlb818br7a161932xlwn7zd64y9"
          "node_modules/@deepseek-ai/dsh-subagent-fork-in-process")
-   (list "@deepseek-ai/dsh-subagent-spawn-in-process" "0.2.2-rc.5"
-         "0ssv3qrq4l5jzxxs66jnl935fbk7vr4c7b6f9c16k8ymqn7g5h8y"
+   (list "@deepseek-ai/dsh-subagent-spawn-in-process" "0.3.0-rc.4"
+         "123kj8iirq1cycyjadyw26pjbqmjp93751md4gqgrflq8rzsf6zb"
          "node_modules/@deepseek-ai/dsh-subagent-spawn-in-process")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-subagent/node_modules/zod")
-   (list "@deepseek-ai/dsh-subprocess" "0.2.2-rc.5"
-         "0r2kciy5i4ydkc3d5hjjl8cjkrj4qnmb6lrqfyn2psski19v11nf"
+   (list "@deepseek-ai/dsh-subprocess" "0.3.0-rc.4"
+         "1ija7lfh6kn8lkybz0dzfr61pi1ghjcax3ax1lnyj87bynglaspc"
          "node_modules/@deepseek-ai/dsh-subprocess")
-   (list "@deepseek-ai/dsh-subprocess-local" "0.2.2-rc.5"
-         "05mi4zmz4yr7faa10kvmxw0b3g86x25r2ppjj84lg9zvc9d015np"
+   (list "@deepseek-ai/dsh-subprocess-local" "0.3.0-rc.4"
+         "12i4af8a6dkphfvy5rmdw0zas0vz7gdmk3rkijl0hl33bwd0hz5d"
          "node_modules/@deepseek-ai/dsh-subprocess-local")
-   (list "@deepseek-ai/dsh-system-prompt" "0.2.2-rc.5"
-         "0zfs5l9h8zxfy45gp7d60y522zl34l4zy6rlv9a5r8bzwsjibl6v"
+   (list "@deepseek-ai/dsh-system-prompt" "0.3.0-rc.4"
+         "1p78qcgllq6vfl0akqzvka5vwhwwx8abdq1lpiqpdd6h6hb2jhwh"
          "node_modules/@deepseek-ai/dsh-system-prompt")
-   (list "@deepseek-ai/dsh-terminal" "0.2.2-rc.5"
-         "0mj06z7x8ymb3lkxf32h20ppn1rn8w9m7v5ba54m0bzjkyfh46gk"
+   (list "zod" "4.6.6"
+         "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
+         "node_modules/@deepseek-ai/dsh-system-prompt/node_modules/zod")
+   (list "@deepseek-ai/dsh-terminal" "0.3.0-rc.4"
+         "0wx1ig04a7zib9n5j32vdwy9qp0cw8ycwkwajfpwcniibsaalc10"
          "node_modules/@deepseek-ai/dsh-terminal")
-   (list "@deepseek-ai/dsh-terminal-bash" "0.2.2-rc.5"
-         "1j9hp12pcd9lh86a6d2h5mjdpgi5vhzkh3sgwrqg1vsdi502mgpm"
+   (list "@deepseek-ai/dsh-terminal-bash" "0.3.0-rc.4"
+         "01g2ly0xaf51msi78wzahzlsch1hr6z27181qpsf71655xn8qjg7"
          "node_modules/@deepseek-ai/dsh-terminal-bash")
-   (list "@deepseek-ai/dsh-terminal-panel" "0.2.2-rc.5"
-         "05n8npb3vgs2s1nyzj3ls5ydp9yh851zb5fzz7yv45alvmkf7qdh"
+   (list "@deepseek-ai/dsh-terminal-panel" "0.3.0-rc.4"
+         "1sajq6y14sqhl8h1rjvif8jki25y2h40smqb733jrw1p55a2wmwh"
          "node_modules/@deepseek-ai/dsh-terminal-panel")
-   (list "@deepseek-ai/dsh-time-context" "0.2.2-rc.5"
-         "0gvadk433mqm89pqilwimy5fx3vkfbm9945fnibqd37b0z8382gj"
+   (list "@deepseek-ai/dsh-text-to-speech" "0.3.0-rc.4"
+         "13gigjw1qqblk2yfymriigdb5agwp6ijcl30jcaqr1k7b296d0hl"
+         "node_modules/@deepseek-ai/dsh-text-to-speech")
+   (list "@deepseek-ai/dsh-text-to-speech-deepseek" "0.3.0-rc.4"
+         "1jpa7h1smh9k6fs00gj57q7ijah4pwfzrgfqgv2ivszsfs20gzf0"
+         "node_modules/@deepseek-ai/dsh-text-to-speech-deepseek")
+   (list "zod" "4.6.6"
+         "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
+         "node_modules/@deepseek-ai/dsh-text-to-speech-deepseek/node_modules/zod")
+   (list "@deepseek-ai/dsh-time-context" "0.3.0-rc.4"
+         "0z3rpvdavy2fwcbjb5yhf27iar66zh571d9pdnxsa639ycnyn2hh"
          "node_modules/@deepseek-ai/dsh-time-context")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-time-context/node_modules/zod")
-   (list "@deepseek-ai/dsh-timeout" "0.2.2-rc.5"
-         "0nwqg0rj5yajs0m4jknrw8xscsyvxvpa1fr6w6j373lzf5chk99f"
+   (list "@deepseek-ai/dsh-timeline" "0.3.0-rc.4"
+         "1y01nyljm3v5jxfzis2aj8z5py1ff5l3bbaa543rgl76d1zwwgd2"
+         "node_modules/@deepseek-ai/dsh-timeline")
+   (list "zod" "4.6.6"
+         "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
+         "node_modules/@deepseek-ai/dsh-timeline/node_modules/zod")
+   (list "@deepseek-ai/dsh-timeout" "0.3.0-rc.4"
+         "11zylp2xs1b7rfb84c22nz10wx67qp54zlkqyg9gn8m45kb5gxas"
          "node_modules/@deepseek-ai/dsh-timeout")
-   (list "@deepseek-ai/dsh-tmux-context" "0.2.2-rc.5"
-         "06n5gd5sarbpzfa5hzaw0m8pjhilgwssg7m9sarb0sgg5rcm2x70"
+   (list "@deepseek-ai/dsh-tmux-context" "0.3.0-rc.4"
+         "1gx45ry1drai6826z4ynw77nwqzwjhf1wa6xdkf3zvcsw3ahlfbr"
          "node_modules/@deepseek-ai/dsh-tmux-context")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-tmux-context/node_modules/zod")
-   (list "@deepseek-ai/dsh-token-meter" "0.2.2-rc.5"
-         "11x03h23i1v3jdaw3gjw1kr4d37b2d7axa8j2gw9rkhikf3q9dja"
+   (list "@deepseek-ai/dsh-token-meter" "0.3.0-rc.4"
+         "0x0dgld1g3rix78znzp8a0xip16j8wrqiwh08ndwnn6ib3qn0n6s"
          "node_modules/@deepseek-ai/dsh-token-meter")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-token-meter/node_modules/zod")
-   (list "@deepseek-ai/dsh-tool-agent-team" "0.2.2-rc.5"
-         "0858h0283q8gv7191hm4z4jm8qadj7xrnsxsics22gnzv9arnfhi"
+   (list "@deepseek-ai/dsh-tool-agent-team" "0.3.0-rc.4"
+         "1534c9rwdpq2rv7asvwc2p1vvxlm3lgj0xqvhymi728gx331445l"
          "node_modules/@deepseek-ai/dsh-tool-agent-team")
-   (list "@deepseek-ai/dsh-tool-ask-user" "0.2.2-rc.5"
-         "1vvx1z0j2s396b7g2d9m1rg0z29638v9rckr8ffxbayp5djxrj13"
+   (list "@deepseek-ai/dsh-tool-ask-user" "0.3.0-rc.4"
+         "1ga7xqzhdjcbqprhcml9d3zydb7a3vwvpzsnj2042g6jrp5a0gnv"
          "node_modules/@deepseek-ai/dsh-tool-ask-user")
-   (list "@deepseek-ai/dsh-tool-bash" "0.2.2-rc.5"
-         "1afgpwxginmxv2sccay712k058czixmq44hcnaqdmxj22kczyc6i"
+   (list "@deepseek-ai/dsh-tool-bash" "0.3.0-rc.4"
+         "13h2z26j31wngbaqq2zjqdgifh8c1aa9rppvgjkd6y33fnxs5x04"
          "node_modules/@deepseek-ai/dsh-tool-bash")
-   (list "@deepseek-ai/dsh-tool-bash-persistent" "0.2.2-rc.5"
-         "14vq64b2yza59b2dp5dhz9yv486yna208406gqkvi7fnr5a8vkf9"
+   (list "@deepseek-ai/dsh-tool-bash-persistent" "0.3.0-rc.4"
+         "0yymmlbigxnbdis69p4l79y5isgw2fc5dpwyrz47zc74277b91py"
          "node_modules/@deepseek-ai/dsh-tool-bash-persistent")
-   (list "@deepseek-ai/dsh-tool-call-timeout-policy" "0.2.2-rc.5"
-         "1mhmr345562wdsdvdl4p7r02kwdqlnja0m0fr1hk6ypq8kwrfr7i"
-         "node_modules/@deepseek-ai/dsh-tool-call-timeout-policy")
-   (list "@deepseek-ai/dsh-tool-cordis" "0.2.2-rc.5"
-         "0xn1pp480c213xz1izxcz9qb61ms3sdv02hnn3f2sq3jp8bj5fws"
-         "node_modules/@deepseek-ai/dsh-tool-cordis")
-   (list "@deepseek-ai/dsh-tool-executor-native" "0.2.2-rc.5"
-         "11w1rmym8b5c8g35v6qv4h3vikcx9crap75j6c6idcr0fr7bvwkk"
-         "node_modules/@deepseek-ai/dsh-tool-executor-native")
-   (list "@deepseek-ai/dsh-tool-executor-ptc" "0.2.2-rc.5"
-         "0knhrzpja59r5fw9l6id3vmxniw956q96jbr9qqvr6p49rdmmyxa"
-         "node_modules/@deepseek-ai/dsh-tool-executor-ptc")
-   (list "@deepseek-ai/dsh-tool-fs" "0.2.2-rc.5"
-         "19ywckbphj5al1nfiwbw3lf0xl0pj4s6x4wxlzhwpj3na3zzx5id"
-         "node_modules/@deepseek-ai/dsh-tool-fs")
-   (list "@deepseek-ai/dsh-tool-fs-search" "0.2.2-rc.5"
-         "0pqhndkhax82x0hmfnni2zrmffck64sak4k21fj8s62gyjgcgbxf"
-         "node_modules/@deepseek-ai/dsh-tool-fs-search")
-   (list "@deepseek-ai/dsh-tool-goal" "0.2.2-rc.5"
-         "1j20vcyxcap6r9z0mfrsclly3w7qnpm4g1hbrjqrq38zf74x15by"
-         "node_modules/@deepseek-ai/dsh-tool-goal")
-   (list "@deepseek-ai/dsh-tool-jobs" "0.2.2-rc.5"
-         "1fj4hrd6grl1jx581pzi58jcccdq86mx4mw1mla0xhzncv9qaijz"
-         "node_modules/@deepseek-ai/dsh-tool-jobs")
-   (list "@deepseek-ai/dsh-tool-office" "0.2.2-rc.5"
-         "1a4s8fzf7kcsgm1qrjyc4m83ban794gdy7j6p9mj6nzwbxhz9cwy"
-         "node_modules/@deepseek-ai/dsh-tool-office")
-   (list "@deepseek-ai/dsh-tool-present" "0.2.2-rc.5"
-         "00bpzsmrpqxsh4jnfjfzq2l37634vmvrdc1nlhjq3262msppc5g0"
-         "node_modules/@deepseek-ai/dsh-tool-present")
-   (list "@deepseek-ai/dsh-tool-pwsh" "0.2.2-rc.5"
-         "0zcviq61cv17m6f3khjd3wq035aw7qp7mml01gzjxcpmcv4bb7yb"
-         "node_modules/@deepseek-ai/dsh-tool-pwsh")
-   (list "@deepseek-ai/dsh-tool-pwsh-persistent" "0.2.2-rc.5"
-         "00xdzkqav22vcccfdpx633ijc8h42libk5jjz31l4b95fqwgh8ry"
-         "node_modules/@deepseek-ai/dsh-tool-pwsh-persistent")
-   (list "@deepseek-ai/dsh-tool-ralph" "0.2.2-rc.5"
-         "1x03ipjkzywcmryqayc25r9pzvf7l8x9vcj86fzyrybmrl0jfgx5"
-         "node_modules/@deepseek-ai/dsh-tool-ralph")
-   (list "@deepseek-ai/dsh-tool-schedule" "0.2.2-rc.5"
-         "06ji71b8ll3wvy6ghcvfa6l48ky63r1ky93y24byw9yf2vgrb63n"
-         "node_modules/@deepseek-ai/dsh-tool-schedule")
-   (list "@deepseek-ai/dsh-tool-session-query" "0.2.2-rc.5"
-         "0nwxji3pz8bwg40v69z9m3nyf6xqsfsg8g08p36y4x0n6fxq9igh"
-         "node_modules/@deepseek-ai/dsh-tool-session-query")
-   (list "@deepseek-ai/dsh-tool-skill" "0.2.2-rc.5"
-         "158gvb2p53wjz2jhlx96nscha8ra9nv28jamsrirh43lv4qf8ky6"
-         "node_modules/@deepseek-ai/dsh-tool-skill")
-   (list "@deepseek-ai/dsh-tool-str-replace-editor" "0.2.2-rc.5"
-         "1zp33cbcp9nja5p6yl0znfy9vzq0wbssrzfh7m9y65dkwni99sah"
-         "node_modules/@deepseek-ai/dsh-tool-str-replace-editor")
-   (list "@deepseek-ai/dsh-tool-subagent" "0.2.2-rc.5"
-         "0ia80xcqh2dns24qrlrlmn6mbhgfp4h1j6v0khjcr2n17dy9qzh8"
-         "node_modules/@deepseek-ai/dsh-tool-subagent")
-   (list "@deepseek-ai/dsh-tool-subagent-control" "0.2.2-rc.5"
-         "174sk9ay8j3cvx5aiybf09q73cpjpdi0470c3k1cp78s3k1sgsj9"
-         "node_modules/@deepseek-ai/dsh-tool-subagent-control")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
-         "node_modules/@deepseek-ai/dsh-tool-subagent/node_modules/zod")
-   (list "@deepseek-ai/dsh-tool-terminal" "0.2.2-rc.5"
-         "10dgmr75z9gpn4p7afd4xjxdbr7fylbfz4hx0j1hwmd6a6la6y9c"
+         "node_modules/@deepseek-ai/dsh-tool-bash/node_modules/zod")
+   (list "@deepseek-ai/dsh-tool-call-timeout-policy" "0.3.0-rc.4"
+         "1yjhcgx62g45jhsvw1hqm35a2mdz32d9i0ydaw0c42wf9da1myvc"
+         "node_modules/@deepseek-ai/dsh-tool-call-timeout-policy")
+   (list "@deepseek-ai/dsh-tool-cordis" "0.3.0-rc.4"
+         "0skqrmkywfxf6p2yszz5aim5lbyvggmpz3xwxz8b6gsnrbs92m0q"
+         "node_modules/@deepseek-ai/dsh-tool-cordis")
+   (list "@deepseek-ai/dsh-tool-document" "0.3.0-rc.4"
+         "0lxgz02q5jnz6fvr9zjf1airxbi2v79y1ks4dksvnysx2qvbnasi"
+         "node_modules/@deepseek-ai/dsh-tool-document")
+   (list "@deepseek-ai/dsh-tool-exec-host" "0.3.0-rc.4"
+         "0i8yjys4w8k9x1f1r0d8p170hpg76w42cc2c6r4xs59szli5520p"
+         "node_modules/@deepseek-ai/dsh-tool-exec-host")
+   (list "zod" "4.6.6"
+         "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
+         "node_modules/@deepseek-ai/dsh-tool-exec-host/node_modules/zod")
+   (list "@deepseek-ai/dsh-tool-fs" "0.3.0-rc.4"
+         "0caqkqkf34wnl44g1bz1qmlc5x49hda5z4jvzbnfcq8jdg0z4vcx"
+         "node_modules/@deepseek-ai/dsh-tool-fs")
+   (list "@deepseek-ai/dsh-tool-fs-search" "0.3.0-rc.4"
+         "1p3p5rqgdy38dlbjn85md1wxas4zmc7ajz9m9pr12q14wix2pjvv"
+         "node_modules/@deepseek-ai/dsh-tool-fs-search")
+   (list "zod" "4.6.6"
+         "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
+         "node_modules/@deepseek-ai/dsh-tool-fs-search/node_modules/zod")
+   (list "@deepseek-ai/dsh-tool-goal" "0.3.0-rc.4"
+         "111baicsdirm87f8j1qwg2lbii4gdsj4dhfird26sw6l3mqamvhd"
+         "node_modules/@deepseek-ai/dsh-tool-goal")
+   (list "zod" "4.6.6"
+         "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
+         "node_modules/@deepseek-ai/dsh-tool-goal/node_modules/zod")
+   (list "@deepseek-ai/dsh-tool-jobs" "0.3.0-rc.4"
+         "0s0afrfzpjp0piz88rhp1x56nv6ymfngfw4632nxnzg49x19p721"
+         "node_modules/@deepseek-ai/dsh-tool-jobs")
+   (list "@deepseek-ai/dsh-tool-present" "0.3.0-rc.4"
+         "1hgrap8z2lkihab55zmfk013j0f1zhn3jzn92w8lpn8xhch47z7g"
+         "node_modules/@deepseek-ai/dsh-tool-present")
+   (list "@deepseek-ai/dsh-tool-pwsh" "0.3.0-rc.4"
+         "0zk5h39ld7nk4k92j2vpp8iq5q4kwdh8xy2bh8z81ap9v29wyf3n"
+         "node_modules/@deepseek-ai/dsh-tool-pwsh")
+   (list "@deepseek-ai/dsh-tool-pwsh-persistent" "0.3.0-rc.4"
+         "09383v16pnji3fjijijf01mfzhj5fc34y0zn8frhxgfy02kgvhxf"
+         "node_modules/@deepseek-ai/dsh-tool-pwsh-persistent")
+   (list "@deepseek-ai/dsh-tool-ralph" "0.3.0-rc.4"
+         "1b3dpyrinh47np1gnmwy17p3qi1km9z5bnw2swa7z89p8jjjqh5x"
+         "node_modules/@deepseek-ai/dsh-tool-ralph")
+   (list "@deepseek-ai/dsh-tool-registry-native" "0.3.0-rc.4"
+         "1ija74mipg1d9nq5lclv3jkwpm7bsfkpqx0wgcprqlmmcgam0r8n"
+         "node_modules/@deepseek-ai/dsh-tool-registry-native")
+   (list "@deepseek-ai/dsh-tool-registry-ptc" "0.3.0-rc.4"
+         "0irhwlds2afzxhpy674zfwg0vwhhhyr1zm6i07b9xdnmpmm94vhr"
+         "node_modules/@deepseek-ai/dsh-tool-registry-ptc")
+   (list "@deepseek-ai/dsh-tool-schedule" "0.3.0-rc.4"
+         "10hra5d6lwfx8sfasjh5pqy6kg00l1wy5kmxiyc5mll9gyfnvp0c"
+         "node_modules/@deepseek-ai/dsh-tool-schedule")
+   (list "@deepseek-ai/dsh-tool-session-control" "0.3.0-rc.4"
+         "168x57qggzs7xiymxqjnw0c79y0md2va9m5wni43szrw339b63h4"
+         "node_modules/@deepseek-ai/dsh-tool-session-control")
+   (list "@deepseek-ai/dsh-tool-session-query" "0.3.0-rc.4"
+         "0cwh2g2saj4n1nmyzdl380vkgzh032vw5n9fbg2dgsxkgviqhlga"
+         "node_modules/@deepseek-ai/dsh-tool-session-query")
+   (list "@deepseek-ai/dsh-tool-skill" "0.3.0-rc.4"
+         "18nkmpjn9dqj8hc6zxfc07bdrgidzbzzvmxc6ab1gccjidn36q49"
+         "node_modules/@deepseek-ai/dsh-tool-skill")
+   (list "@deepseek-ai/dsh-tool-str-replace-editor" "0.3.0-rc.4"
+         "0yly1w7lqw7zfwqjwflvmj6qxx6qz8p20fgf25rbil1gnxk6gqvm"
+         "node_modules/@deepseek-ai/dsh-tool-str-replace-editor")
+   (list "@deepseek-ai/dsh-tool-subagent" "0.3.0-rc.4"
+         "09fvhr1d85yri8mvjk4mwxwjddvi4jyg30xsjck4dc6w49dj38a3"
+         "node_modules/@deepseek-ai/dsh-tool-subagent")
+   (list "@deepseek-ai/dsh-tool-subagent-control" "0.3.0-rc.4"
+         "150vc1qr7gihs1dmv280hv9ip63lbsgxz43ycl2vmvj27w3bkl3c"
+         "node_modules/@deepseek-ai/dsh-tool-subagent-control")
+   (list "@deepseek-ai/dsh-tool-terminal" "0.3.0-rc.4"
+         "0wcwhqfli8rfgdvpyqzpqx0cn2jij2dlbdh3x4wj18npiwqz8p49"
          "node_modules/@deepseek-ai/dsh-tool-terminal")
-   (list "@deepseek-ai/dsh-tool-todo" "0.2.2-rc.5"
-         "1mz87lf7f3q0w7gqzyfn3ihgzs1s1s5cs00290amgmk71k8ksl2a"
+   (list "@deepseek-ai/dsh-tool-todo" "0.3.0-rc.4"
+         "0wa2il0bxbms1yhziifvkggigdb3q1d0n5si4g6lh5jqh29p5pvr"
          "node_modules/@deepseek-ai/dsh-tool-todo")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-tool-todo/node_modules/zod")
-   (list "@deepseek-ai/dsh-tool-web" "0.2.2-rc.5"
-         "1qsi4k3zxalag5v7fwrwcg63ykixm8320zaz51vdpjrz0j85lcki"
+   (list "@deepseek-ai/dsh-tool-web" "0.3.0-rc.4"
+         "0v6wasifbsyrhvlgwyalivzaa6xsjk7hz7vd1a1q86zj1jdsrbrf"
          "node_modules/@deepseek-ai/dsh-tool-web")
-   (list "@deepseek-ai/dsh-tool-workflow" "0.2.2-rc.5"
-         "0fryqqxmk0r867gffb89y27m40njv12j249l0yn3893cs33wlmkf"
+   (list "@deepseek-ai/dsh-tool-workflow" "0.3.0-rc.4"
+         "0dvhyspsk9gk8fil5q1lnm7sccd9gvw326w1yqc9dqp3jfgjyh9k"
          "node_modules/@deepseek-ai/dsh-tool-workflow")
-   (list "@deepseek-ai/dsh-tool-working-directory" "0.2.2-rc.5"
-         "198zigv1jx58scyqpjzy4h5lpyfmzn6pk7gw7f57yd0mjlqg5sxr"
-         "node_modules/@deepseek-ai/dsh-tool-working-directory")
-   (list "@deepseek-ai/dsh-tool-workspace-dependencies" "0.2.2-rc.5"
-         "0d9jqiizz650xpa5pc6qnrbycl95y9pmrlz6q1sggsw0cbrwpd2f"
+   (list "@deepseek-ai/dsh-tool-workspace-dependencies" "0.3.0-rc.4"
+         "02cg5s98q9yvhnzjlgawrj0z8w603vyzm0a3fcygfaxfhpf05i0f"
          "node_modules/@deepseek-ai/dsh-tool-workspace-dependencies")
-   (list "@deepseek-ai/dsh-tools" "0.2.2-rc.5"
-         "1wwwmdp6i7mv3055yrz9zxxpn6j8vy73mvi0yj9x6b8cinhv0ls6"
+   (list "@deepseek-ai/dsh-tools" "0.3.0-rc.4"
+         "00458yx6kjdxzbzy2mq79vam49lj272hzd8bgicg48hs3m5f0vrv"
          "node_modules/@deepseek-ai/dsh-tools")
-   (list "@deepseek-ai/dsh-typert-loader" "0.2.2-rc.5"
-         "1l3v1il5adn0g54273qq941m68wwmln75jq7as3y49sn84104px0"
+   (list "@deepseek-ai/dsh-typert-loader" "0.3.0-rc.4"
+         "1pd4yn75hhqqm7jzsck8yzm3z3afcczwy7jlyr4g4bkn1zm3kbhz"
          "node_modules/@deepseek-ai/dsh-typert-loader")
-   (list "@deepseek-ai/dsh-typert-protocol" "0.2.2-rc.5"
-         "07f0n01zfyn0knis2vz1v97qvc81v1yilgn8b1s76nvc4cdrvc8g"
+   (list "@deepseek-ai/dsh-typert-protocol" "0.3.0-rc.4"
+         "0rl8lhxipb4qswyp51kyhni747hjywsg2sly79g9cw3qbkv6fk59"
          "node_modules/@deepseek-ai/dsh-typert-protocol")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-typert-protocol/node_modules/zod")
-   (list "@deepseek-ai/dsh-typert-registry" "0.2.2-rc.5"
-         "0x7r739x2hzkdnqldqd50dxrwxbg4fzf10ghn7zhrdghncbyvnjd"
+   (list "@deepseek-ai/dsh-typert-registry" "0.3.0-rc.4"
+         "12dqpjv2c5pcj31m3iarz6b936758xv20k5ffwnviag89x7nfqhg"
          "node_modules/@deepseek-ai/dsh-typert-registry")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-typert-registry/node_modules/zod")
-   (list "@deepseek-ai/dsh-user-approval" "0.2.2-rc.5"
-         "0qgqdlbz9cm5p1a4lvl0x7kfzh6r281ch7vxjk70bchrxzvxh5qk"
+   (list "@deepseek-ai/dsh-upstream-skills" "0.3.0-rc.4"
+         "1w8nqzymq91rrfmarn69rjmwf4xkaz3g3aablmzq8npsc53xjdz1"
+         "node_modules/@deepseek-ai/dsh-upstream-skills")
+   (list "@deepseek-ai/dsh-user-approval" "0.3.0-rc.4"
+         "14v8q38f35p487a64a7yvfvk1j7w0kk33m82dpc3yh4ca7yag4vc"
          "node_modules/@deepseek-ai/dsh-user-approval")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-user-approval/node_modules/zod")
-   (list "@deepseek-ai/dsh-user-questions" "0.2.2-rc.5"
-         "08qb4pc60z8392bpqbqbc7cbx1lg74v5dgqs3jqps7712wqh5wrr"
+   (list "@deepseek-ai/dsh-user-questions" "0.3.0-rc.4"
+         "00v18l4rk667cbfnn8ykh8c9jd5ka1rac5ijzrs5jimr77jvpngh"
          "node_modules/@deepseek-ai/dsh-user-questions")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-user-questions/node_modules/zod")
-   (list "@deepseek-ai/dsh-util-code-language" "0.2.2-rc.5"
-         "0vk3xyvrrvaaz2m2mgia4m40dc18a8kspb6dwr0zq2qag725z2rc"
+   (list "@deepseek-ai/dsh-util-bwrap" "0.3.0-rc.4"
+         "00fkldfn1brx7y1vmaqj0yqxh6sjqwfr9n7a469b81313ka1rskx"
+         "node_modules/@deepseek-ai/dsh-util-bwrap")
+   (list "@deepseek-ai/dsh-util-code-language" "0.3.0-rc.4"
+         "1qql44bj0cah1rh1ih230ziq7xc27azzhlb49djr2kl437yp4kgp"
          "node_modules/@deepseek-ai/dsh-util-code-language")
-   (list "@deepseek-ai/dsh-util-crypto" "0.2.2-rc.5"
-         "0kz41z1kfsqbybncvhy3h227dxpz7s9g6mx9vs076kxnviyyvn64"
+   (list "@deepseek-ai/dsh-util-crypto" "0.3.0-rc.4"
+         "1kblvxg6k4k3sraxkvv00ljqjlz744d1ics8qrcrb1nb5didk8mp"
          "node_modules/@deepseek-ai/dsh-util-crypto")
-   (list "@deepseek-ai/dsh-util-ripgrep" "0.2.2-rc.5"
-         "0gmsz7kkqqz4xg3hh6rs53nbdaa0312mjzjdh3czx3b2hkkd60n9"
+   (list "@deepseek-ai/dsh-util-file-operations" "0.3.0-rc.4"
+         "09rd7jhwry5228bzpf4zs17q9n5zp4i7q91dls9ad43nfl6psanz"
+         "node_modules/@deepseek-ai/dsh-util-file-operations")
+   (list "@deepseek-ai/dsh-util-ripgrep" "0.3.0-rc.4"
+         "0nh3gks371332kwbj24id4r4dawh6k0zz1qn0ryqkrhrmc9hxcq4"
          "node_modules/@deepseek-ai/dsh-util-ripgrep")
-   (list "@deepseek-ai/dsh-util-time" "0.2.2-rc.5"
-         "0ydy35hgyn4hpd9d54dyyg92iqy84l55zc2xswv5hrj3wzr7gll5"
+   (list "@deepseek-ai/dsh-util-text-search" "0.3.0-rc.4"
+         "083lxd9bs616fclf1gk48k096x4vz51vai4l8m83pway12jkxgnm"
+         "node_modules/@deepseek-ai/dsh-util-text-search")
+   (list "@deepseek-ai/dsh-util-time" "0.3.0-rc.4"
+         "04pxdxmp4glvfbkmx31s1r4292g7m0h8qpgxx8q58ndvpgbpms7n"
          "node_modules/@deepseek-ai/dsh-util-time")
-   (list "@deepseek-ai/dsh-util-values" "0.2.2-rc.5"
-         "0h3jdq2f4mayx2sm69wskw9d558ya8vajhjgqglz3j0v0fc2qsrn"
+   (list "@deepseek-ai/dsh-util-values" "0.3.0-rc.4"
+         "0w2zd37bpk9krpjmvv0zz3yf1bf0r398cfah7ryd41migrqa62kp"
          "node_modules/@deepseek-ai/dsh-util-values")
-   (list "@deepseek-ai/dsh-util-workspace-path" "0.2.2-rc.5"
-         "06wa3ykqzr8j2ahpav5cccfgjv4wzip4msa4la301nf19cx4awnh"
+   (list "@deepseek-ai/dsh-util-workspace-path" "0.3.0-rc.4"
+         "1j5i3kmmfs1q4i3cl1i9xbgmhldy51qmiv9cz89ssb2r0gjc8fsf"
          "node_modules/@deepseek-ai/dsh-util-workspace-path")
-   (list "@deepseek-ai/dsh-web" "0.2.2-rc.5"
-         "18ksx7lm2cvpk8j7q0bhpw3d087fhwwgsgi0jrlz56mbpwxjcp1m"
+   (list "@deepseek-ai/dsh-web" "0.3.0-rc.4"
+         "1p78z7by7j40ibrqkb0bfckqm0xlkfjgq2a6xh7a9g9xpnkb205b"
          "node_modules/@deepseek-ai/dsh-web")
-   (list "@deepseek-ai/dsh-web-app" "0.2.2-rc.5"
-         "10d11g74v72rmwzbp9yy7krnmvgp1b7d9pm7lz852n2fyk6jbk2b"
+   (list "@deepseek-ai/dsh-web-app" "0.3.0-rc.4"
+         "03aww81cpkb90rvjy75f16lqmd7443a1b9ikyfaiik98jg21lagh"
          "node_modules/@deepseek-ai/dsh-web-app")
-   (list "@deepseek-ai/dsh-web-deepseek-api" "0.2.2-rc.5"
-         "10imix897qx1rpg9azpj8diyvwbzdxmldwzkrmhjn6f2fz03vz84"
+   (list "@deepseek-ai/dsh-web-deepseek-api" "0.3.0-rc.4"
+         "16g2f5r7yfvknq7pwanypjv0z28k4sjkf7glba9nyx0awpa0y21r"
          "node_modules/@deepseek-ai/dsh-web-deepseek-api")
-   (list "@deepseek-ai/dsh-web-fetch-http" "0.2.2-rc.5"
-         "11l6n9qfmdf5s627q86szk7f3d814mk9zyiah93vjavmf20rm5gd"
+   (list "@deepseek-ai/dsh-web-fetch-http" "0.3.0-rc.4"
+         "15irw32rp3nbf4rlmnjygfm2ia8h3dqdj7x9fawcrhi7xhk3lb3g"
          "node_modules/@deepseek-ai/dsh-web-fetch-http")
-   (list "@deepseek-ai/dsh-web-frontend" "0.2.2-rc.5"
-         "1rwpi5jqiljhinpmm4644w2qh29j7dnxs17ly1qxmfxv95nz3m2v"
+   (list "@deepseek-ai/dsh-web-frontend" "0.3.0-rc.4"
+         "0nrh1s9x0n7kk7cgx1y5y7wy2405xydya5bk1vjiv6dg71nlklxq"
          "node_modules/@deepseek-ai/dsh-web-frontend")
-   (list "@deepseek-ai/dsh-web-search-deepseek" "0.2.2-rc.5"
-         "1d73vh65r63wm0b7fhy39y8pr7c01g7zfvmlwkb12jirf8bk1b9p"
+   (list "@deepseek-ai/dsh-web-search-deepseek" "0.3.0-rc.4"
+         "09gv187vjr3mr8813swh1dr38ay5rsmv0xpvvqishlzg7rknyzbb"
          "node_modules/@deepseek-ai/dsh-web-search-deepseek")
-   (list "@deepseek-ai/dsh-win32-process" "0.2.2-rc.5"
-         "0m6wsjnb1cyp32x1aglbw7lnzd2g94980wk6mwpfripfyirkwid6"
+   (list "@deepseek-ai/dsh-win32-process" "0.3.0-rc.4"
+         "0fljqnys91jmcn5fkwy22hx7vpcdnrgkjypz1rq8hs317rwmp1k2"
          "node_modules/@deepseek-ai/dsh-win32-process")
-   (list "@deepseek-ai/dsh-workflow" "0.2.2-rc.5"
-         "181iq2d4awg33wv307b4gxmdnmwlkbv2a5kapj21ixfqfrckc9sk"
+   (list "@deepseek-ai/dsh-workflow" "0.3.0-rc.4"
+         "1w6fkb0pam3m6gyh5cccg8pxxjab6kah1bzwf0q329brvrjw7pc5"
          "node_modules/@deepseek-ai/dsh-workflow")
-   (list "@deepseek-ai/dsh-workflow-ptc" "0.2.2-rc.5"
-         "158bk166lcnx5ps1pkraxkha25hy0421nfcx51pjw49qby4myfap"
+   (list "@deepseek-ai/dsh-workflow-ptc" "0.3.0-rc.4"
+         "13v0icpfhxajg2693sqdnk4id5ylnm7wjx21bb0s71qd15g9b9m0"
          "node_modules/@deepseek-ai/dsh-workflow-ptc")
-   (list "@deepseek-ai/dsh-working-directory" "0.2.2-rc.5"
-         "103ix124jx8ri6imqkhfig0wwhwlmifckkywzqcbm5nay20snfnh"
+   (list "@deepseek-ai/dsh-working-directory" "0.3.0-rc.4"
+         "0pavjvg91lsdqyx3qw6693598kkfzpx3b46m2yx5kbxn483cyvp2"
          "node_modules/@deepseek-ai/dsh-working-directory")
+   (list "@deepseek-ai/dsh-working-directory-context" "0.3.0-rc.4"
+         "0l1cafm9f9j6nzrkgvlxb57f9b5x0jk6rdw0pbbn81yl4nysi8kq"
+         "node_modules/@deepseek-ai/dsh-working-directory-context")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-working-directory/node_modules/zod")
-   (list "@deepseek-ai/dsh-workspace" "0.2.2-rc.5"
-         "009kl8yn9lpxqjl44ysmszvby0dz53rckrnb561zzga4asy1spaf"
+   (list "@deepseek-ai/dsh-workspace" "0.3.0-rc.4"
+         "0na70yj9xwafhs7jac73p6fcrr45q1529kcaaijn5kixb6wsn1in"
          "node_modules/@deepseek-ai/dsh-workspace")
-   (list "@deepseek-ai/dsh-workspace-changes" "0.2.2-rc.5"
-         "1ixjbchyxbnzy9ivghw2bchz7lmg61xj05ms31kqc84iagzxw08v"
+   (list "@deepseek-ai/dsh-workspace-changes" "0.3.0-rc.4"
+         "16rj5kh4x143hz56l0bm4vj88l0fd6304m8kxmdqnkr3fzb7bch1"
          "node_modules/@deepseek-ai/dsh-workspace-changes")
    (list "zod" "4.6.6"
          "0fg0g5dxvd51qf9wyyb9rnrikqn186xhy405sljvnb6819i5699i"
          "node_modules/@deepseek-ai/dsh-workspace/node_modules/zod")
-   (list "@deepseek-ai/libreoffice-kit" "0.2.3"
-         "1ikpk54mwjmz4zygg7cjg7qaq46h50ca4pprpwb7f88r33jxi6p3"
+   (list "@deepseek-ai/libreoffice-kit" "0.2.5"
+         "0jryccxi7fh05nnykyaf3sbjwa8wwbfbmc4cc86h035slmdb7d5s"
          "node_modules/@deepseek-ai/libreoffice-kit")
-   (list "@deepseek-ai/libreoffice-kit-wasm" "0.2.3"
-         "0qp28jmw97pjswdwqdmrgiqpkmkffq50jpcb3bwrmlf9bbzgcpzw"
-         "node_modules/@deepseek-ai/libreoffice-kit-wasm")
+   (list "@deepseek-ai/libreoffice-kit-linux-x64-glibc" "0.2.4"
+         "06sk6sc675agwghl9wdcyq45c27ygkp7m0h7ilvzb8klyphbdh60"
+         "node_modules/@deepseek-ai/libreoffice-kit-linux-x64-glibc")
    (list "fflate" "0.8.2"
          "1p21s6c9kk613jzyqjxzw49s6y5xqzzg5xr964z5x3pww9hm1zb1"
          "node_modules/@deepseek-ai/libreoffice-kit/node_modules/fflate")
@@ -1346,17 +1607,17 @@ becomes \"node-modules-img-sharp-linux-x64\"."
    (list "@deepseek-ai/node-addon-system-linux-x64" "0.1.2"
          "086c26k464rrykv18s1bwypcrcfx6na7nv7rs7zw6cr1xqdpgyvp"
          "node_modules/@deepseek-ai/node-addon-system-linux-x64")
-   (list "@deepseek-ai/schemastery" "3.19.0"
-         "1q1r7r8g1k76zssp2c1cla2psb30ds62blfqqnbk8fds58aww0pp"
+   (list "@deepseek-ai/schemastery" "3.20.1"
+         "0a5vnlknl1pzhvai011x8g0r96a7ddrw2qml3hd742hh3v14hl14"
          "node_modules/@deepseek-ai/schemastery")
-   (list "@earendil-works/pi-ai" "1.9.1"
-         "0xaxfi9n4z1hknymyikz3x60zl33gfz81g0kfm16xx647m8c9ac3"
+   (list "@earendil-works/pi-ai" "1.11.0"
+         "00gfaca7bvrpcsydv2hhlshgk4d6airmw9g7gs6yv1xpppvx5k5i"
          "node_modules/@earendil-works/pi-ai")
-   (list "@earendil-works/pi-schema" "1.9.1"
-         "0h2fv4q2a2gq7xzv6yy18b51s8h3cziss4fyif4d1rq32z32s3dh"
+   (list "@earendil-works/pi-schema" "1.11.0"
+         "1c2ksc1n7nbk9k2vh47qywic76v3yw7bqzvmgjkm2x31j8nh2zq5"
          "node_modules/@earendil-works/pi-schema")
-   (list "@earendil-works/pi-telemetry" "1.9.1"
-         "0fic9l0mr07rqq9x5ms5cva30gfb3bslw9h6si3ym1vw7kfk0b05"
+   (list "@earendil-works/pi-telemetry" "1.11.0"
+         "0l0gnlfqk6dk5zbb4phfc2cgjb1d7askwlgzl12zlcr2qjbvlxd7"
          "node_modules/@earendil-works/pi-telemetry")
    (list "@emnapi/runtime" "1.11.3"
          "0jaykdkjap399v92d0krwrc6y068vkxmr6jzsqv18mcbl09qksz6"
@@ -1379,8 +1640,11 @@ becomes \"node-modules-img-sharp-linux-x64\"."
    (list "@img/sharp-wasm32" "0.35.5"
          "0f5vwnzz0dpfj8c14vff0bg4nvg1c8w5lf2kgfrdglhs7vsvv2n6"
          "node_modules/@img/sharp-wasm32")
-   (list "@joplin/turndown-plugin-gfm" "1.0.71"
-         "1fiy66rblfb5w0ky8yd9wj9lgy2mqw4vcl3l4whdc3gygifa1xrw"
+   (list "@isaacs/fs-minipass" "4.0.1"
+         "0dl2v4741w4lj36m2yg1h8qpvfbbxyfh7qkr1scah7ncrkiqdhks"
+         "node_modules/@isaacs/fs-minipass")
+   (list "@joplin/turndown-plugin-gfm" "1.0.73"
+         "152g091p5qmzxjbxhm7wldsi5sccian2b93aqg5ai3s7ip6cb7rw"
          "node_modules/@joplin/turndown-plugin-gfm")
    (list "@js-temporal/polyfill" "0.5.1"
          "1qxkwrxid345y6ckkixsp3kvpjgs5n2pgj9hzlys6mcacyjlv6n9"
@@ -1400,6 +1664,9 @@ becomes \"node-modules-img-sharp-linux-x64\"."
    (list "@modelcontextprotocol/core" "2.2.0"
          "1j4dpj59b7snam59b96gfi0f7c5a0hchqhl988h5nfvdnia1nhgb"
          "node_modules/@modelcontextprotocol/core")
+   (list "@modelcontextprotocol/server" "2.2.0"
+         "0jhphj09f25zf4y8cbj1wsx09cb48gma3g8qxcn909wgg93xi6c3"
+         "node_modules/@modelcontextprotocol/server")
    (list "@opentelemetry/api" "1.9.1"
          "1liwcywxmyr0f8byvpdxwgm9h8ax74d16jngfczd5b3m8ypazqhi"
          "node_modules/@opentelemetry/api")
@@ -1466,8 +1733,8 @@ becomes \"node-modules-img-sharp-linux-x64\"."
    (list "@sindresorhus/merge-streams" "4.0.0"
          "1ggy58pn5rwvswrxgn0dkg1brm6md3nkzciqxdc8mplqgzmbpqsn"
          "node_modules/@sindresorhus/merge-streams")
-   (list "@smithy/core" "3.42.0"
-         "1vysmd9hgr62ng077g3wvrd2v8g724l9m9fpil4jjl102f6aw2d5"
+   (list "@smithy/core" "3.43.3"
+         "164h6wlgqbzzcsnbw83wdcbxmylr0vx65cl1gknzg6rig1515j47"
          "node_modules/@smithy/core")
    (list "@smithy/credential-provider-imds" "4.6.0"
          "1n3gjw7wqr87mnb9zac6b45bra50s204dghlb8q0khr29iw0a7ba"
@@ -1511,8 +1778,8 @@ becomes \"node-modules-img-sharp-linux-x64\"."
    (list "@xterm/headless" "6.0.0"
          "12npqip9wr7xjlvb7xbxm90wvbga8rvw3j2ppmnfzrvl2q5rgr07"
          "node_modules/@xterm/headless")
-   (list "acorn" "8.19.0"
-         "1bzs7fyn2xj7gkqklyxg38y0khhix4fxw7dz701s4aqzz8gx5yn6"
+   (list "acorn" "8.19.2"
+         "1a6by55jyww5cls1yl03l42a1bly670kgawkj5hxh6hf1y8k780v"
          "node_modules/acorn")
    (list "acorn-walk" "8.3.5"
          "1kgzsfj2lq2clmdyfy71k65fghgz6ihkr6lnnaprbb2qgirzzqjf"
@@ -1562,6 +1829,9 @@ becomes \"node-modules-img-sharp-linux-x64\"."
    (list "chokidar" "5.0.0"
          "1qzmyw8jg7gr3zj0f593phii9p4yqiy58g5b6g3q5r3ysnkpxl25"
          "node_modules/chokidar")
+   (list "chownr" "3.0.0"
+         "0q0k3cr7h7bmjxc85a2hji3ym47hgmgnbpl9v992451hlvdga92c"
+         "node_modules/chownr")
    (list "clone" "2.1.2"
          "0gg90kb5jpm6bcmqfhvmfbx8dralysv5v9ph8b38a89ni9hkmxkx"
          "node_modules/clone")
@@ -1670,6 +1940,9 @@ becomes \"node-modules-img-sharp-linux-x64\"."
    (list "fresh" "2.0.0"
          "1mvs4wihlr6bw05h7q12771qrkwrssm26bk80ysv4qjzn1x3j25d"
          "node_modules/fresh")
+   (list "fuzzysort" "4.0.2"
+         "0v0ldqmj1gr9pw5v7vwdixxl134y3gs4q4snir212mp098j57j7d"
+         "node_modules/fuzzysort")
    (list "gaxios" "7.3.1"
          "174rd4f5jpx4axq1n3vqdl64wfi5w9hx8nvjkhpwj4ah8cxlr723"
          "node_modules/gaxios")
@@ -1784,8 +2057,8 @@ becomes \"node-modules-img-sharp-linux-x64\"."
    (list "json-schema-traverse" "1.0.0"
          "08cvg5wysj4r0ax2lvhx7j74l7da8w75klz5pmsc57zj5mi24ch2"
          "node_modules/json-schema-traverse")
-   (list "jwa" "2.0.1"
-         "079lm1m5malvssgz4lxiqvp300gpq6wpmygknvqx5jdxzgwhrg68"
+   (list "jwa" "2.0.2"
+         "1lv6j6ljjdiqpld9mf9kxyi94q73s99vh96an9g5afrqma4gai5c"
          "node_modules/jwa")
    (list "jws" "4.0.1"
          "04ifx47v412kfslgqgl7shj9im3wivl3f2p3r0311kpq4yq5yfpd"
@@ -1802,8 +2075,8 @@ becomes \"node-modules-img-sharp-linux-x64\"."
    (list "lowercase-keys" "3.0.0"
          "0w8fkm177ilnwxwvqv4r1xyisnalgv0y3fj0wz4v0w8jvj784mmc"
          "node_modules/lowercase-keys")
-   (list "lru-cache" "11.6.0"
-         "0kfkh111v3zvs3diza35v5m63acgh8rcgqspw9i48v9bxb3w9l42"
+   (list "lru-cache" "11.6.6"
+         "0rn95dw3hg8rvhggb67l3j6c9dpbcyxhqylbf29m1i8qwj1q8574"
          "node_modules/lru-cache")
    (list "mime-db" "1.54.0"
          "0864s7g498w1f95yvgq0ayqlgpb8x49jfb80qmcbvsnhcm70a89b"
@@ -1814,9 +2087,15 @@ becomes \"node-modules-img-sharp-linux-x64\"."
    (list "mimic-response" "4.0.0"
          "1ssc0ya79dym26l97r94qa91khyivn5jnww9p8cg9bkagr6hz4qd"
          "node_modules/mimic-response")
-   (list "minisearch" "7.2.0"
-         "12i1w0w5csh6i1vg7y3h1fja83ibg7q98wkqhyrxcrgalck82fyb"
+   (list "minipass" "7.1.3"
+         "04kxs8if6f6vj9vkhhrnzp3y58fls2300mlfr7yy6m9pfjz63b2j"
+         "node_modules/minipass")
+   (list "minisearch" "7.3.0"
+         "0xa25m2cabn51fhy0yp27ipd8mg12zassc8xr78ks21qgxah8qha"
          "node_modules/minisearch")
+   (list "minizlib" "3.1.0"
+         "1qz2xkdz5zpr70z4g79pwb3ipxv81i4kfiv5y1qxswl1c4ljxgwr"
+         "node_modules/minizlib")
    (list "ms" "2.0.0"
          "1jrysw9zx14av3jdvc3kywc3xkjqxh748g4s6p1iy634i2mm489n"
          "node_modules/ms")
@@ -1889,6 +2168,9 @@ becomes \"node-modules-img-sharp-linux-x64\"."
    (list "path-key" "3.1.1"
          "14kvp849wnkg6f3dqgmcb73nnb5k6b3gxf65sgf0x0qlp6n9k2ab"
          "node_modules/path-key")
+   (list "pend" "1.2.0"
+         "0zvd8cli24vpvgsf9ldmm5ibivmx02njp2d9a85p3px94ndjfbx1"
+         "node_modules/pend")
    (list "picocolors" "1.1.1"
          "1nc2z3w16wpz2840srcwyxd747khwfvh66yigyrpwywn0wldpbnk"
          "node_modules/picocolors")
@@ -1988,6 +2270,12 @@ becomes \"node-modules-img-sharp-linux-x64\"."
    (list "signal-exit" "4.1.0"
          "15dpm2y84hd7ybqy89raj6xza56dfj92i1vkad0sdxpc26l5hfwx"
          "node_modules/signal-exit")
+   (list "smol-toml" "1.9.1"
+         "0wmixyz66cpp5qdp2k3x0x32d91symy086dycr1jmhhq34pkkj2a"
+         "node_modules/smol-toml")
+   (list "ssh-config" "5.3.0"
+         "0il0xwa68j9dmg54nhp92wkh1gp5fjsc4ln29s7rr6pcx1n00ngx"
+         "node_modules/ssh-config")
    (list "standardwebhooks" "1.4.2"
          "0n6076xjq4mlsblms2nw5jwia0yshdlc37c0b25kg1jaispyr6d8"
          "node_modules/standardwebhooks")
@@ -1997,6 +2285,9 @@ becomes \"node-modules-img-sharp-linux-x64\"."
    (list "strip-final-newline" "4.0.0"
          "17lsqdpy1wgnxm2g5ln2a86zps09a6xadqxq56rqsmgl373zcjax"
          "node_modules/strip-final-newline")
+   (list "tar" "7.5.24"
+         "1xl53mbawsyfj5b5wpzi2rnz9rf05sql25r606yd2f88n5xhwwn6"
+         "node_modules/tar")
    (list "tiny-inflate" "1.0.3"
          "0klgdanxyf1rl8gs1ckpw9z41aww4a0n8gh4mypgzr94jhrjp4vk"
          "node_modules/tiny-inflate")
@@ -2015,8 +2306,8 @@ becomes \"node-modules-img-sharp-linux-x64\"."
    (list "type-fest" "4.41.0"
          "0cl98zyggxrvx5w8adbyr4wvg3l4fmzcqrgia8q1kjfxlvh6kqbx"
          "node_modules/type-fest")
-   (list "undici" "8.11.2"
-         "1mxqkgsn03a1aindmkv4sbkdgkxj64vq0d9ylk3n5cnz82agg6y6"
+   (list "undici" "8.12.4"
+         "0vnfl1hlp443h2drfzqhalcmr3ggrx6b9ri3x1k3cqkl47dqq196"
          "node_modules/undici")
    (list "undici-types" "8.9.0"
          "1ikq7qx4grfa4k5pg93snwd2lzlxh7mki2mc1sr2245zri8phn1s"
@@ -2051,9 +2342,15 @@ becomes \"node-modules-img-sharp-linux-x64\"."
    (list "xmlchars" "2.2.0"
          "1a3daxxjcy0p0qbxcqp6d9z6h1czsab5xabanyavvr33i4lh1ydx"
          "node_modules/xmlchars")
+   (list "yallist" "5.0.0"
+         "15ffxgcsvvq8yp4rxcqnacl84i012jpsbrmh6cqkpavwmgdl77bw"
+         "node_modules/yallist")
    (list "yaml" "2.9.1"
          "1lz5kpawfrwc1sb196r3my21qnl06213f65mnw3s5f2rym6cbxjf"
          "node_modules/yaml")
+   (list "yauzl" "3.4.0"
+         "125sm0gm7404v1pna0plmklapc4j0jyvxhqgky2fajsx42ijz5pc"
+         "node_modules/yauzl")
    (list "yocto-queue" "1.2.2"
          "1bhbd2ncrbx8ijmpfpwil87lzykr3fiwf4pvrsr1dg6g7wav3rv9"
          "node_modules/yocto-queue")

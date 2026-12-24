@@ -49,7 +49,7 @@
   #:use-module (gnu packages bash))
 
 (define %devin-version
-  "3000.17.16")
+  "3000.18.2")
 
 (define %devin-source
   (origin
@@ -59,7 +59,7 @@
     ;; platform suffix and whose tarball name therefore does too.
     (uri (string-append "https://registry.npmjs.org/devin/-/devin-"
                         %devin-version "-linux-x64.tgz"))
-    (sha256 (base32 "1ixqgp7fblrzhf316paam409vgwyd42vzmrms7gbrc1y4qzjsbc8"))))
+    (sha256 (base32 "1ri4zs0hvxmffgjkiraiic53lrgxz2dj108sksa41ngl3ywk99cg"))))
 
 (define-public devin-bin
   (package

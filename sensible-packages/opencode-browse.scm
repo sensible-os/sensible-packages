@@ -58,7 +58,7 @@
   #:use-module (gnu packages elf))
 
 (define %opencode-browse-version
-  "0.4.0")
+  "0.5.2")
 
 (define %opencode-browse-source
   (origin
@@ -69,7 +69,7 @@
     (uri (string-append
           "https://registry.npmjs.org/@opencode/browse-linux-x64/-/"
           "browse-linux-x64-" %opencode-browse-version ".tgz"))
-    (sha256 (base32 "11hraafqynmzvfznz08cjg2z4ndix99pqps0k9612a2lm1k456vz"))))
+    (sha256 (base32 "0hns2gf6py6z9srvpxndv35j92lnqn4nchd3rvx9ahqisibf0i0b"))))
 
 (define-public opencode-browse-bin
   (package
