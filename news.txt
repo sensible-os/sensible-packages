@@ -6,6 +6,40 @@
 
 (channel-news
  (version 0)
+ (entry (commit "915ec32af450a4d0fc070a5f871e43d3dcaf4eb3")
+        (title (en "New package: google-antigravity-ide-bin (the agy desktop"))
+        (body (en "The @code{sensible-packages google-tools} module now also
+provides @code{google-antigravity-ide-bin}: the Antigravity IDE, the
+desktop half of Google's agentic platform -- a VS Code fork whose agent
+is the same @code{agy} the @code{google-antigravity} CLI package ships.
+Upstream serves Linux x86_64 as a single tarball from its edge CDN, so
+the package pins the versioned CDN object (2.10.0), patches the ELF
+interpreter and RUNPATH for the store the qoder-desktop-bin way, and
+installs a @code{bin/antigravity-ide} launcher plus a synthesized
+desktop entry with upstream's own SVG icon.  Install with @code{guix
+install google-antigravity-ide-bin} after @code{guix pull}.")))
+ (entry (commit "beea3d3d3e1e6756b71bfa8a26113c595dbd8d97")
+        (title (en "Channel-wide refresh to the latest upstream releases"))
+        (body (en "Every vendor-binary and npm-artifact package re-pins its
+newest upstream stable: @code{cline-bin} 3.0.77, @code{bun-bin} 1.5.0,
+@code{opencode2-bin} 2.6.7, @code{copilot-cli-bin} 1.0.129,
+@code{goose-cli-bin} 1.64.0, @code{pi-coding-agent-bin} 1.11.0,
+@code{oh-my-pi-bin} 19.8.14, @code{casty-bin} 2.1.0, @code{node-ws}
+8.23.4, @code{mcode}/@code{mcode-bin} 0.9.2 (with @code{node-ws}
+8.23.4, @code{node-better-sqlite3} 13.2.0, @code{node-trycua-cua-driver}
+0.85.0, @code{node-ubjs-core}/@code{node-ubjs-node} 0.31.0-8),
+@code{codebuddy-code-bin} 2.191.9 -- CodeBuddy is now WorkBuddy Code:
+upstream renamed the product on 2026-12-15 while the npm artifact keeps
+the @code{@tencent-ai/codebuddy-code} name, so the package tracks it
+under the old artifact name -- @code{cloudflared} 2026.12.2,
+@code{kilocode-bin} 7.11.3, @code{devin-bin} 3000.18.2,
+@code{cua-driver-bin} 0.85.0, @code{purple-discord} and @code{rdircd}
+snapshots of 2026-12-24 and 2026-12-17, @code{qoder-desktop-bin} 0.6.12,
+@code{zcode-bin} 4.2.1, @code{lightpanda-bin} 1.0.10, @code{moli-bin}
+1.1.35, @code{lark-cli-bin} 1.0.101, @code{google-antigravity} 1.6.4,
+@code{opencode-browse-bin} 0.5.2, and @code{dsh} 0.3.0-rc.4 with its
+vendored closure regenerated (770 tarballs).  Reinstall after
+@code{guix pull} to pick up the new versions.")))
  (entry (commit "0a77c35d549716aa205f32ee516eecce07a60a03")
         (title (en "New module: google-tools (Antigravity, clasp, gcloud, gws, gcloud-mcp"))
         (body (en "The new @code{sensible-packages google-tools} module provides the
