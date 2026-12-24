@@ -1094,7 +1094,7 @@ exec ~a/lib/antigravity-ide/antigravity-ide \"$@\"~%"
                                                                 (string-append #$output
                                                                  "/lib/antigravity-ide/"
                                                                  "chrome-sandbox")))))
-                                              %standard-phases))))
+                                            %standard-phases))))
     (native-inputs (list binutils patchelf))
     (inputs (list (list gcc "lib") ;libgcc_s.so.1
                   adwaita-icon-theme
