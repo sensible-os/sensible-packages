@@ -65,7 +65,8 @@
      ;; The repos carry ERT tests run from Emacs, but no `make check'
      ;; target for the build system's check phase to drive -- without
      ;; this the phase runs make and dies on the missing rule.
-     (list #:tests? #f))
+     (list
+      #:tests? #f))
     (home-page "https://github.com/khaalidrafi/org-activity")
     (synopsis "ActivityWatch alternative that journals time into plain Org")
     (description
@@ -102,7 +103,8 @@ built on top of the same clock data.")
      ;; The repos carry ERT tests run from Emacs, but no `make check'
      ;; target for the build system's check phase to drive -- without
      ;; this the phase runs make and dies on the missing rule.
-     (list #:tests? #f))
+     (list
+      #:tests? #f))
     (home-page "https://github.com/khaalidrafi/telega-org")
     (synopsis "Org mode chat list for the telega Telegram client")
     (description
@@ -139,7 +141,8 @@ and Guix carries none, so it is not a propagated input.")
      ;; The repos carry ERT tests run from Emacs, but no `make check'
      ;; target for the build system's check phase to drive -- without
      ;; this the phase runs make and dies on the missing rule.
-     (list #:tests? #f))
+     (list
+      #:tests? #f))
     (home-page "https://github.com/khaalidrafi/emacs-purple")
     (synopsis "Emacs frontend for the libpurple-discord C daemon")
     (description
@@ -173,7 +176,8 @@ concern the same way it is for a package-vc install of the repo.")
      ;; The repos carry ERT tests run from Emacs, but no `make check'
      ;; target for the build system's check phase to drive -- without
      ;; this the phase runs make and dies on the missing rule.
-     (list #:tests? #f))
+     (list
+      #:tests? #f))
     (home-page "https://github.com/khaalidrafi/lark-org")
     (synopsis "Org chat UI for Lark Messenger")
     (description
@@ -206,7 +210,8 @@ credentials.")
      ;; The repos carry ERT tests run from Emacs, but no `make check'
      ;; target for the build system's check phase to drive -- without
      ;; this the phase runs make and dies on the missing rule.
-     (list #:tests? #f))
+     (list
+      #:tests? #f))
     (propagated-inputs (list emacs-org-roam emacs-simple-httpd emacs-websocket))
     (home-page "https://github.com/khaalidrafi/org-roam-lite-ui")
     (synopsis "Fast, lightweight web UI for org-roam")
@@ -245,7 +250,8 @@ from.")
      ;; The repos carry ERT tests run from Emacs, but no `make check'
      ;; target for the build system's check phase to drive -- without
      ;; this the phase runs make and dies on the missing rule.
-     (list #:tests? #f))
+     (list
+      #:tests? #f))
     (home-page "https://github.com/khaalidrafi/org-roadmap")
     (synopsis "ASCII roadmaps from Org TODO trees, plus roadmap.sh import")
     (description
@@ -280,7 +286,8 @@ plain data for other tools.")
      ;; The repos carry ERT tests run from Emacs, but no `make check'
      ;; target for the build system's check phase to drive -- without
      ;; this the phase runs make and dies on the missing rule.
-     (list #:tests? #f))
+     (list
+      #:tests? #f))
     (propagated-inputs (list emacs-org-roadmap))
     (home-page "https://github.com/khaalidrafi/org-learn.el")
     (synopsis "Org-based learning helper for Emacs")
@@ -313,7 +320,8 @@ so the notes stay plain Org that agenda views already understand.")
      ;; The repos carry ERT tests run from Emacs, but no `make check'
      ;; target for the build system's check phase to drive -- without
      ;; this the phase runs make and dies on the missing rule.
-     (list #:tests? #f))
+     (list
+      #:tests? #f))
     (propagated-inputs (list emacs-acp))
     (home-page "https://github.com/khaalidrafi/agent-org")
     (synopsis "Org-native ACP client for Emacs")
@@ -349,7 +357,8 @@ dependencies.")
      ;; The repos carry ERT tests run from Emacs, but no `make check'
      ;; target for the build system's check phase to drive -- without
      ;; this the phase runs make and dies on the missing rule.
-     (list #:tests? #f))
+     (list
+      #:tests? #f))
     (home-page "https://github.com/khaalidrafi/org-awqat")
     (synopsis "Islamic times for Emacs: Hijri dates and Salah schedules")
     (description
@@ -382,7 +391,8 @@ everywhere.")
      ;; The repos carry ERT tests run from Emacs, but no `make check'
      ;; target for the build system's check phase to drive -- without
      ;; this the phase runs make and dies on the missing rule.
-     (list #:tests? #f))
+     (list
+      #:tests? #f))
     (home-page "https://github.com/khaalidrafi/org-islam")
     (synopsis "Islamic (Hijri) calendar support for Org mode")
     (description
@@ -413,7 +423,8 @@ the Islamic day the way the calendar actually runs.")
      ;; The repos carry ERT tests run from Emacs, but no `make check'
      ;; target for the build system's check phase to drive -- without
      ;; this the phase runs make and dies on the missing rule.
-     (list #:tests? #f))
+     (list
+      #:tests? #f))
     (propagated-inputs (list emacs-plz emacs-s emacs-dash))
     (home-page "https://github.com/khaalidrafi/org-import")
     (synopsis "Import anything into Org")
@@ -446,7 +457,8 @@ away from being an agenda item.")
      ;; The repos carry ERT tests run from Emacs, but no `make check'
      ;; target for the build system's check phase to drive -- without
      ;; this the phase runs make and dies on the missing rule.
-     (list #:tests? #f))
+     (list
+      #:tests? #f))
     (home-page "https://github.com/khaalidrafi/org-auto")
     (synopsis "Run Emacs commands stored on Org entries at their time")
     (description
@@ -478,7 +490,8 @@ file as everything else.")
      ;; The repos carry ERT tests run from Emacs, but no `make check'
      ;; target for the build system's check phase to drive -- without
      ;; this the phase runs make and dies on the missing rule.
-     (list #:tests? #f))
+     (list
+      #:tests? #f))
     (home-page "https://github.com/khaalidrafi/loophabits")
     (synopsis "Loop Habit Tracker features on plain Org files")
     (description
@@ -510,7 +523,8 @@ library file is org-habit-extended.el, providing that feature name.")
      ;; The repos carry ERT tests run from Emacs, but no `make check'
      ;; target for the build system's check phase to drive -- without
      ;; this the phase runs make and dies on the missing rule.
-     (list #:tests? #f))
+     (list
+      #:tests? #f))
     (home-page "https://github.com/khaalidrafi/elwidget")
     (synopsis "Widget maker for Emacs on Android")
     (description
