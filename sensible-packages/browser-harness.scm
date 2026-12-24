@@ -48,8 +48,8 @@
        (method url-fetch)
        (uri (string-append
              "https://files.pythonhosted.org/packages/f7/7a/c549417e8c5e4"
-             "dface6d5d828cd7dc72502dcea33a99f5324abf5a853ce9/"
-             "cdp_use-" version ".tar.gz"))
+             "dface6d5d828cd7dc72502dcea33a99f5324abf5a853ce9/" "cdp_use-"
+             version ".tar.gz"))
        (sha256
         (base32 "1816dmzx6abghpa8y48asprd5mrc8jyccax2ylzs0dk3yhns78qd"))))
     (build-system pyproject-build-system)
@@ -75,8 +75,8 @@ without a browser bundled along.")
        (method url-fetch)
        (uri (string-append
              "https://files.pythonhosted.org/packages/5d/2d/66784fa8b66a04"
-             "f170ad8f6598688b30b3a194dad4185b36d53da4ae1505/"
-             "fetch_use-" version ".tar.gz"))
+             "f170ad8f6598688b30b3a194dad4185b36d53da4ae1505/" "fetch_use-"
+             version ".tar.gz"))
        (sha256
         (base32 "16hqpa0wv2a1p8mbq8axdgv9h06i8rlxc88ya2n6vv0795yrh4cm"))))
     (build-system pyproject-build-system)
