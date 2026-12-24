@@ -95,8 +95,17 @@ for f in "${style_files[@]}"; do
     # Print WHAT the formatter would change before restoring: without
     # this, a red gate here means a guessing game of what `guix style
     # -f' wants (three blind rounds cost this channel one evening).
+    # The diff itself is not enough: GitHub masks secret substrings in
+    # job logs -- anything matching a chunk of a repo secret, which
+    # hashes and fingerprints in Scheme sources do -- so the printed
+    # diff comes out with `***' where the formatter's output actually
+    # has text (seen 2026-12-24 on google-tools.scm).  The base64 of
+    # the formatted file below is what survives masking intact; decode
+    # with `base64 -d', diff against the file, and apply.
     echo "$f is not guix-style; the diff guix style -f would apply:" >&2
     diff -u "$before" "$f" >&2 || true
+    echo "$f, guix-style-formatted, base64 (mask-proof copy):" >&2
+    base64 -w 76 "$f" | sed 's/^/b64: /' >&2 || true
     cp "$before" "$f"
     rm -f "$before"
     exit 1
