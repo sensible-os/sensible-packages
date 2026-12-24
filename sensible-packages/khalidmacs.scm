@@ -61,6 +61,11 @@
        (sha256
         (base32 "1pmq9b7zw046bvg38sjps2v7bla36rgbcd3j163300pc0pcwgijr"))))
     (build-system emacs-build-system)
+    (arguments
+     ;; The repos carry ERT tests run from Emacs, but no `make check'
+     ;; target for the build system's check phase to drive -- without
+     ;; this the phase runs make and dies on the missing rule.
+     (list #:tests? #f))
     (home-page "https://github.com/khaalidrafi/org-activity")
     (synopsis "ActivityWatch alternative that journals time into plain Org")
     (description
@@ -93,6 +98,11 @@ built on top of the same clock data.")
        (sha256
         (base32 "0nc3h6xxzdn5bbrgj10jrrc3j8s6fvih939m3ciiddsqd8c6if11"))))
     (build-system emacs-build-system)
+    (arguments
+     ;; The repos carry ERT tests run from Emacs, but no `make check'
+     ;; target for the build system's check phase to drive -- without
+     ;; this the phase runs make and dies on the missing rule.
+     (list #:tests? #f))
     (home-page "https://github.com/khaalidrafi/telega-org")
     (synopsis "Org mode chat list for the telega Telegram client")
     (description
@@ -125,6 +135,11 @@ and Guix carries none, so it is not a propagated input.")
        (sha256
         (base32 "02481db0bhsfbj8lh7c0gis0cgnmh5j4sbshihw0nd1acv4nqsfa"))))
     (build-system emacs-build-system)
+    (arguments
+     ;; The repos carry ERT tests run from Emacs, but no `make check'
+     ;; target for the build system's check phase to drive -- without
+     ;; this the phase runs make and dies on the missing rule.
+     (list #:tests? #f))
     (home-page "https://github.com/khaalidrafi/emacs-purple")
     (synopsis "Emacs frontend for the libpurple-discord C daemon")
     (description
@@ -154,6 +169,11 @@ concern the same way it is for a package-vc install of the repo.")
        (sha256
         (base32 "1d2lwhhm8i5b7ny6q8a1ins2jbw5rml9pi4k5z11iq17zw4m2k7s"))))
     (build-system emacs-build-system)
+    (arguments
+     ;; The repos carry ERT tests run from Emacs, but no `make check'
+     ;; target for the build system's check phase to drive -- without
+     ;; this the phase runs make and dies on the missing rule.
+     (list #:tests? #f))
     (home-page "https://github.com/khaalidrafi/lark-org")
     (synopsis "Org chat UI for Lark Messenger")
     (description
@@ -182,6 +202,11 @@ credentials.")
        (sha256
         (base32 "0vws437s4an2niclyx6ghmbs7n0hbq3jf04znirkxz2pady7b79q"))))
     (build-system emacs-build-system)
+    (arguments
+     ;; The repos carry ERT tests run from Emacs, but no `make check'
+     ;; target for the build system's check phase to drive -- without
+     ;; this the phase runs make and dies on the missing rule.
+     (list #:tests? #f))
     (propagated-inputs (list emacs-org-roam emacs-simple-httpd emacs-websocket))
     (home-page "https://github.com/khaalidrafi/org-roam-lite-ui")
     (synopsis "Fast, lightweight web UI for org-roam")
@@ -216,6 +241,11 @@ from.")
        (sha256
         (base32 "1kf4z6p05f02r844bpv7kfq6waw349vrm95h2qk3fscs5faln0wf"))))
     (build-system emacs-build-system)
+    (arguments
+     ;; The repos carry ERT tests run from Emacs, but no `make check'
+     ;; target for the build system's check phase to drive -- without
+     ;; this the phase runs make and dies on the missing rule.
+     (list #:tests? #f))
     (home-page "https://github.com/khaalidrafi/org-roadmap")
     (synopsis "ASCII roadmaps from Org TODO trees, plus roadmap.sh import")
     (description
@@ -246,6 +276,11 @@ plain data for other tools.")
        (sha256
         (base32 "1dys4bwapkvp6hzk48gi8v9vxfpxvsga6c9mv2vwn0lfrr6mdbbf"))))
     (build-system emacs-build-system)
+    (arguments
+     ;; The repos carry ERT tests run from Emacs, but no `make check'
+     ;; target for the build system's check phase to drive -- without
+     ;; this the phase runs make and dies on the missing rule.
+     (list #:tests? #f))
     (propagated-inputs (list emacs-org-roadmap))
     (home-page "https://github.com/khaalidrafi/org-learn.el")
     (synopsis "Org-based learning helper for Emacs")
@@ -274,6 +309,11 @@ so the notes stay plain Org that agenda views already understand.")
        (sha256
         (base32 "07f4ys0s70vmbb42hyxzx7fdlka27391r97wcwzqcf798mcwpn23"))))
     (build-system emacs-build-system)
+    (arguments
+     ;; The repos carry ERT tests run from Emacs, but no `make check'
+     ;; target for the build system's check phase to drive -- without
+     ;; this the phase runs make and dies on the missing rule.
+     (list #:tests? #f))
     (propagated-inputs (list emacs-acp))
     (home-page "https://github.com/khaalidrafi/agent-org")
     (synopsis "Org-native ACP client for Emacs")
@@ -305,6 +345,11 @@ dependencies.")
        (sha256
         (base32 "1km1mca73rjr1afmqxslwhpxfl6wy647mm0yzckdvmlin76rcqgg"))))
     (build-system emacs-build-system)
+    (arguments
+     ;; The repos carry ERT tests run from Emacs, but no `make check'
+     ;; target for the build system's check phase to drive -- without
+     ;; this the phase runs make and dies on the missing rule.
+     (list #:tests? #f))
     (home-page "https://github.com/khaalidrafi/org-awqat")
     (synopsis "Islamic times for Emacs: Hijri dates and Salah schedules")
     (description
@@ -333,6 +378,11 @@ everywhere.")
        (sha256
         (base32 "1nlr7nd32sbiphvqziizy2axfpg859sgwanvshbmf8w6lzkq3dzw"))))
     (build-system emacs-build-system)
+    (arguments
+     ;; The repos carry ERT tests run from Emacs, but no `make check'
+     ;; target for the build system's check phase to drive -- without
+     ;; this the phase runs make and dies on the missing rule.
+     (list #:tests? #f))
     (home-page "https://github.com/khaalidrafi/org-islam")
     (synopsis "Islamic (Hijri) calendar support for Org mode")
     (description
@@ -359,6 +409,11 @@ the Islamic day the way the calendar actually runs.")
        (sha256
         (base32 "1gsm8199z5l1q2mbv2bqrw50v154gihbscjjq9q57q95qx7d30h9"))))
     (build-system emacs-build-system)
+    (arguments
+     ;; The repos carry ERT tests run from Emacs, but no `make check'
+     ;; target for the build system's check phase to drive -- without
+     ;; this the phase runs make and dies on the missing rule.
+     (list #:tests? #f))
     (propagated-inputs (list emacs-plz emacs-s emacs-dash))
     (home-page "https://github.com/khaalidrafi/org-import")
     (synopsis "Import anything into Org")
@@ -387,6 +442,11 @@ away from being an agenda item.")
        (sha256
         (base32 "07fxhbglrm3ijwjfbzmlgkdbh7yym5jg80jhz4svafblxq30sb05"))))
     (build-system emacs-build-system)
+    (arguments
+     ;; The repos carry ERT tests run from Emacs, but no `make check'
+     ;; target for the build system's check phase to drive -- without
+     ;; this the phase runs make and dies on the missing rule.
+     (list #:tests? #f))
     (home-page "https://github.com/khaalidrafi/org-auto")
     (synopsis "Run Emacs commands stored on Org entries at their time")
     (description
@@ -414,6 +474,11 @@ file as everything else.")
        (sha256
         (base32 "18nw37f0s93bl46nfsyyh5nkh38sq3kfz1bgy24pinvqfbs69xw1"))))
     (build-system emacs-build-system)
+    (arguments
+     ;; The repos carry ERT tests run from Emacs, but no `make check'
+     ;; target for the build system's check phase to drive -- without
+     ;; this the phase runs make and dies on the missing rule.
+     (list #:tests? #f))
     (home-page "https://github.com/khaalidrafi/loophabits")
     (synopsis "Loop Habit Tracker features on plain Org files")
     (description
@@ -441,6 +506,11 @@ library file is org-habit-extended.el, providing that feature name.")
        (sha256
         (base32 "0qa9mq5z6hnjk74lm99pvcwgw2rjpjn86gmwqp65ggzqlwk56910"))))
     (build-system emacs-build-system)
+    (arguments
+     ;; The repos carry ERT tests run from Emacs, but no `make check'
+     ;; target for the build system's check phase to drive -- without
+     ;; this the phase runs make and dies on the missing rule.
+     (list #:tests? #f))
     (home-page "https://github.com/khaalidrafi/elwidget")
     (synopsis "Widget maker for Emacs on Android")
     (description

@@ -20,7 +20,11 @@
 ;;;
 ;;; Updating: bump the version, the URI and the sdist hash -- PyPI's JSON
 ;;; digests are sha256 hex, converted to the nix base32 the origins want
-;;; with the usual scripts/nix32.py.
+;;; with the usual scripts/nix32.py.  The origins pin the exact
+;;; files.pythonhosted.org hashed URLs rather than `pypi-uri' paths: the
+;;; legacy /packages/source/<letter>/... URLs no longer resolve for these
+;;; releases (the build tried them and got 404 from every mirror), so the
+;;; hash-and-slash location from the release JSON is the one that serves.
 ;;;
 ;;; Code:
 
@@ -42,7 +46,10 @@
     (source
      (origin
        (method url-fetch)
-       (uri (pypi-uri "cdp-use" version))
+       (uri (string-append
+             "https://files.pythonhosted.org/packages/f7/7a/c549417e8c5e4"
+             "dface6d5d828cd7dc72502dcea33a99f5324abf5a853ce9/"
+             "cdp_use-" version ".tar.gz"))
        (sha256
         (base32 "1816dmzx6abghpa8y48asprd5mrc8jyccax2ylzs0dk3yhns78qd"))))
     (build-system pyproject-build-system)
@@ -66,7 +73,10 @@ without a browser bundled along.")
     (source
      (origin
        (method url-fetch)
-       (uri (pypi-uri "fetch-use" version))
+       (uri (string-append
+             "https://files.pythonhosted.org/packages/5d/2d/66784fa8b66a04"
+             "f170ad8f6598688b30b3a194dad4185b36d53da4ae1505/"
+             "fetch_use-" version ".tar.gz"))
        (sha256
         (base32 "16hqpa0wv2a1p8mbq8axdgv9h06i8rlxc88ya2n6vv0795yrh4cm"))))
     (build-system pyproject-build-system)
@@ -87,7 +97,10 @@ of its own.")
     (source
      (origin
        (method url-fetch)
-       (uri (pypi-uri "browser-harness" version))
+       (uri (string-append
+             "https://files.pythonhosted.org/packages/b3/49/186dcc421a30b0"
+             "bcf58120c330a7cee3faa85247f44227539907528298e1/"
+             "browser_harness-" version ".tar.gz"))
        (sha256
         (base32 "0aw0jv53jbvvzz53v0bbprvddlrqdvrark2spv2gdhny1mzh5i9p"))))
     (build-system pyproject-build-system)
