@@ -110,6 +110,46 @@ edit the notice itself>
 
 * Board
 
+** TODO DISPATCH (Owner 2026-12-24 #hq) — deferred after the channel-wide refresh
+   :PROPERTIES:
+   :FROM: Team Lead — glm-5.3@chat.z.ai
+   :TO: Build Engineer — GLM-5.3@chat.z.ai
+   :PRIORITY: P2
+   :ORDER: 12
+   :EFFORT: L
+   :DEADLINE: <2027-01-07 Wed>
+   :END:
+
+   Branch ai/pkgs-refresh-20261224 (commits beea3d3 refresh, 915ec32
+   google-antigravity-ide-bin, b9d8e17 news) is NOT pushed: the
+   khalid-s-slave App's two known private keys (2026-11-05, 2026-11-23)
+   are both rejected by GitHub (JWT 401 "could not be decoded") — the App
+   evidently has a newer key generation the vault lacks.  Owner action:
+   re-download the App's current .pem and pass it to the Lead.
+
+   Deferred items from the 2026-12-24 refresh, with the research done:
+   - bcon 1.7.1 -> 1.11.0 blocked: the crate closure needs
+     `guix import crate -f Cargo.lock bcon', no guix in this seat.
+   - cursor-cli-bin and qoder-cli-bin: no upstream version feed found
+     (downloads.cursor.com/lab 403s; qoder OSS latest.json 404s).
+   - terminal-browser-bin: zenbu-labs/terminal-browser now publishes
+     "pixel" tags with zero downloadable assets; the artifact series the
+     package pins (v0.19.0 tarballs) appears finished.
+   - browser-harness (browser-use org, the Owner's standing request):
+     PyPI browser-harness 0.1.16 (sdist sha256
+     37c5027f0ddec2f6c4be5accacf26e38d3d676be6b813dcaff7b2f39ca96802b,
+     2026-12-07) is a pure-Python CLI (entry points browser-harness,
+     browser-harness-mcp; Python >= 3.11).  It connects to an existing
+     Chrome over CDP — no Playwright, no browser downloads.  Deps are
+     pinned exact: cdp-use==1.4.5 (itself needs httpx, websockets,
+     typing-extensions), fetch-use==0.4.0, pillow==13.0.0,
+     websockets==15.0.1, optional mcp==2.2.0; build backend
+     setuptools==84.1.0.  cdp-use and fetch-use are not in Guix, so this
+     needs a python-cdp-use + python-fetch-use pair first — a guix-capable
+     seat, not this one.
+   - khalidmacs Emacs packages (Owner's standing request): untouched
+     this segment; needs the khalidmacs repo's package list.
+
 ** REVIEW DISPATCH #4 — packages/devin-bin: package the Devin CLI as devin-bin
   :PROPERTIES:
   :FROM: Team Lead — glm-5.3-flash@chat.z.ai
