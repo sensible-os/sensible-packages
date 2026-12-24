@@ -182,8 +182,7 @@ credentials.")
        (sha256
         (base32 "0vws437s4an2niclyx6ghmbs7n0hbq3jf04znirkxz2pady7b79q"))))
     (build-system emacs-build-system)
-    (propagated-inputs (list emacs-org-roam emacs-simple-httpd
-                             emacs-websocket))
+    (propagated-inputs (list emacs-org-roam emacs-simple-httpd emacs-websocket))
     (home-page "https://github.com/khaalidrafi/org-roam-lite-ui")
     (synopsis "Fast, lightweight web UI for org-roam")
     (description
