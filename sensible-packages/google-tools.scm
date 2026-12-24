@@ -1051,10 +1051,12 @@ exec ~a/lib/antigravity-ide/antigravity-ide \"$@\"~%"
                                                                            (map (lambda 
                                                                                         (name)
                                                                                   
+                                                                                  
                                                                                   (string-append
                                                                                    (assoc-ref
                                                                                     inputs
                                                                                     name)
+
                                                                                    
                                                                                    (if
                                                                                     (string=?
