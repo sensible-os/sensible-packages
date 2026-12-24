@@ -20,6 +20,8 @@ built by CI instead of by hand on a 4 GB laptop.
 | mcode, mcode-bin | =(sensible-packages custom)= | Minimax Code CLI (npm artifact)   |
 | dsh, qoder-*, …  | =(sensible-packages custom)= | everything predating this layout  |
 | devin-bin        | =(sensible-packages devin)=  | vendor Bun CLI (Cognition Devin)  |
+| python-browser-harness, python-cdp-use, python-fetch-use | =(sensible-packages browser-harness)= | Browser-Use's thin CDP harness, built from source |
+| emacs-org-activity, emacs-telega-org, … | =(sensible-packages khalidmacs)= | the khalidmacs Emacs fleet (14 packages) |
 
 ** Module and package naming
 
@@ -327,6 +329,7 @@ opencode-bin           (deprecated alias of opencode2-bin)
 opencode2-bin          opencode, opencode2, opencode-v2
 pi-acp-bin             pi-acp
 pi-coding-agent-bin    pi-coding-agent, pi
+python-browser-harness browser-harness, browser-harness-mcp
 qoder-cli-bin          qodercli, qoder
 qoder-desktop-bin      qoder-desktop
 rdircd                 rdircd
