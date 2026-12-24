@@ -63,7 +63,8 @@
     (build-system emacs-build-system)
     (home-page "https://github.com/khaalidrafi/org-activity")
     (synopsis "ActivityWatch alternative that journals time into plain Org")
-    (description "org-activity samples the current activity on a timer and
+    (description
+     "org-activity samples the current activity on a timer and
 journals wall time as ordinary Org CLOCK data, one file per day under
 org-directory/org-activity/, so org-clock-report, the agenda and
 org-clock-sum keep working without the package.  The engine ships with two
@@ -94,7 +95,8 @@ built on top of the same clock data.")
     (build-system emacs-build-system)
     (home-page "https://github.com/khaalidrafi/telega-org")
     (synopsis "Org mode chat list for the telega Telegram client")
-    (description "telega-org-mode renders telega's chat list as an Org buffer
+    (description
+     "telega-org-mode renders telega's chat list as an Org buffer
 of headings instead of an ewoc of buttons: one heading per chat with unread
 count and last message, groups configured as telega match expressions.
 Because Org redraws two lines of text rather than a few hundred widgets, the
@@ -125,7 +127,8 @@ and Guix carries none, so it is not a propagated input.")
     (build-system emacs-build-system)
     (home-page "https://github.com/khaalidrafi/emacs-purple")
     (synopsis "Emacs frontend for the libpurple-discord C daemon")
-    (description "libpurple-discord.el spawns the `elim' C helper and talks
+    (description
+     "libpurple-discord.el spawns the `elim' C helper and talks
 to it over stdin/stdout JSON-lines, wrapping libpurple's Discord connection
 in Emacs buffers, and reading credentials from the user's existing
 password-store through auth-source-pass.  This package installs the Emacs
@@ -153,7 +156,8 @@ concern the same way it is for a package-vc install of the repo.")
     (build-system emacs-build-system)
     (home-page "https://github.com/khaalidrafi/lark-org")
     (synopsis "Org chat UI for Lark Messenger")
-    (description "lark-org renders the Lark/Feishu chat list as an Org buffer
+    (description
+     "lark-org renders the Lark/Feishu chat list as an Org buffer
 conforming to ORG-CHAT-STANDARD v1.1: headings per chat, last-message
 previews as plain text, group folding with org-cycle, and message history
 navigation the way any Org buffer moves.  The backend talks to the Lark Open
@@ -178,11 +182,12 @@ credentials.")
        (sha256
         (base32 "0vws437s4an2niclyx6ghmbs7n0hbq3jf04znirkxz2pady7b79q"))))
     (build-system emacs-build-system)
-    (propagated-inputs
-     (list emacs-org-roam emacs-simple-httpd emacs-websocket))
+    (propagated-inputs (list emacs-org-roam emacs-simple-httpd
+                             emacs-websocket))
     (home-page "https://github.com/khaalidrafi/org-roam-lite-ui")
     (synopsis "Fast, lightweight web UI for org-roam")
-    (description "org-roam-lite-ui serves a Svelte 5 + Vite rewrite of
+    (description
+     "org-roam-lite-ui serves a Svelte 5 + Vite rewrite of
 org-roam-ui from Emacs: the same graph, note previews and live updates, with
 an entry bundle around 26 kB gzipped instead of more than a megabyte.  The
 .el side is the server --- renamed fork of upstream org-roam-ui.el with
@@ -214,7 +219,8 @@ from.")
     (build-system emacs-build-system)
     (home-page "https://github.com/khaalidrafi/org-roadmap")
     (synopsis "ASCII roadmaps from Org TODO trees, plus roadmap.sh import")
-    (description "org-roadmap renders any Org TODO tree into a Unicode
+    (description
+     "org-roadmap renders any Org TODO tree into a Unicode
 flowchart roadmap with jump buttons back to the source headlines, imports
 roadmap.sh pages by URL or JSON export into properly nested Org TODO trees
 (typed edges plus node geometry, not a flat dump), and adds a roadmap
@@ -244,7 +250,8 @@ plain data for other tools.")
     (propagated-inputs (list emacs-org-roadmap))
     (home-page "https://github.com/khaalidrafi/org-learn.el")
     (synopsis "Org-based learning helper for Emacs")
-    (description "org-learn is an Org-based learning helper: spaced-repetition
+    (description
+     "org-learn is an Org-based learning helper: spaced-repetition
 drill over Org entries, a discipline module, review sessions and a roadmap
 tie-in that draws learning trees with org-roadmap.  Scheduling and progress
 live in the Org entries themselves (SCHEDULED, properties and TODO state),
@@ -271,7 +278,8 @@ so the notes stay plain Org that agenda views already understand.")
     (propagated-inputs (list emacs-acp))
     (home-page "https://github.com/khaalidrafi/agent-org")
     (synopsis "Org-native ACP client for Emacs")
-    (description "agent-org drives ACP (Agent Client Protocol) coding agents
+    (description
+     "agent-org drives ACP (Agent Client Protocol) coding agents
 from an Org buffer: every conversation is a plain Org file with heading per
 turn, agent replies land as Org text, clock data tracks agent sessions, and
 the ACP handshake, tool calls and context management are the protocol layer
@@ -300,7 +308,8 @@ dependencies.")
     (build-system emacs-build-system)
     (home-page "https://github.com/khaalidrafi/org-awqat")
     (synopsis "Islamic times for Emacs: Hijri dates and Salah schedules")
-    (description "org-awqat brings the Islamic day into Emacs: Hijri date
+    (description
+     "org-awqat brings the Islamic day into Emacs: Hijri date
 display, Salah and Jama'ah times for the configured location, and Hijri
 Org timestamps for scheduling on the Islamic calendar.  The widget module
 also renders home-screen widgets through elwidget when that Android widget
@@ -327,7 +336,8 @@ everywhere.")
     (build-system emacs-build-system)
     (home-page "https://github.com/khaalidrafi/org-islam")
     (synopsis "Islamic (Hijri) calendar support for Org mode")
-    (description "org-islam extends cal-islam for Org users: Arabic timestamp
+    (description
+     "org-islam extends cal-islam for Org users: Arabic timestamp
 overlays, and the maghrib day boundary so Org days roll at maghrib rather
 than midnight --- agenda grouping and SCHEDULED/DEADLINE arithmetic follow
 the Islamic day the way the calendar actually runs.")
@@ -353,7 +363,8 @@ the Islamic day the way the calendar actually runs.")
     (propagated-inputs (list emacs-plz emacs-s emacs-dash))
     (home-page "https://github.com/khaalidrafi/org-import")
     (synopsis "Import anything into Org")
-    (description "org-import pulls material from web pages, files and agent
+    (description
+     "org-import pulls material from web pages, files and agent
 sources into plain Org entries: readable extracts, agentic import backends
 and transient-driven UIs for choosing what lands.  HTTP goes through plz
 with s and dash doing the text surgery, so an import is one Org capture
@@ -379,7 +390,8 @@ away from being an agenda item.")
     (build-system emacs-build-system)
     (home-page "https://github.com/khaalidrafi/org-auto")
     (synopsis "Run Emacs commands stored on Org entries at their time")
-    (description "org-auto executes Emacs commands stored on Org entries at
+    (description
+     "org-auto executes Emacs commands stored on Org entries at
 their SCHEDULED or DEADLINE time: the entry carries the command to run
 (the Org Auto way), and the package wakes up at the right moment and runs
 it --- an org-mode replacement for cron that keeps the schedule in the same
@@ -405,7 +417,8 @@ file as everything else.")
     (build-system emacs-build-system)
     (home-page "https://github.com/khaalidrafi/loophabits")
     (synopsis "Loop Habit Tracker features on plain Org files")
-    (description "loophabits is org-habit-extended: Loop Habit Tracker's
+    (description
+     "loophabits is org-habit-extended: Loop Habit Tracker's
 feature set (a habit tracker for Android) rebuilt on plain Org files and
 the built-in org-habit module, extending it with streaks, history and
 goal-style views without the habit data ever leaving Org.  The package's
@@ -431,7 +444,8 @@ library file is org-habit-extended.el, providing that feature name.")
     (build-system emacs-build-system)
     (home-page "https://github.com/khaalidrafi/elwidget")
     (synopsis "Widget maker for Emacs on Android")
-    (description "elwidget defines home-screen widgets in Elisp for Emacs on
+    (description
+     "elwidget defines home-screen widgets in Elisp for Emacs on
 Android (the org.gnu.emacs app): widgets declared as trees render on the
 launcher and refresh from the Emacs session behind them.  elwidget-org
 ships alongside with built-in Org widgets --- agenda summaries, clock

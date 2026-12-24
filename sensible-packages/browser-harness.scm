@@ -46,12 +46,13 @@
        (sha256
         (base32 "1816dmzx6abghpa8y48asprd5mrc8jyccax2ylzs0dk3yhns78qd"))))
     (build-system pyproject-build-system)
-    (propagated-inputs
-     (list python-httpx python-typing-extensions python-websockets))
+    (propagated-inputs (list python-httpx python-typing-extensions
+                             python-websockets))
     (native-inputs (list python-hatchling))
     (home-page "https://github.com/browser-use/cdp-use")
     (synopsis "Type-safe generator/client library for the DevTools protocol")
-    (description "cdp-use is the Browser-Use org's client for the Chrome
+    (description
+     "cdp-use is the Browser-Use org's client for the Chrome
 DevTools protocol: a type-safe, generated Python API over the full CDP
 domain surface, spoken over websockets with httpx for the HTTP side.  It
 powers browser-harness and any other tool that needs to drive a Chrome
@@ -72,7 +73,8 @@ without a browser bundled along.")
     (native-inputs (list python-hatchling))
     (home-page "https://github.com/browser-use/fetch-use")
     (synopsis "Python client for the Browser-Use Fetch HTTP service")
-    (description "fetch-use is the Browser-Use org's client for the Fetch
+    (description
+     "fetch-use is the Browser-Use org's client for the Fetch
 HTTP service: a small requests-style API for the proxy that fetches,
 renders and returns web content for agents, with no runtime dependencies
 of its own.")
@@ -89,15 +91,13 @@ of its own.")
        (sha256
         (base32 "0aw0jv53jbvvzz53v0bbprvddlrqdvrark2spv2gdhny1mzh5i9p"))))
     (build-system pyproject-build-system)
-    (propagated-inputs
-     (list python-cdp-use
-           python-fetch-use
-           python-pillow
-           python-websockets))
+    (propagated-inputs (list python-cdp-use python-fetch-use python-pillow
+                             python-websockets))
     (native-inputs (list python-setuptools python-wheel))
     (home-page "https://github.com/browser-use/browser-harness")
     (synopsis "Thin harness to control a real browser with an agent")
-    (description "browser-harness is the Browser-Use org's command line for
+    (description
+     "browser-harness is the Browser-Use org's command line for
 driving an existing Chrome from an agent over the DevTools protocol: it
 connects to a Chrome the user already runs, and screens, records and
 replays through the CDP session -- no Playwright, no browser downloads.
