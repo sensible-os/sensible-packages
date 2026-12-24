@@ -925,12 +925,14 @@ packaged pin is what runs.")
     (method url-fetch)
     (uri (string-append
           "https://edgedl.me.gvt1.com/edgedl/release2/j0qc3/antigravity/"
-          "stable/" %google-antigravity-ide-version "-"
-          %google-antigravity-ide-build "/linux-x64/Antigravity%20IDE.tar.gz"))
+          "stable/"
+          %google-antigravity-ide-version
+          "-"
+          %google-antigravity-ide-build
+          "/linux-x64/Antigravity%20IDE.tar.gz"))
     (file-name (string-append "antigravity-ide-"
                               %google-antigravity-ide-version ".tar.gz"))
-    (sha256
-     (base32 "17fh4k42zvb7m4chb0hwkpmk2l3xwpfv89b830cplbil58v60pgr"))))
+    (sha256 (base32 "17fh4k42zvb7m4chb0hwkpmk2l3xwpfv89b830cplbil58v60pgr"))))
 
 (define-public google-antigravity-ide-bin
   (package
@@ -959,13 +961,12 @@ packaged pin is what runs.")
                             ;; with the icon upstream ships inside
                             ;; resources/app/out/media.
                             (let ((appdir (string-append #$output
-                                                         "/lib/antigravity-ide")))
+                                           "/lib/antigravity-ide")))
                               (mkdir-p (string-append #$output
                                                       "/share/applications"))
-                              (call-with-output-file
-                                  (string-append #$output
-                                                 "/share/applications/"
-                                                 "antigravity-ide.desktop")
+                              (call-with-output-file (string-append #$output
+                                                      "/share/applications/"
+                                                      "antigravity-ide.desktop")
                                 (lambda (port)
                                   (format port
                                    "[Desktop Entry]
@@ -982,8 +983,8 @@ StartupWMClass=Antigravity IDE
                                                       "/share/icons/hicolor/"
                                                       "scalable/apps"))
                               (copy-file (string-append appdir
-                                           "/resources/app/out/media/"
-                                           "antigravity-gradient-logo.svg")
+                                          "/resources/app/out/media/"
+                                          "antigravity-gradient-logo.svg")
                                          (string-append #$output
                                           "/share/icons/hicolor/scalable/"
                                           "apps/antigravity-ide.svg"))
@@ -1001,16 +1002,14 @@ StartupWMClass=Antigravity IDE
                                                                  (if (string=?
                                                                       name
                                                                       "nss")
-                                                                     "/lib/nss"
-                                                                     "/lib")))
+                                                                  "/lib/nss"
+                                                                  "/lib")))
                                                 (list #$@%zcode-rpath-inputs))))
                                 `("XDG_DATA_DIRS" suffix
                                   (,(string-append #$adwaita-icon-theme
-                                                   "/share")
-                                   ,(string-append #$gsettings-desktop-schemas
-                                                   "/share")
-                                   ,(string-append #$shared-mime-info
-                                                   "/share")))
+                                                   "/share") ,(string-append #$gsettings-desktop-schemas
+                                                               "/share")
+                                   ,(string-append #$shared-mime-info "/share")))
                                 `("PATH" suffix
                                   (,(string-append #$xdg-utils "/bin"))))
                               ;; The desktop entry point: a bash script (a
@@ -1047,48 +1046,53 @@ exec ~a/lib/antigravity-ide/antigravity-ide \"$@\"~%"
                                                       #:allow-other-keys)
                                               (let* ((rpath (string-append
                                                              "$ORIGIN:"
-                                                             (string-join
-                                                              (delete
-                                                               #f
-                                                               (map (lambda (name)
-                                                                      (string-append
-                                                                       (assoc-ref
-                                                                        inputs
-                                                                        name)
-                                                                       (if
-                                                                        (string=?
-                                                                         name
-                                                                         "nss")
-                                                                        "/lib/nss"
-                                                                        "/lib")))
-                                                                    (list #$@%zcode-rpath-inputs)))
-                                                              ":"))))
-                                                (for-each
-                                                 (lambda (file)
-                                                   (unless (or (string-suffix?
-                                                                ".so" file)
-                                                               (string-contains
-                                                                file ".so."))
-                                                     (invoke
-                                                      "patchelf"
-                                                      "--set-interpreter"
-                                                      (string-append
-                                                       (assoc-ref inputs "libc")
-                                                       "/lib/ld-linux-x86-64.so.2")
-                                                      file)
-                                                     (invoke "patchelf"
-                                                             "--set-rpath"
-                                                             rpath file)))
-                                                 (list (string-append #$output
-                                                        "/lib/antigravity-ide/"
-                                                        "antigravity-ide")
-                                                       (string-append #$output
-                                                        "/lib/antigravity-ide/"
-                                                        "chrome_crashpad_handler")
-                                                       (string-append #$output
-                                                        "/lib/antigravity-ide/"
-                                                        "chrome-sandbox"))))
-                                            %standard-phases)))))
+                                                             (string-join (delete
+                                                                           #f
+                                                                           (map (lambda 
+                                                                                        (name)
+                                                                                  
+                                                                                  (string-append
+                                                                                   (assoc-ref
+                                                                                    inputs
+                                                                                    name)
+                                                                                   
+                                                                                   (if
+                                                                                    (string=?
+                                                                                     name
+                                                                                     "nss")
+                                                                                    "/lib/nss"
+                                                                                    "/lib")))
+                                                                            (list #$@%zcode-rpath-inputs)))
+                                                                          ":"))))
+                                                (for-each (lambda (file)
+                                                            (unless (or (string-suffix?
+                                                                         ".so"
+                                                                         file)
+                                                                        (string-contains
+                                                                         file
+                                                                         ".so."))
+                                                              (invoke
+                                                               "patchelf"
+                                                               "--set-interpreter"
+                                                               (string-append (assoc-ref
+                                                                               inputs
+                                                                               "libc")
+                                                                "/lib/ld-linux-x86-64.so.2")
+                                                               file)
+                                                              (invoke
+                                                               "patchelf"
+                                                               "--set-rpath"
+                                                               rpath file)))
+                                                          (list (string-append #$output
+                                                                 "/lib/antigravity-ide/"
+                                                                 "antigravity-ide")
+                                                                (string-append #$output
+                                                                 "/lib/antigravity-ide/"
+                                                                 "chrome_crashpad_handler")
+                                                                (string-append #$output
+                                                                 "/lib/antigravity-ide/"
+                                                                 "chrome-sandbox"))))
+                                              %standard-phases)))))
     (native-inputs (list binutils patchelf))
     (inputs (list (list gcc "lib") ;libgcc_s.so.1
                   adwaita-icon-theme
