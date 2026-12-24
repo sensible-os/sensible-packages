@@ -61,7 +61,20 @@
   #:use-module (gnu packages gcc)
   #:use-module (gnu packages node)
   #:use-module (gnu packages python)
-  #:use-module (gnu packages web) ;jq
+  #:use-module (gnu packages cups)
+  #:use-module (gnu packages fontutils)
+  #:use-module (gnu packages freedesktop)
+  #:use-module (gnu packages gl)
+  #:use-module (gnu packages glib)
+  #:use-module (gnu packages gnome)
+  #:use-module (gnu packages gtk)
+  #:use-module (gnu packages linux)
+  #:use-module (gnu packages nss)
+  #:use-module (gnu packages pulseaudio)
+  #:use-module (gnu packages xorg)
+  #:use-module (gnu packages xml)
+  #:use-module (gnu packages xdisorg)
+  #:use-module (sensible-packages zcode)
   #:use-module (sensible-packages clasp-modules)
   #:use-module (ice-9 match))
 
@@ -881,6 +894,250 @@ interpreter is patched for the Guix store; the binary needs nothing beyond
 glibc.  The CLI is closed software under the Antigravity terms of service,
 and its background self-updater cannot write to the read-only store, so the
 packaged pin is what runs.")
+    (license (license:non-copyleft "https://antigravity.google/terms"
+              "Proprietary Google Antigravity terms of service — unfree."))))
+
+;;; ---------------------------------------------------------------------------
+;;; google-antigravity-ide-bin — the Antigravity IDE, the desktop half of
+;;; the same platform the `agy' CLI (google-antigravity) serves: Google's
+;;; agentic IDE on the VS Code fork base (product.json: nameLong
+;;; "Antigravity IDE", applicationName "antigravity-ide", VS Code base
+;;; 1.107.0, ideVersion 2.10.0).  Upstream serves Linux as one tar.gz per
+;;; arch from its edge CDN — no .deb, no AppImage, no published checksums —
+;;; so this pins the exact versioned CDN object (the same anti-drift rule
+;;; as every vendor binary in this channel) and installs the whole
+;;; self-contained Electron tree under lib/, the qoder-desktop-bin shape:
+;;; interpreter + RUNPATH patched for the three ELF executables, the main
+;;; binary wrapped for the dlopen'd addon libs, and a desktop launcher
+;;; that carries the dbus/gnome-keyring login dance.
+;;; ---------------------------------------------------------------------------
+(define %google-antigravity-ide-version
+  "2.10.0")
+
+(define %google-antigravity-ide-build
+  ;; The execution id of the CDN object the version resolves to; part of
+  ;; the URL.  Bump both together after checking antigravity.google's
+  ;; changelog for the current stable IDE release.
+  "5643617398816768")
+
+(define %google-antigravity-ide-source
+  (origin
+    (method url-fetch)
+    (uri (string-append
+          "https://edgedl.me.gvt1.com/edgedl/release2/j0qc3/antigravity/"
+          "stable/" %google-antigravity-ide-version "-"
+          %google-antigravity-ide-build "/linux-x64/Antigravity%20IDE.tar.gz"))
+    (file-name (string-append "antigravity-ide-"
+                              %google-antigravity-ide-version ".tar.gz"))
+    (sha256
+     (base32 "17fh4k42zvb7m4chb0hwkpmk2l3xwpfv89b830cplbil58v60pgr"))))
+
+(define-public google-antigravity-ide-bin
+  (package
+    (name "google-antigravity-ide-bin")
+    (version %google-antigravity-ide-version)
+    (source
+     %google-antigravity-ide-source)
+    (build-system copy-build-system)
+    ;; Vendor Electron tree, x86_64 prebuilt; upstream also serves linux-arm.
+    (supported-systems '("x86_64-linux"))
+    (arguments
+     (list
+      #:validate-runpath? #f ;bundled Electron helpers have no RUNPATH
+      #:install-plan
+      ;; The tarball's single top-level directory (the space is upstream's)
+      ;; IS the app tree: main binary, *.pak, locales/, resources/app.
+      #~'(("Antigravity IDE" "lib/antigravity-ide"))
+      #:phases
+      ;; Plain alist procedures instead of modify-phases, the same
+      ;; qoder-desktop-bin spelling: the staged (guix build utils) chokes
+      ;; on nested modify-phases clauses here.
+      #~(alist-cons-after 'patchelf-binaries
+                          'create-wrapper
+                          (lambda* (#:key inputs #:allow-other-keys)
+                            ;; No .desktop ships in the tarball: write one,
+                            ;; with the icon upstream ships inside
+                            ;; resources/app/out/media.
+                            (let ((appdir (string-append #$output
+                                                         "/lib/antigravity-ide")))
+                              (mkdir-p (string-append #$output
+                                                      "/share/applications"))
+                              (call-with-output-file
+                                  (string-append #$output
+                                                 "/share/applications/"
+                                                 "antigravity-ide.desktop")
+                                (lambda (port)
+                                  (format port
+                                   "[Desktop Entry]
+Name=Antigravity IDE
+Comment=Google Antigravity agentic IDE
+Exec=~a/bin/antigravity-ide
+Icon=antigravity-ide
+Type=Application
+Categories=Development;IDE;
+StartupWMClass=Antigravity IDE
+"
+                                   #$output)))
+                              (mkdir-p (string-append #$output
+                                                      "/share/icons/hicolor/"
+                                                      "scalable/apps"))
+                              (copy-file (string-append appdir
+                                           "/resources/app/out/media/"
+                                           "antigravity-gradient-logo.svg")
+                                         (string-append #$output
+                                          "/share/icons/hicolor/scalable/"
+                                          "apps/antigravity-ide.svg"))
+                              ;; Electron dlopen()s native addons whose
+                              ;; DT_NEEDED resolve against LD_LIBRARY_PATH,
+                              ;; not the main binary's RUNPATH -- the same
+                              ;; qoder-desktop-bin wrap.
+                              (wrap-program (string-append appdir
+                                                           "/antigravity-ide")
+                                `("LD_LIBRARY_PATH" suffix
+                                  ,(delete #f
+                                           (map (lambda (name)
+                                                  (string-append (assoc-ref
+                                                                  inputs name)
+                                                                 (if (string=?
+                                                                      name
+                                                                      "nss")
+                                                                     "/lib/nss"
+                                                                     "/lib")))
+                                                (list #$@%zcode-rpath-inputs))))
+                                `("XDG_DATA_DIRS" suffix
+                                  (,(string-append #$adwaita-icon-theme
+                                                   "/share")
+                                   ,(string-append #$gsettings-desktop-schemas
+                                                   "/share")
+                                   ,(string-append #$shared-mime-info
+                                                   "/share")))
+                                `("PATH" suffix
+                                  (,(string-append #$xdg-utils "/bin"))))
+                              ;; The desktop entry point: a bash script (a
+                              ;; symlink could not carry the environment or
+                              ;; the login dance), execing the wrapped main
+                              ;; binary.  Upstream's own bin/antigravity-ide
+                              ;; shell launcher stays in the tree for users
+                              ;; who want the WSL/remote-cli aware path.
+                              (mkdir-p (string-append #$output "/bin"))
+                              (call-with-output-file (string-append #$output
+                                                      "/bin/antigravity-ide")
+                                (lambda (port)
+                                  (format port
+                                   "#!~a/bin/bash~%
+if [ -z \"${DBUS_SESSION_BUS_ADDRESS:-}\" ]; then
+  addr=\"$(~a/bin/dbus-daemon --session --fork --print-address 2>/dev/null)\" && export DBUS_SESSION_BUS_ADDRESS=\"$addr\"
+fi
+mkdir -p \"${XDG_DATA_HOME:-$HOME/.local/share}/keyrings\" 2>/dev/null || true
+printf '' | \"~a/bin/gnome-keyring-daemon\" --unlock --daemonize >/dev/null 2>&1 || true
+eval \"$(\"~a/bin/gnome-keyring-daemon\" --start --components=secrets 2>/dev/null)\" || true
+export GNOME_KEYRING_CONTROL SSH_AUTH_SOCK
+exec ~a/lib/antigravity-ide/antigravity-ide \"$@\"~%"
+                                   #$bash-minimal
+                                   #$dbus
+                                   #$gnome-keyring
+                                   #$gnome-keyring
+                                   #$output)))
+                              (chmod (string-append #$output
+                                                    "/bin/antigravity-ide")
+                                     #o555)))
+                          (alist-cons-after 'install
+                                            'patchelf-binaries
+                                            (lambda* (#:key inputs
+                                                      #:allow-other-keys)
+                                              (let* ((rpath (string-append
+                                                             "$ORIGIN:"
+                                                             (string-join
+                                                              (delete
+                                                               #f
+                                                               (map (lambda (name)
+                                                                      (string-append
+                                                                       (assoc-ref
+                                                                        inputs
+                                                                        name)
+                                                                       (if
+                                                                        (string=?
+                                                                         name
+                                                                         "nss")
+                                                                        "/lib/nss"
+                                                                        "/lib")))
+                                                                    (list #$@%zcode-rpath-inputs)))
+                                                              ":"))))
+                                                (for-each
+                                                 (lambda (file)
+                                                   (unless (or (string-suffix?
+                                                                ".so" file)
+                                                               (string-contains
+                                                                file ".so."))
+                                                     (invoke
+                                                      "patchelf"
+                                                      "--set-interpreter"
+                                                      (string-append
+                                                       (assoc-ref inputs "libc")
+                                                       "/lib/ld-linux-x86-64.so.2")
+                                                      file)
+                                                     (invoke "patchelf"
+                                                             "--set-rpath"
+                                                             rpath file)))
+                                                 (list (string-append #$output
+                                                        "/lib/antigravity-ide/"
+                                                        "antigravity-ide")
+                                                       (string-append #$output
+                                                        "/lib/antigravity-ide/"
+                                                        "chrome_crashpad_handler")
+                                                       (string-append #$output
+                                                        "/lib/antigravity-ide/"
+                                                        "chrome-sandbox"))))
+                                            %standard-phases)))))
+    (native-inputs (list binutils patchelf))
+    (inputs (list (list gcc "lib") ;libgcc_s.so.1
+                  adwaita-icon-theme
+                  alsa-lib
+                  at-spi2-core
+                  bash-minimal
+                  cairo
+                  cups
+                  dbus
+                  eudev
+                  expat
+                  fontconfig
+                  freetype
+                  glib
+                  gnome-keyring
+                  gsettings-desktop-schemas
+                  gtk+
+                  libnotify
+                  libsecret
+                  libx11
+                  libxcb
+                  libxcomposite
+                  libxcursor
+                  libxdamage
+                  libxext
+                  libxfixes
+                  libxkbcommon
+                  libxrandr
+                  mesa
+                  nspr
+                  nss
+                  pango
+                  pipewire
+                  pulseaudio
+                  shared-mime-info
+                  wayland
+                  xdg-utils))
+    (home-page "https://antigravity.google")
+    (synopsis "Google Antigravity IDE (prebuilt) -- agentic desktop IDE")
+    (description
+     "The Antigravity IDE is the desktop half of Google's agentic development
+platform: a VS Code fork that runs the same Antigravity agent as the
+@code{agy} CLI (the google-antigravity package), with planning, workflows
+and swarms driving the Gemini models.  This package installs upstream's
+prebuilt Linux x86_64 tarball under lib, with the ELF interpreter and RUNPATH
+patched for the Guix store and a desktop launcher that provides a Secret
+Service for login persistence.  The IDE is closed software under the
+Antigravity terms of service, and its self-updater cannot write to the
+read-only store, so the packaged pin is what runs.")
     (license (license:non-copyleft "https://antigravity.google/terms"
               "Proprietary Google Antigravity terms of service — unfree."))))
 

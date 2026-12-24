@@ -310,12 +310,15 @@ cline-bin              cline
 cline-baseline         (deprecated alias of cline-bin)
 cloudflared            cloudflared
 codebuddy-code-bin     codebuddy, codebuddy-code, cbc, cbc-prewarm,
-                       codebuddy-lowmem
+                       codebuddy-lowmem   (WorkBuddy Code, the 2026-12-15
+                       upstream rename; the npm name is unchanged)
 copilot-cli-bin        copilot
 cua-driver-bin         cua-driver
 cursor-cli-bin         cursor-cli
 devin-bin              devin
 dsh                    dsh
+google-antigravity     agy
+google-antigravity-ide-bin  antigravity-ide
 goose-cli-bin          goose
 kilocode-bin           kilocode
 mcode-bin              mcode, mcode-tools
