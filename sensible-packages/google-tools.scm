@@ -1093,8 +1093,8 @@ exec ~a/lib/antigravity-ide/antigravity-ide \"$@\"~%"
                                                                  "chrome_crashpad_handler")
                                                                 (string-append #$output
                                                                  "/lib/antigravity-ide/"
-                                                                 "chrome-sandbox"))))
-                                              %standard-phases)))))
+                                                                 "chrome-sandbox")))))
+                                              %standard-phases))))
     (native-inputs (list binutils patchelf))
     (inputs (list (list gcc "lib") ;libgcc_s.so.1
                   adwaita-icon-theme
