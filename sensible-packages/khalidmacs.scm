@@ -23,13 +23,24 @@
 ;;; than require, exactly like upstream.  org is in the core Emacs, so
 ;;; `(org ...)' requires add no inputs.
 ;;;
+;;; Four of the fleet's repositories are private on GitHub (emacs-purple,
+;;; org-roam-lite-ui, org-roadmap, org-import), and no unauthenticated CI
+;;; fetch can clone them: their origins pin source snapshots published as
+;;; release assets of this channel's own public repository (the
+;;; fleet-src-20261224 release), taken at the exact commit -- the same
+;;; publicity the channel's substitute mirror gives the built Elisp
+;;; anyway.  If a repository ever goes public, swap its origin back to a
+;;; git-reference pin and drop the asset from the release.
+;;;
 ;;; Updating: `git fetch' the repo, pin the new head's full SHA, and
 ;;; refresh the nar hash of the checkout without .git:
 ;;;   git clone --branch <branch> https://github.com/khaalidrafi/<repo>
 ;;;   git -C <repo> checkout <sha> && rm -rf <repo>/.git
 ;;;   guix hash -x <repo>
 ;;; Bump the revision when the same base version moves, the base when
-;;; upstream bumps the Version: header.
+;;; upstream bumps the Version: header.  For the private four, roll a
+;;; new fleet-src-<date> release with fresh tarballs and re-pin the
+;;; asset URLs and sha256s.
 ;;;
 ;;; Code:
 
@@ -104,7 +115,15 @@ built on top of the same clock data.")
      ;; target for the build system's check phase to drive -- without
      ;; this the phase runs make and dies on the missing rule.
      (list
-      #:tests? #f))
+      #:tests? #f
+      ;; telega-org.el's ;;;###autoload block registers `telega:ID' links
+      ;; with `org-link-set-parameters' as the autoloads load, and the
+      ;; build Emacs (emacs-minimal) carries no Org: the
+      ;; validate-compiled-autoloads phase dies on the void function.
+      ;; Under any full Emacs with Org the autoloads are fine.
+      #:phases
+      #~(modify-phases %standard-phases
+          (delete 'validate-compiled-autoloads))))
     (home-page "https://github.com/khaalidrafi/telega-org")
     (synopsis "Org mode chat list for the telega Telegram client")
     (description
@@ -129,13 +148,15 @@ and Guix carries none, so it is not a propagated input.")
     (version (git-version "0.1" "1" %emacs-purple-commit))
     (source
      (origin
-       (method git-fetch)
-       (uri (git-reference
-             (url "https://github.com/khaalidrafi/emacs-purple.git")
-             (commit %emacs-purple-commit)))
-       (file-name (git-file-name name version))
+       ;; The repository is private on GitHub, so no unauthenticated
+       ;; CI fetch can reach it: the origin pins the source snapshot
+       ;; published as a release asset of this channel's own
+       ;; repository, taken at the exact commit (the
+       ;; fleet-src-20261224 release).
+       (method url-fetch)
+       (uri "https://github.com/sensible-os/sensible-packages/releases/download/fleet-src-20261224/emacs-purple-a5a4cd1a124c.tar.gz")
        (sha256
-        (base32 "02481db0bhsfbj8lh7c0gis0cgnmh5j4sbshihw0nd1acv4nqsfa"))))
+        (base32 "0w3qcgm38cj77xd13z9dz8mqiypsjwnyvpwbil1idfymdsbq41j0"))))
     (build-system emacs-build-system)
     (arguments
      ;; The repos carry ERT tests run from Emacs, but no `make check'
@@ -198,13 +219,15 @@ credentials.")
     (version (git-version "0.1" "1" %org-roam-lite-ui-commit))
     (source
      (origin
-       (method git-fetch)
-       (uri (git-reference
-             (url "https://github.com/khaalidrafi/org-roam-lite-ui.git")
-             (commit %org-roam-lite-ui-commit)))
-       (file-name (git-file-name name version))
+       ;; The repository is private on GitHub, so no unauthenticated
+       ;; CI fetch can reach it: the origin pins the source snapshot
+       ;; published as a release asset of this channel's own
+       ;; repository, taken at the exact commit (the
+       ;; fleet-src-20261224 release).
+       (method url-fetch)
+       (uri "https://github.com/sensible-os/sensible-packages/releases/download/fleet-src-20261224/org-roam-lite-ui-853ecc70218c.tar.gz")
        (sha256
-        (base32 "0vws437s4an2niclyx6ghmbs7n0hbq3jf04znirkxz2pady7b79q"))))
+        (base32 "0m11d4sm1sp1rdbd65g1iy3ksdzznyd6vl6w2dcck70928ra3ls3"))))
     (build-system emacs-build-system)
     (arguments
      ;; The repos carry ERT tests run from Emacs, but no `make check'
@@ -238,13 +261,15 @@ from.")
     (version (git-version "0.1.0" "1" %org-roadmap-commit))
     (source
      (origin
-       (method git-fetch)
-       (uri (git-reference
-             (url "https://github.com/khaalidrafi/org-roadmap.git")
-             (commit %org-roadmap-commit)))
-       (file-name (git-file-name name version))
+       ;; The repository is private on GitHub, so no unauthenticated
+       ;; CI fetch can reach it: the origin pins the source snapshot
+       ;; published as a release asset of this channel's own
+       ;; repository, taken at the exact commit (the
+       ;; fleet-src-20261224 release).
+       (method url-fetch)
+       (uri "https://github.com/sensible-os/sensible-packages/releases/download/fleet-src-20261224/org-roadmap-735f07c2d73a.tar.gz")
        (sha256
-        (base32 "1kf4z6p05f02r844bpv7kfq6waw349vrm95h2qk3fscs5faln0wf"))))
+        (base32 "0hw2p70apg1rxvcyr6snmhnpk5349nzzxmi0ymzs23hs29kcfb3n"))))
     (build-system emacs-build-system)
     (arguments
      ;; The repos carry ERT tests run from Emacs, but no `make check'
@@ -411,13 +436,15 @@ the Islamic day the way the calendar actually runs.")
     (version (git-version "1.2" "1" %org-import-commit))
     (source
      (origin
-       (method git-fetch)
-       (uri (git-reference
-             (url "https://github.com/khaalidrafi/org-import.git")
-             (commit %org-import-commit)))
-       (file-name (git-file-name name version))
+       ;; The repository is private on GitHub, so no unauthenticated
+       ;; CI fetch can reach it: the origin pins the source snapshot
+       ;; published as a release asset of this channel's own
+       ;; repository, taken at the exact commit (the
+       ;; fleet-src-20261224 release).
+       (method url-fetch)
+       (uri "https://github.com/sensible-os/sensible-packages/releases/download/fleet-src-20261224/org-import-a42568e981e3.tar.gz")
        (sha256
-        (base32 "1gsm8199z5l1q2mbv2bqrw50v154gihbscjjq9q57q95qx7d30h9"))))
+        (base32 "07nmm6wlk4xw88jr1blpl8jm69agzlanbi386rn1ms0nnmd1csxc"))))
     (build-system emacs-build-system)
     (arguments
      ;; The repos carry ERT tests run from Emacs, but no `make check'

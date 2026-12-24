@@ -53,6 +53,12 @@
        (sha256
         (base32 "1816dmzx6abghpa8y48asprd5mrc8jyccax2ylzs0dk3yhns78qd"))))
     (build-system pyproject-build-system)
+    (arguments
+     (list
+      ;; The sdists ship no test suite wired to a runner the build
+      ;; system can drive (the check phase falls through to
+      ;; `python -m unittest', which exits 5 on no tests).
+      #:tests? #f))
     (propagated-inputs (list python-httpx python-typing-extensions
                              python-websockets))
     (native-inputs (list python-hatchling))
@@ -80,6 +86,12 @@ without a browser bundled along.")
        (sha256
         (base32 "16hqpa0wv2a1p8mbq8axdgv9h06i8rlxc88ya2n6vv0795yrh4cm"))))
     (build-system pyproject-build-system)
+    (arguments
+     (list
+      ;; The sdists ship no test suite wired to a runner the build
+      ;; system can drive (the check phase falls through to
+      ;; `python -m unittest', which exits 5 on no tests).
+      #:tests? #f))
     (native-inputs (list python-hatchling))
     (home-page "https://github.com/browser-use/fetch-use")
     (synopsis "Python client for the Browser-Use Fetch HTTP service")
@@ -104,6 +116,12 @@ of its own.")
        (sha256
         (base32 "0aw0jv53jbvvzz53v0bbprvddlrqdvrark2spv2gdhny1mzh5i9p"))))
     (build-system pyproject-build-system)
+    (arguments
+     (list
+      ;; The sdists ship no test suite wired to a runner the build
+      ;; system can drive (the check phase falls through to
+      ;; `python -m unittest', which exits 5 on no tests).
+      #:tests? #f))
     (propagated-inputs (list python-cdp-use python-fetch-use python-pillow
                              python-websockets))
     (native-inputs (list python-setuptools python-wheel))
