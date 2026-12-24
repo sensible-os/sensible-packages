@@ -6,6 +6,31 @@
 
 (channel-news
  (version 0)
+ (entry (commit "18262579d33075a9d41ce128a33153a0dbcbc0e2")
+        (title (en "New modules: browser-harness trio and the khalidmacs Emacs fleet"))
+        (body (en "Two deferred items of the 2026-12-24 refresh land as new modules.
+
+The @code{sensible-packages browser-harness} module packages the
+Browser-Use org's thin CDP harness from source:
+@code{python-cdp-use} 1.4.5 (type-safe DevTools client) and
+@code{python-fetch-use} 0.4.0 (the Fetch HTTP client) are new
+because Guix upstream carries neither, and @code{python-browser-harness}
+0.1.16 sits on them: the @code{browser-harness} and
+@code{browser-harness-mcp} commands drive the Chrome you already run
+over the DevTools protocol --- no Playwright, no browser downloads.
+Install with @code{guix install python-browser-harness}.
+
+The @code{sensible-packages khalidmacs} module packages the
+14-package khaalidrafi Emacs fleet that khalidmacs pins through
+package-vc, as the same commits: @code{emacs-org-activity},
+@code{emacs-telega-org}, @code{emacs-purple}, @code{emacs-lark-org},
+@code{emacs-org-roam-lite-ui}, @code{emacs-org-roadmap},
+@code{emacs-org-learn}, @code{emacs-agent-org}, @code{emacs-org-awqat},
+@code{emacs-org-islam}, @code{emacs-org-import}, @code{emacs-org-auto},
+@code{emacs-loophabits} and @code{emacs-elwidget}.  Install with
+@code{guix install emacs-org-activity} (any of the fourteen).
+Upstream ships no tags, so each is a snapshot pinned by hash at the
+2026-12-24 branch heads.")))
  (entry (commit "915ec32af450a4d0fc070a5f871e43d3dcaf4eb3")
         (title (en "New package: google-antigravity-ide-bin (the agy desktop"))
         (body (en "The @code{sensible-packages google-tools} module now also
