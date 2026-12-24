@@ -272,7 +272,7 @@ so the notes stay plain Org that agenda views already understand.")
              (commit %agent-org-commit)))
        (file-name (git-file-name name version))
        (sha256
-        (base32 "07f4ys0s70vmbb42hyxzxz7fdlka27391r97wcwzqcf798mcwpn23"))))
+        (base32 "07f4ys0s70vmbb42hyxzx7fdlka27391r97wcwzqcf798mcwpn23"))))
     (build-system emacs-build-system)
     (propagated-inputs (list emacs-acp))
     (home-page "https://github.com/khaalidrafi/agent-org")
