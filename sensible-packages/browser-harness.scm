@@ -30,6 +30,7 @@
 
 (define-module (sensible-packages browser-harness)
   #:use-module (guix download)
+  #:use-module (guix gexp)
   #:use-module (guix packages)
   #:use-module (guix base32)
   #:use-module (guix build-system pyproject)
@@ -121,7 +122,11 @@ of its own.")
       ;; The sdists ship no test suite wired to a runner the build
       ;; system can drive (the check phase falls through to
       ;; `python -m unittest', which exits 5 on no tests).
-      #:tests? #f))
+      #:tests? #f
+      ;; Upstream pins websockets==15.0.1 in its metadata while Guix
+      ;; carries 16.0; the sanity-check phase enforces that exact pin.
+      #:phases #~(modify-phases %standard-phases
+                   (delete 'sanity-check))))
     (propagated-inputs (list python-cdp-use python-fetch-use python-pillow
                              python-websockets))
     (native-inputs (list python-setuptools python-wheel))

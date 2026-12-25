@@ -948,8 +948,9 @@ packaged pin is what runs.")
       #:validate-runpath? #f ;bundled Electron helpers have no RUNPATH
       #:install-plan
       ;; The tarball's single top-level directory (the space is upstream's)
-      ;; IS the app tree: main binary, *.pak, locales/, resources/app.
-      #~'(("Antigravity IDE" "lib/antigravity-ide"))
+      ;; is chdir'd into by 'unpack, so "." IS the app tree: main binary,
+      ;; *.pak, locales/, resources/app.
+      #~'(("." "lib/antigravity-ide"))
       #:phases
       ;; Plain alist procedures instead of modify-phases, the same
       ;; qoder-desktop-bin spelling: the staged (guix build utils) chokes

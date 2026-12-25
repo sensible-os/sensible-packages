@@ -1836,7 +1836,19 @@ FHS emulation or bun runtime install needed.")
                         "-o"
                         "build/Release/better_sqlite3.node"
                         "better_sqlite3.o"
-                        "sqlite3.o")))))))
+                        "sqlite3.o"))))
+          ;; 13.x's package.json `files' list omits build/, so the
+          ;; addon compiled above would be dropped by 'repack's npm
+          ;; pack and the installed package would have no .node at all.
+          (add-after 'compile-addon 'include-built-addon
+            (lambda _
+              (modify-json
+               (lambda (meta)
+                 (let ((files (assoc-ref meta "files")))
+                   (if files
+                       (assoc-set! meta "files"
+                                   (cons "build/**" files))
+                       meta)))))))))
     (inputs (list node node-bindings node-addon-api
                   (list gcc "lib")))
     (native-inputs (list gcc-toolchain))
@@ -1911,6 +1923,7 @@ that @ubjs/node sits on.  Pure JavaScript.")
       #:phases
       #~(modify-phases %standard-phases
           (delete 'build))))
+    (inputs (list node-ubjs-core))
     (home-page
      "https://github.com/jhugman/uniffi-bindgen-react-native/tree/main/runtimes/napi")
     (synopsis "N-API runtime backend for uniffi-bindgen-react-native")
