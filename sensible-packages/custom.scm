@@ -44,6 +44,7 @@
   #:use-module (sensible-packages bcon-crates)
   #:use-module (sensible-packages dsh-modules)
   #:use-module (sensible-packages zcode)
+  #:use-module (sensible-packages konaito)
   #:use-module (gnu services)
   #:use-module (gnu services base)
   #:use-module (gnu services shepherd)
@@ -58,22 +59,20 @@
 (define-public bcon
   (package
     (name "bcon")
-    (version "1.7.1")
+    (version "1.11.0")
     (source
      (origin
        ;; Not git-fetch: a (sha256) there is a git-commit hash only
-       ;; `guix hash' can compute, and no guix lives in this sandbox.
-       ;; The archive-tarball pattern purple-discord and rdircd already
-       ;; use (url-fetch of .../archive/<tag-or-sha>.tar.gz) pins the
-       ;; same object with a plain sha256; the tag v1.7.1 is annotated
-       ;; and dereferences to commit 9d9a901e57c594b975cab618808ee6891da6c28f.
-       ;; Cargo.lock is unchanged 1.5.1 -> 1.7.1, so bcon-crates.scm
-       ;; needs no regeneration.
+       ;; `guix hash' can compute, so pin the GitHub archive tarball with
+       ;; its plain sha256 instead.  The annotated tag v1.11.0
+       ;; dereferences to commit 86e5d95a684d669d60beaede7f8a126f65dac83c.
+       ;; Cargo.lock changed since 1.7.1, so bcon-crates.scm was
+       ;; regenerated with `guix import crate -f Cargo.lock bcon'.
        (method url-fetch)
        (uri (string-append "https://github.com/sanohiro/bcon/archive/v"
                            version ".tar.gz"))
        (sha256
-        (base32 "1h96jgvj0zlvri1sxapdxczkr8q67hzai9fwq92rhl6dh5dbf78p"))))
+        (base32 "0icvjsw019y7g3b4lzhw3n5a27dbkkighlgkzmi9lcqna1pz65qj"))))
     (build-system cargo-build-system)
     (arguments
      `(#:install-source? #f
@@ -113,7 +112,7 @@
                           wayland-protocols
                           openssl
                           libseat)
-                    ;; All 287 crates from bcon's Cargo.lock, looked up in the
+                    ;; All 293 crates from bcon's Cargo.lock, looked up in the
                     ;; (sensible-packages bcon-crates) module.  #:module must name
                     ;; the module exactly as its define-module declares it, or
                     ;; resolve-interface fails with "no code for module".
@@ -591,118 +590,6 @@ deprecated alias of this one, so either name installs V2.")
 (define-public opencode-bin
   (deprecated-package "opencode-bin" opencode2-bin))
 
-(define %cursor-cli-version
-  "2026.12.10-bbb5732")
-
-(define cursor-cli-source
-  (origin
-    (method url-fetch)
-    (uri (string-append "https://downloads.cursor.com/lab/"
-                        %cursor-cli-version
-                        "/linux/x64/agent-cli-package.tar.gz"))
-    (sha256 (base32 "1xadg6vvlrnpxbwglvzr067fy74cq2c9sww7y0p9vf0msh4ldk05"))))
-
-(define-public cursor-cli-bin
-  (package
-    (name "cursor-cli-bin")
-    (version %cursor-cli-version)
-    (source
-     #f)
-    (build-system copy-build-system)
-    (supported-systems '("x86_64-linux"))
-    (arguments
-     (list
-      #:validate-runpath? #f
-      #:strip-binaries? #f
-      #:install-plan
-      #~'(("dist-package" "."))
-      #:phases
-      #~(let ((unpack-tarball (lambda* (#:key inputs #:allow-other-keys)
-                                (invoke "tar" "xzf"
-                                        #$cursor-cli-source)))
-              (wrap-node-and-entry (lambda* (#:key inputs outputs
-                                             #:allow-other-keys)
-                                     (let* ((out (assoc-ref outputs "out"))
-                                            (loader (string-append (assoc-ref
-                                                                    inputs
-                                                                    "libc")
-                                                     "/lib/ld-linux-x86-64.so.2"))
-                                            (gcc-lib (string-append (assoc-ref
-                                                                     inputs
-                                                                     "gcc")
-                                                                    "/lib"))
-                                            (zlib-lib (string-append (assoc-ref
-                                                                      inputs
-                                                                      "zlib")
-                                                                     "/lib"))
-                                            (lib-path (string-append gcc-lib
-                                                                     ":"
-                                                                     zlib-lib)))
-                                       ;; node → node.bin; `node` becomes a loader wrapper so
-                                       ;; upstream's cursor-agent script runs it unchanged.
-                                       (rename-file (string-append out "/node")
-                                                    (string-append out
-                                                     "/node.bin"))
-                                       (call-with-output-file (string-append
-                                                               out "/node")
-                                         (lambda (port)
-                                           (format port
-                                            "#!~a
-exec ~a --library-path ~a ~a/node.bin \"$@\"
-"
-                                            (string-append (assoc-ref inputs
-                                                                      "bash")
-                                                           "/bin/bash")
-                                            loader
-                                            lib-path
-                                            out)))
-                                       (chmod (string-append out "/node")
-                                              #o555)
-                                       ;; upstream launcher renamed to match the CLI name
-                                       (rename-file (string-append out
-                                                     "/cursor-agent")
-                                                    (string-append out
-                                                     "/cursor-cli"))
-                                       ;; Entry point mirroring numtide's makeWrapper: the
-                                       ;; agent script needs realpath/basename (coreutils) and
-                                       ;; its own dir (rg, node) on PATH.
-                                       (mkdir-p (string-append out "/bin"))
-                                       (call-with-output-file (string-append
-                                                               out
-                                                               "/bin/cursor-cli")
-                                         (lambda (port)
-                                           (format port
-                                            "#!~a
-export PATH=\"~a:~a:$PATH\"
-exec ~a/cursor-cli \"$@\"
-"
-                                            (string-append (assoc-ref inputs
-                                                                      "bash")
-                                                           "/bin/bash")
-                                            out
-                                            (string-append (assoc-ref inputs
-                                                            "coreutils")
-                                                           "/bin")
-                                            out)))
-                                       (chmod (string-append out
-                                               "/bin/cursor-cli") #o555)))))
-          (alist-cons-after 'install
-                            'wrap-node-and-entry wrap-node-and-entry
-                            (alist-replace 'unpack unpack-tarball
-                                           %standard-phases)))))
-    (inputs (list bash-minimal
-                  (list gcc "lib") zlib))
-    (synopsis "CLI coding agent for the Cursor AI editor")
-    (description
-     "Cursor Agent is the terminal-based AI coding agent from Cursor.
-This package installs the official prebuilt bundle (bash launcher, bundled
-Node.js runtime, ripgrep and JS assets).  The bundled node binary is
-executed through the Guix store glibc loader with libstdc++/libgcc/zlib on
-its library path, so no FHS emulation is needed.")
-    (home-page "https://cursor.com")
-    (license (license:non-copyleft "https://cursor.com"
-              "Proprietary Cursor license — unfree, non-redistributable."))))
-
 (define %copilot-version
   "1.0.129")
 
@@ -915,196 +802,17 @@ live under ~/.config/goose.")
     (license license:asl2.0)))
 
 ;;;
-;;; terminal-browser (prebuilt Electron binary)
+;;; terminal-browser-bin: deprecated alias of konaito-terminal-browser-bin.
 ;;;
-;;; Uses patchelf to set the ELF interpreter and RPATH so that
-;;; Electron and its child processes (renderers, GPU, crashpad)
-;;; can find all shared libraries on a non-FHS Guix system.
-
-(define %terminal-browser-version
-  "0.19.0")
-
-(define %terminal-browser-source
-  (origin
-    (method url-fetch)
-    (uri (string-append
-          "https://github.com/zenbu-labs/terminal-browser/releases/download/v"
-          %terminal-browser-version "/terminal-browser-linux-x64.tar.gz"))
-    (sha256 (base32 "0yyss5r9fmxnf4lqng0pwf0sq5mk8y31wysaspqjvi85g4dnci4j"))))
+;;; zenbu-labs/terminal-browser's v0.19.0 tarball (2026-12-07) was the
+;;; last release with downloadable assets; every later tag is pixel-v*
+;;; with zero assets.  The maintained replacement in this channel is
+;;; konaito-terminal-browser-bin, a clean-room Electron-free
+;;; reimplementation providing the same `terminal-browser' command.
+;;; Deprecation Policy keeps this name resolvable for at least a year.
 
 (define-public terminal-browser-bin
-  (package
-    (name "terminal-browser-bin")
-    (version %terminal-browser-version)
-    (source
-     %terminal-browser-source)
-    (build-system copy-build-system)
-    (supported-systems '("x86_64-linux"))
-    (native-inputs (list patchelf))
-    (arguments
-     (list
-      #:validate-runpath? #f
-      #:strip-binaries? #f
-      #:install-plan
-      #~'(("." "share/terminal-browser"))
-      #:phases
-      #~(modify-phases %standard-phases
-          (add-after 'install 'patch-and-wrap
-            (lambda* (#:key inputs outputs #:allow-other-keys)
-              (use-modules (guix build utils))
-              (let* ((out (assoc-ref outputs "out"))
-                     (tb-dir (string-append out "/share/terminal-browser"))
-                     (electron-dir (string-append tb-dir "/electron"))
-                     (patchelf-bin (string-append (assoc-ref inputs "patchelf")
-                                                  "/bin/patchelf"))
-                     (loader (string-append (assoc-ref inputs "libc")
-                                            "/lib/ld-linux-x86-64.so.2"))
-                     (electron-rpath (string-append electron-dir
-                                                    ":"
-                                                    (assoc-ref inputs "gcc")
-                                                    "/lib:"
-                                                    (string-join (map (lambda 
-                                                                              (p)
-                                                                        (string-append
-                                                                         (assoc-ref
-                                                                          inputs
-                                                                          p)
-                                                                         "/lib"))
-                                                                      '("zlib"
-                                                                        "glib"
-                                                                        "nspr"
-                                                                        "at-spi2-core"
-                                                                        "cups"
-                                                                        "dbus"
-                                                                        "cairo"
-                                                                        "pango"
-                                                                        "gtk+"
-                                                                        "libx11"
-                                                                        "libxcb"
-                                                                        "libxcomposite"
-                                                                        "libxdamage"
-                                                                        "libxext"
-                                                                        "libxfixes"
-                                                                        "libxrandr"
-                                                                        "mesa"
-                                                                        "expat"
-                                                                        "libxkbcommon"
-                                                                        "eudev"
-                                                                        "alsa-lib"
-                                                                        "fontconfig-minimal"))
-                                                                 ":")
-                                                    ":"
-                                                    (assoc-ref inputs "nss")
-                                                    "/lib/nss"))
-                     (agent-rpath (string-append (assoc-ref inputs "gcc")
-                                                 "/lib"))
-                     (electron-bin (string-append electron-dir "/electron"))
-                     (crashpad-handler (string-append electron-dir
-                                        "/chrome_crashpad_handler"))
-                     (agent-browser-bin (string-append tb-dir
-                                         "/agent-browser/bin/agent-browser"))
-                     (cli-js (string-append tb-dir "/cli/dist/main.js"))
-                     (bash (string-append (assoc-ref inputs "bash-minimal")
-                                          "/bin/bash")))
-                (for-each (lambda (binary rpath)
-                            (when (file-exists? binary)
-                              (invoke patchelf-bin
-                                      "--set-interpreter"
-                                      loader
-                                      "--set-rpath"
-                                      rpath
-                                      binary)))
-                          (list electron-bin crashpad-handler
-                                agent-browser-bin)
-                          (list electron-rpath electron-rpath agent-rpath))
-                ;; Native Electron addons (e.g. browser/native/pixel.node)
-                ;; call dlopen("libstdc++.so.6") / dlopen("libgcc_s.so.1")
-                ;; at load time but ship with *no* RUNPATH of their own.
-                ;; The dlopened object cannot reuse electron's RUNPATH, so
-                ;; the loader fails with
-                ;; "libstdc++.so.6: cannot open shared object file"
-                ;; and the daemon dies on startup ("daemon did not start",
-                ;; or a silent exit when LD_LIBRARY_PATH hides the crash).
-                ;; gcc:lib is already an input, so give every .node addon
-                ;; the same rpath as electron.
-                (for-each (lambda (addon)
-                            (invoke patchelf-bin "--set-rpath" electron-rpath
-                                    addon))
-                          (find-files tb-dir "\\.node$"))
-                ;; Fix: the wrapper sets ELECTRON_RUN_AS_NODE=1 so that
-                ;; electron acts as a plain Node.js interpreter for the
-                ;; CLI (cli/dist/main.js).  But spawnDaemon() inherits
-                ;; process.env, so the daemon's browser/dist/main.js
-                ;; also gets ELECTRON_RUN_AS_NODE=1 — which prevents it
-                ;; from loading require('electron') (only available in
-                ;; browser mode) and the daemon dies silently.  Patch the
-                ;; spawn call to pass an env without that variable.
-                (substitute* (string-append tb-dir "/cli/dist/main.js")
-                  ((", stdio: \"ignore\" });")
-                   (string-append
-                    ", stdio: \"ignore\", env: Object.assign({}, "
-                    "process.env, {ELECTRON_RUN_AS_NODE: void 0})});")))
-                (mkdir-p (string-append out "/bin"))
-                (call-with-output-file (string-append out
-                                                      "/bin/terminal-browser")
-                  (lambda (port)
-                    (format port
-                     "#!~a~@
-export TERMINAL_BROWSER_DIST_ROOT=\"~a\"~@
-export ELECTRON_RUN_AS_NODE=1~@
-# bcon supports kitty graphics but doesn't answer the \\x1B[14t probe.~@
-# Skip the graphics detection probe; bcon renders kitty graphics fine.~@
-export TERMINAL_BROWSER_SKIP_GRAPHICS_CHECK=1~@
-exec \"~a/electron\" \"~a/cli/dist/main.js\" \"$@\"~%"
-                     bash
-                     tb-dir
-                     electron-dir
-                     tb-dir)))
-                (chmod (string-append out "/bin/terminal-browser") #o555)
-                (when (file-exists? agent-browser-bin)
-                  (call-with-output-file (string-append out
-                                                        "/bin/agent-browser")
-                    (lambda (port)
-                      (format port "#!~a~@\nexec \"~a\" \"$@\"~%" bash
-                              agent-browser-bin)))
-                  (chmod (string-append out "/bin/agent-browser") #o555))
-                #t))))))
-    (inputs (list bash-minimal
-                  (list gcc "lib")
-                  zlib
-                  glib
-                  nss
-                  nspr
-                  at-spi2-core
-                  cups
-                  dbus
-                  cairo
-                  pango
-                  gtk+
-                  libx11
-                  libxcb
-                  libxcomposite
-                  libxdamage
-                  libxext
-                  libxfixes
-                  libxrandr
-                  mesa
-                  expat
-                  libxkbcommon
-                  eudev
-                  alsa-lib
-                  fontconfig))
-    (synopsis "Real browser that runs inside your terminal")
-    (description
-     "terminal-browser is a terminal browser that displays rendered website pixels
-inside Kitty/Sixel graphics-capable terminals using Electron's offscreen
-rendering API.  The outer UI is a Rust/Tauri graphics engine with a custom
-React renderer; both UI and content share a single canvas.  Keyboard and
-mouse events are captured from the terminal and replayed into Chromium as
-synthetic input.  The @option{--ssh} flag proxies network requests through a
-remote server while rendering locally.")
-    (home-page "https://github.com/zenbu-labs/terminal-browser")
-    (license license:expat)))
+  (deprecated-package "terminal-browser-bin" konaito-terminal-browser-bin))
 
 ;;;
 ;;; pi-coding-agent (prebuilt compiled Bun binary)
@@ -3000,9 +2708,12 @@ kitty, ghostty, mlterm, xterm, etc.).")
     (license license:expat)))
 
 (define-public qoder-cli-bin
+  ;; Version feed: https://qoder-ide.oss-accelerate.aliyuncs.com/qodercli/channels/manifest.json
+  ;; ("latest" and the linux/amd64 file's sha256, published by upstream's
+  ;; install.sh at .../qodercli/install.sh).
   (package
     (name "qoder-cli-bin")
-    (version "1.1.110")
+    (version "1.2.6")
     (source
      (origin
        (method url-fetch)
@@ -3010,7 +2721,7 @@ kitty, ghostty, mlterm, xterm, etc.).")
              "https://qoder-ide.oss-accelerate.aliyuncs.com/qodercli/releases/"
              version "/qodercli-linux-x64.tar.gz"))
        (sha256
-        (base32 "1mjqq9afmqsjmnmqfwlfmfk7mmh9aglk2myhwzdbgb69an7hp62l"))))
+        (base32 "1b5h7yqwkjw9i38chnc4nvb620cday2c6a34bgdd7da53wz76ry5"))))
     (build-system trivial-build-system)
     (arguments
      (list

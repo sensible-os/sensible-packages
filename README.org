@@ -19,7 +19,8 @@ built by CI instead of by hand on a 4 GB laptop.
 | moli-bin          | =(sensible-packages moli)= | headless browser, on-demand rendering |
 | mcode, mcode-bin | =(sensible-packages custom)= | Minimax Code CLI (npm artifact)   |
 | dsh, qoder-*, …  | =(sensible-packages custom)= | everything predating this layout  |
-| grok-build-bin   | =(sensible-packages grok-build)= | unified Grok Build CLI (ex-Cursor Agent) || devin-bin        | =(sensible-packages devin)=  | vendor Bun CLI (Cognition Devin)  |
+| devin-bin        | =(sensible-packages devin)=  | vendor Bun CLI (Cognition Devin)  |
+| grok-build-bin   | =(sensible-packages grok-build)= | unified Grok Build CLI (ex-Cursor Agent) |
 | python-browser-harness, python-cdp-use, python-fetch-use | =(sensible-packages browser-harness)= | Browser-Use's thin CDP harness, built from source |
 | emacs-org-activity, emacs-telega-org, … | =(sensible-packages khalidmacs)= | the khalidmacs Emacs fleet (14 packages) |
 
@@ -321,8 +322,10 @@ devin-bin              devin
 dsh                    dsh
 google-antigravity     agy
 google-antigravity-ide-bin  antigravity-ide
-grok-build-bin         agent-host, grok, agent, gork, cursor-agent, cursor-cligoose-cli-bin          goose
-konaito-terminal-browser-bin  terminal-browserkilocode-bin           kilocode
+goose-cli-bin          goose
+grok-build-bin         agent-host, grok, agent, gork, cursor-agent, cursor-cli
+kilocode-bin           kilocode
+konaito-terminal-browser-bin  terminal-browser
 mcode-bin              mcode, mcode-tools
 oh-my-pi-bin           omp
 opencode-bin           (deprecated alias of opencode2-bin)
@@ -340,7 +343,10 @@ Note that =grok-build-bin= keeps =cursor-cli= as a symlink to upstream's
 static-pie =agent-host= binary: Cursor was renamed Grok Build on 2026-11-30
 and the Cursor and Grok CLIs merged into one unified CLI, so the old command
 name stays available while =cursor-cli-bin= is a deprecated alias that warns
-and installs =grok-build-bin=.  Similarly, =terminal-browser-bin= is adeprecated alias of =konaito-terminal-browser-bin= since zenbu-labs stoppedpublishing downloadable tarballs after v0.19.0.
+and installs =grok-build-bin=.  Similarly, =terminal-browser-bin= is a
+deprecated alias of =konaito-terminal-browser-bin= since zenbu-labs stopped
+publishing downloadable tarballs after v0.19.0.
+
 ** License
 
 =zcode= and =zcode-bin= are both =asl2.0=.  The source is unambiguous: the
