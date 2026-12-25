@@ -1842,13 +1842,11 @@ FHS emulation or bun runtime install needed.")
           ;; pack and the installed package would have no .node at all.
           (add-after 'compile-addon 'include-built-addon
             (lambda _
-              (modify-json
-               (lambda (meta)
-                 (let ((files (assoc-ref meta "files")))
-                   (if files
-                       (assoc-set! meta "files"
-                                   (cons "build/**" files))
-                       meta)))))))))
+              (modify-json (lambda (meta)
+                             (let ((files (assoc-ref meta "files")))
+                               (if files
+                                   (assoc-set! meta "files"
+                                               (cons "build/**" files)) meta)))))))))
     (inputs (list node node-bindings node-addon-api
                   (list gcc "lib")))
     (native-inputs (list gcc-toolchain))

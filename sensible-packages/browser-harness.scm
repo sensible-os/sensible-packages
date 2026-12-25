@@ -125,8 +125,9 @@ of its own.")
       #:tests? #f
       ;; Upstream pins websockets==15.0.1 in its metadata while Guix
       ;; carries 16.0; the sanity-check phase enforces that exact pin.
-      #:phases #~(modify-phases %standard-phases
-                   (delete 'sanity-check))))
+      #:phases
+      #~(modify-phases %standard-phases
+          (delete 'sanity-check))))
     (propagated-inputs (list python-cdp-use python-fetch-use python-pillow
                              python-websockets))
     (native-inputs (list python-setuptools python-wheel))
