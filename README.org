@@ -19,7 +19,7 @@ built by CI instead of by hand on a 4 GB laptop.
 | moli-bin          | =(sensible-packages moli)= | headless browser, on-demand rendering |
 | mcode, mcode-bin | =(sensible-packages custom)= | Minimax Code CLI (npm artifact)   |
 | dsh, qoder-*, …  | =(sensible-packages custom)= | everything predating this layout  |
-| devin-bin        | =(sensible-packages devin)=  | vendor Bun CLI (Cognition Devin)  |
+| grok-build-bin   | =(sensible-packages grok-build)= | unified Grok Build CLI (ex-Cursor Agent) || devin-bin        | =(sensible-packages devin)=  | vendor Bun CLI (Cognition Devin)  |
 | python-browser-harness, python-cdp-use, python-fetch-use | =(sensible-packages browser-harness)= | Browser-Use's thin CDP harness, built from source |
 | emacs-org-activity, emacs-telega-org, … | =(sensible-packages khalidmacs)= | the khalidmacs Emacs fleet (14 packages) |
 
@@ -316,13 +316,13 @@ codebuddy-code-bin     codebuddy, codebuddy-code, cbc, cbc-prewarm,
                        upstream rename; the npm name is unchanged)
 copilot-cli-bin        copilot
 cua-driver-bin         cua-driver
-cursor-cli-bin         cursor-cli
+cursor-cli-bin         (deprecated alias of grok-build-bin)
 devin-bin              devin
 dsh                    dsh
 google-antigravity     agy
 google-antigravity-ide-bin  antigravity-ide
-goose-cli-bin          goose
-kilocode-bin           kilocode
+grok-build-bin         agent-host, grok, agent, gork, cursor-agent, cursor-cligoose-cli-bin          goose
+konaito-terminal-browser-bin  terminal-browserkilocode-bin           kilocode
 mcode-bin              mcode, mcode-tools
 oh-my-pi-bin           omp
 opencode-bin           (deprecated alias of opencode2-bin)
@@ -333,14 +333,14 @@ python-browser-harness browser-harness, browser-harness-mcp
 qoder-cli-bin          qodercli, qoder
 qoder-desktop-bin      qoder-desktop
 rdircd                 rdircd
-terminal-browser-bin   terminal-browser, agent-browser
+terminal-browser-bin   (deprecated alias of konaito-terminal-browser-bin)
 #+end_example
 
-Note that =cursor-cli-bin= installs =cursor-cli= while upstream's own command
-is =cursor-agent=: the vendor tarball ships =bin/cursor-cli=, and matching the
-vendor's entry point (rather than its marketing name) is what keeps the wrapper
-consistent with everything upstream's own launcher does.
-
+Note that =grok-build-bin= keeps =cursor-cli= as a symlink to upstream's
+static-pie =agent-host= binary: Cursor was renamed Grok Build on 2026-11-30
+and the Cursor and Grok CLIs merged into one unified CLI, so the old command
+name stays available while =cursor-cli-bin= is a deprecated alias that warns
+and installs =grok-build-bin=.  Similarly, =terminal-browser-bin= is adeprecated alias of =konaito-terminal-browser-bin= since zenbu-labs stoppedpublishing downloadable tarballs after v0.19.0.
 ** License
 
 =zcode= and =zcode-bin= are both =asl2.0=.  The source is unambiguous: the
