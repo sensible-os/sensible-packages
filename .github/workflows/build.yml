@@ -124,19 +124,44 @@ jobs:
       # exactly the check we are overriding on purpose here: without it, any
       # pin that is not newer than the tarball fails the step, which is the
       # opposite of what a lock file is for.
+      # Codeberg (the only mirror serving the pinned guix commit) keeps
+      # dropping big pack transfers: "expected 'packfile'", "early EOF" and
+      # plain 504s, one each per attempt on run 51707496272.  So clone it
+      # here with the runner's git — which supports fresh-clone retries per
+      # attempt — and hand `guix pull' a file:// URL instead of asking its
+      # bundled git-minimal to re-download a ~1GB pack in one shot.  The
+      # blobless clone is ~10x smaller; guix fetches the few blobs it needs
+      # as small, individually-retryable requests through the local promisor.
+      - name: Pre-clone guix.git from Codeberg
+        env:
+          PINNED: "4341c003d7655ac02d72aea58cda706d87d0f965"
+          GIT_HTTP_LOW_SPEED_LIMIT: "1000"
+          GIT_HTTP_LOW_SPEED_TIME: "120"
+        run: |
+          for attempt in 1 2 3 4 5; do
+            rm -rf "$RUNNER_TEMP/guix-src"
+            if git clone --quiet --filter=blob:none --no-checkout \
+                 https://codeberg.org/guix/guix.git "$RUNNER_TEMP/guix-src"; then
+              git -C "$RUNNER_TEMP/guix-src" cat-file -e "$PINNED"^{commit} && break
+            fi
+            [ "$attempt" = 5 ] && exit 1
+            echo "clone attempt $attempt failed; retrying"
+            sleep 20
+          done
+          git -C "$RUNNER_TEMP/guix-src" log -1 --oneline "$PINNED"
+
       - name: Pin channels to tests/channels-lock.chan
-        # HTTP/1.1, not git's default HTTP/2: over Codeberg (Gitea) a
-        # blobless clone of guix.git dies at ~99% with "early EOF / invalid
-        # index-pack output" under HTTP/2 flow control; HTTP/1.1 streams the
-        # same pack cleanly.  GIT_CONFIG_COUNT is git >= 2.31, so the bundled
-        # git-minimal in guix pull inherits it.  One retry for transient EOF.
+        # The lock's Codeberg URL is swapped for the pre-cloned checkout;
+        # commit pins, introductions and authentication are untouched.
         env:
           GIT_CONFIG_COUNT: "1"
           GIT_CONFIG_KEY_0: http.version
           GIT_CONFIG_VALUE_0: HTTP/1.1
         run: |
+          sed 's|https://codeberg.org/guix/guix.git|file://'$RUNNER_TEMP'/guix-src|' \
+            tests/channels-lock.chan > "$RUNNER_TEMP/channels-ci.chan"
           for attempt in 1 2 3; do
-            guix pull --fallback --allow-downgrades -C tests/channels-lock.chan && break
+            guix pull --fallback --allow-downgrades -C "$RUNNER_TEMP/channels-ci.chan" && break
             [ "$attempt" = 3 ] && exit 1
             sleep 30
           done
@@ -255,15 +280,35 @@ jobs:
                  "2A39 3FFF 68F4 EF7A 3D29 12AF 6F51 20A0 22FB B2D5"))))
              %default-channels)
 
+      - name: Pre-clone guix.git from Codeberg
+        env:
+          PINNED: "4341c003d7655ac02d72aea58cda706d87d0f965"
+          GIT_HTTP_LOW_SPEED_LIMIT: "1000"
+          GIT_HTTP_LOW_SPEED_TIME: "120"
+        run: |
+          for attempt in 1 2 3 4 5; do
+            rm -rf "$RUNNER_TEMP/guix-src"
+            if git clone --quiet --filter=blob:none --no-checkout \
+                 https://codeberg.org/guix/guix.git "$RUNNER_TEMP/guix-src"; then
+              git -C "$RUNNER_TEMP/guix-src" cat-file -e "$PINNED"^{commit} && break
+            fi
+            [ "$attempt" = 5 ] && exit 1
+            echo "clone attempt $attempt failed; retrying"
+            sleep 20
+          done
+          git -C "$RUNNER_TEMP/guix-src" log -1 --oneline "$PINNED"
+
       - name: Pin channels to tests/channels-lock.chan
-        # Same HTTP/1.1 + retry as the build job's pin step.
+        # Same pre-clone + file:// pin as the build job.
         env:
           GIT_CONFIG_COUNT: "1"
           GIT_CONFIG_KEY_0: http.version
           GIT_CONFIG_VALUE_0: HTTP/1.1
         run: |
+          sed 's|https://codeberg.org/guix/guix.git|file://'$RUNNER_TEMP'/guix-src|' \
+            tests/channels-lock.chan > "$RUNNER_TEMP/channels-ci.chan"
           for attempt in 1 2 3; do
-            guix pull --fallback --allow-downgrades -C tests/channels-lock.chan && break
+            guix pull --fallback --allow-downgrades -C "$RUNNER_TEMP/channels-ci.chan" && break
             [ "$attempt" = 3 ] && exit 1
             sleep 30
           done
