@@ -6,6 +6,31 @@
 
 (channel-news
  (version 0)
+ (entry (commit "f21ab3edd8aaada3549d1f04b5b941a9cb4a7792")
+        (title (en "Cursor CLI is now Grok Build; terminal-browser-bin retired"))
+        (body (en "Two retired artifact lines are resolved under the
+channel's Deprecation Policy.
+
+On 2026-11-30 Cursor was renamed Grok Build and the Cursor and Grok
+CLIs merged into the unified @code{grok} CLI.  The new
+@code{sensible-packages grok-build} module packages upstream's
+static-pie @code{agent-host} binary from the stable unified feed as
+@code{grok-build-bin} 2.0.25, providing @code{grok}, @code{agent},
+@code{gork}, @code{cursor-agent} and legacy @code{cursor-cli}.
+@code{cursor-cli-bin} is now a deprecated alias: @command{guix install
+cursor-cli-bin} warns and installs @code{grok-build-bin}, so no
+reinstall is needed beyond @command{guix pull}.
+
+Zenbu Labs' @code{terminal-browser} stopped shipping downloadable
+assets after v0.19.0 (later tags are @code{pixel-v*} with zero
+assets).  @code{terminal-browser-bin} is now a deprecated alias of
+@code{konaito-terminal-browser-bin}, the maintained Electron-free
+reimplementation providing the same @code{terminal-browser} command.
+Both aliases remain resolvable for at least a year.
+
+The same change bumps @code{bcon} 1.7.1 to 1.11.0 with a regenerated
+293-crate closure, and @code{qoder-cli-bin} 1.1.110 to 1.2.6 from
+upstream's publish manifest.")))
  (entry (commit "18262579d33075a9d41ce128a33153a0dbcbc0e2")
         (title (en "New modules: browser-harness trio and the khalidmacs Emacs fleet"))
         (body (en "Two deferred items of the 2026-12-24 refresh land as new modules.
