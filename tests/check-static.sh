@@ -2,7 +2,11 @@
 # Checks that cost no build time: Guix formatting and derivation validity.
 # `--dry-run` evaluates the package, resolves every input and prints the
 # derivation path, so it catches typos, unbound variables, bad hashes and
-# missing inputs -- without compiling or downloading anything.
+# missing inputs -- without compiling or downloading anything.  It must also
+# pass `--no-substitutes`: otherwise the daemon still queries every substitute
+# server for every derivation in the closure (15k lookups on the last pinned
+# run) and a slow or unreachable ci.guix.gnu.org hangs the whole step for
+# hours (run 51741477203 sat here for 2h45m).
 #
 # Package names come from the `define-public' forms themselves, so that adding
 # a package needs no bookkeeping here.
@@ -130,10 +134,10 @@ done
 # does not).  The alternative, `-L sensible-packages', breaks resolution outright
 # with "cline-baseline: unknown package".
 echo "==> derivations: $(printf '%s ' $names)"
-if ! guix build -L . --dry-run $names; then
+if ! guix build -L . --dry-run --no-substitutes $names; then
   for name in $names; do
     echo "==> derivation: $name"
-    guix build -L . --dry-run "$name"
+    guix build -L . --dry-run --no-substitutes "$name"
   done
   exit 1
 fi
