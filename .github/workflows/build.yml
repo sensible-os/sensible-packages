@@ -58,7 +58,11 @@ jobs:
             guix-cache-v2-${{ github.ref }}-
             guix-cache-v2-
 
-      # brix-os/brix-action, not PromyLOPh/guix-install-action.
+      # Local composite action (vendored from brix-os/brix-action@v1), not
+      # PromyLOPh/guix-install-action.  It fetches the Guix binary from the
+      # sensible-os/sensible `testing' GitHub release; after the brix ->
+      # sensible rebrand the asset is `sensible-binary-testing...', which
+      # the upstream brix action still looked up under the old brix name.
       #
       # Same inputs (channels, pullAfterInstall, service-file) so this is a drop-in
       # swap, and two reasons make it the better one here.
@@ -66,14 +70,14 @@ jobs:
       # Availability: PromyLOPh's action fetches the Guix binary from
       # ci.guix.gnu.org, which was returning 502 for the whole of 2026-10-06.
       # Runs 37429327168 (12s) and 37430510992 (15 min of polling) both went red
-      # before a single package in this repository was looked at.  brix-action
-      # fetches the same binary from the brix-os/brix GitHub *release* instead,
-      # so a Guix CDN outage can no longer block a build of this channel.
+      # before a single package in this repository was looked at.  This action
+      # fetches the same binary from the sensible-os/sensible GitHub *release*
+      # instead, so a Guix CDN outage can no longer block a build of this channel.
       #
-      # Correctness: brix's `testing' release is built from commit b07db32753,
-      # which is exactly what tests/channels-lock.chan pins.  So the daemon being
-      # installed is the one this channel is written against, instead of a stock
-      # Guix nightly that `guix pull -C channels-lock.chan' immediately discards.
+      # Correctness: sensible's `testing' release is built from this channel's
+      # pinned upstream plus its patches, so the daemon being installed is the
+      # one this channel is written against, instead of a stock Guix nightly
+      # that `guix pull -C channels-lock.chan' immediately discards.
       #
       # It also authorises the nonguix substitutes, which this channel needs
       # because nonguix is a declared dependency in .guix-channel.
@@ -82,7 +86,7 @@ jobs:
       # action gets this right, which is more than can be said for a hand-rolled
       # `tar -tJf' on it (that lists nothing and exits 0).
       - name: Install Guix
-        uses: brix-os/brix-action@v1
+        uses: ./.github/actions/install-guix
         with:
           # The channel definitions themselves live in this repository and are
           # passed with `-L`; nonguix is a real channel because the packages
@@ -281,7 +285,7 @@ jobs:
       # machine with the documented setup gets substitutes, so the setup
       # here is the documented one, nothing more.
       - name: Install Guix
-        uses: brix-os/brix-action@v1
+        uses: ./.github/actions/install-guix
         with:
           pullAfterInstall: false
           channels: |-

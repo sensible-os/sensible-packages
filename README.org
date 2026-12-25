@@ -511,7 +511,7 @@ job after it is the one deliberate exception: it runs on a runner that
 built nothing, because its whole purpose is to prove a fresh machine gets
 the channel's packages from the mirror (see step 8).
 
-1. Install Guix (=brix-os/brix-action@v1=, fetching the daemon tarball from
+1. Install Guix (=./.github/actions/install-guix=, fetching the daemon tarball from
    a GitHub release after =ci.guix.gnu.org= 502s kept killing runs) with the
    =nonguix= channel pulled in; the =~/.cache/guix= download cache is
    restored between runs, the store deliberately is not (a restored
