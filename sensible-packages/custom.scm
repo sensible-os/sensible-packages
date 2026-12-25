@@ -93,7 +93,30 @@
        ;; only after it, and the check phase appends its --test-threads
        ;; flags after ours either way -- the same shape every cargo
        ;; package in guix.git uses.
-       #:cargo-test-flags '("--" "--skip" "terminal::animation_tests")))
+       ;;
+       ;; bcon 1.11.0 added ~200 more tests that spawn PTY children (all
+       ;; failing with "Failed to start PTY child: No such file or
+       ;; directory" in the Guix build container, which has no /dev/pts).
+       ;; Skip those PTY-dependent modules while keeping the 342 tests
+       ;; that do not need a controlling terminal.
+       #:cargo-test-flags '("--" "--skip"
+                            "terminal::animation_tests"
+                            "--skip"
+                            "input::ime::launcher_tests"
+                            "--skip"
+                            "pane::tab::navigation_tests"
+                            "--skip"
+                            "pane::tab_bar::tests"
+                            "--skip"
+                            "terminal::file_job::tests"
+                            "--skip"
+                            "terminal::pty::tests"
+                            "--skip"
+                            "terminal::review_regression_tests"
+                            "--skip"
+                            "selection_and_titles_use_visible_columns"
+                            "--skip"
+                            "utils::tests::service_exec_drops_inheritable_fds_and_reports_exec_errors")))
     (synopsis "GPU-accelerated terminal emulator for Linux console (TTY)")
     (description
      "bcon is a GPU-accelerated terminal emulator that runs directly on the Linux console (TTY) without X11 or Wayland. It uses DRM/KMS and OpenGL ES for rendering, supports Sixel and Kitty graphics protocols, built-in split panes and tabs, and provides fcitx5 integration for Japanese input.")
