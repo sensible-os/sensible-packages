@@ -142,7 +142,17 @@ jobs:
             rm -rf "$RUNNER_TEMP/guix-src"
             if git clone --quiet --filter=blob:none --no-checkout \
                  https://codeberg.org/guix/guix.git "$RUNNER_TEMP/guix-src"; then
-              git -C "$RUNNER_TEMP/guix-src" cat-file -e "$PINNED"^{commit} && break
+              # A partial repo must explicitly allow filtered serving, or a
+              # clone of it ignores the client's --filter and tries to pack
+              # the blobs it does not have -> "possible repository
+              # corruption on the remote side" (run 51708848952).
+              git -C "$RUNNER_TEMP/guix-src" config uploadpack.allowFilter true
+              # Materialize the pin commit's tree blobs now, through the
+              # clone's own Codeberg promisor, so `guix pull' checkout of
+              # the pin never needs objects the local source cannot serve.
+              if git -C "$RUNNER_TEMP/guix-src" checkout --detach "$PINNED"; then
+                break
+              fi
             fi
             [ "$attempt" = 5 ] && exit 1
             echo "clone attempt $attempt failed; retrying"
@@ -290,7 +300,10 @@ jobs:
             rm -rf "$RUNNER_TEMP/guix-src"
             if git clone --quiet --filter=blob:none --no-checkout \
                  https://codeberg.org/guix/guix.git "$RUNNER_TEMP/guix-src"; then
-              git -C "$RUNNER_TEMP/guix-src" cat-file -e "$PINNED"^{commit} && break
+              git -C "$RUNNER_TEMP/guix-src" config uploadpack.allowFilter true
+              if git -C "$RUNNER_TEMP/guix-src" checkout --detach "$PINNED"; then
+                break
+              fi
             fi
             [ "$attempt" = 5 ] && exit 1
             echo "clone attempt $attempt failed; retrying"
