@@ -155,7 +155,7 @@ and Guix carries none, so it is not a propagated input.")
        ;; fleet-src-20261224 release).
        (method url-fetch)
        (uri
-         "https://github.com/sensible-os/sensible-packages/releases/download/fleet-src-20261224/emacs-purple-a5a4cd1a124c.tar.gz")
+        "https://github.com/sensible-os/sensible-packages/releases/download/fleet-src-20261224/emacs-purple-a5a4cd1a124c.tar.gz")
        (sha256
         (base32 "0w3qcgm38cj77xd13z9dz8mqiypsjwnyvpwbil1idfymdsbq41j0"))))
     (build-system emacs-build-system)
@@ -227,7 +227,7 @@ credentials.")
        ;; fleet-src-20261224 release).
        (method url-fetch)
        (uri
-         "https://github.com/sensible-os/sensible-packages/releases/download/fleet-src-20261224/org-roam-lite-ui-853ecc70218c.tar.gz")
+        "https://github.com/sensible-os/sensible-packages/releases/download/fleet-src-20261224/org-roam-lite-ui-853ecc70218c.tar.gz")
        (sha256
         (base32 "0m11d4sm1sp1rdbd65g1iy3ksdzznyd6vl6w2dcck70928ra3ls3"))))
     (build-system emacs-build-system)
@@ -270,7 +270,7 @@ from.")
        ;; fleet-src-20261224 release).
        (method url-fetch)
        (uri
-         "https://github.com/sensible-os/sensible-packages/releases/download/fleet-src-20261224/org-roadmap-735f07c2d73a.tar.gz")
+        "https://github.com/sensible-os/sensible-packages/releases/download/fleet-src-20261224/org-roadmap-735f07c2d73a.tar.gz")
        (sha256
         (base32 "0hw2p70apg1rxvcyr6snmhnpk5349nzzxmi0ymzs23hs29kcfb3n"))))
     (build-system emacs-build-system)
@@ -446,7 +446,7 @@ the Islamic day the way the calendar actually runs.")
        ;; fleet-src-20261224 release).
        (method url-fetch)
        (uri
-         "https://github.com/sensible-os/sensible-packages/releases/download/fleet-src-20261224/org-import-a42568e981e3.tar.gz")
+        "https://github.com/sensible-os/sensible-packages/releases/download/fleet-src-20261224/org-import-a42568e981e3.tar.gz")
        (sha256
         (base32 "07nmm6wlk4xw88jr1blpl8jm69agzlanbi386rn1ms0nnmd1csxc"))))
     (build-system emacs-build-system)
