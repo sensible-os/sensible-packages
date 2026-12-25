@@ -45,6 +45,7 @@
 ;;; Code:
 
 (define-module (sensible-packages khalidmacs)
+  #:use-module (guix gexp)
   #:use-module (guix packages)
   #:use-module (guix download)
   #:use-module (guix base32)
