@@ -1842,11 +1842,21 @@ FHS emulation or bun runtime install needed.")
           ;; pack and the installed package would have no .node at all.
           (add-after 'compile-addon 'include-built-addon
             (lambda _
-              (modify-json (lambda (meta)
+              ;; `json->scm #:ordered #t' reads JSON arrays as vectors, so
+              ;; `cons' here would make an improper list and json-build-object
+              ;; would try to read "build/**" as an object key.
+              (modify-json "package.json"
+                           (lambda (meta)
                              (let ((files (assoc-ref meta "files")))
                                (if files
                                    (assoc-set! meta "files"
-                                               (cons "build/**" files)) meta)))))))))
+                                               (if (vector? files)
+                                                   (list->vector (cons
+                                                                  "build/**"
+                                                                  (vector->list
+                                                                   files)))
+                                                   (cons "build/**" files)))
+                                   meta)))))))))
     (inputs (list node node-bindings node-addon-api
                   (list gcc "lib")))
     (native-inputs (list gcc-toolchain))
