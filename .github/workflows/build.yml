@@ -50,10 +50,13 @@ jobs:
         uses: actions/cache@v4
         with:
           path: ~/.cache/guix
-          key: guix-cache-${{ github.sha }}
+          # v2: the v1 cache holds a partial clone of git.guix.gnu.org (302 ->
+          # Codeberg) whose promisor remote can no longer fetch the pinned
+          # commit; a fresh full clone from Codeberg is the fix.
+          key: guix-cache-v2-${{ github.sha }}
           restore-keys: |
-            guix-cache-${{ github.ref }}-
-            guix-cache-
+            guix-cache-v2-${{ github.ref }}-
+            guix-cache-v2-
 
       # brix-os/brix-action, not PromyLOPh/guix-install-action.
       #
@@ -133,6 +136,11 @@ jobs:
         # Advisory: lint has known false positives for repackaged vendor
         # binaries (e.g. it asks for a source archive of the Electron app).
         # The build below is the gate; this step only surfaces review hints.
+        # Disabled for now: on the runner `guix lint -n` compiled the whole
+        # channel and hung past 2h20 without emitting a line (run
+        # 51681396167).  Re-enable with `timeout-minutes: 10` and an `exec
+        # guix lint -n -L . $all` lint.sh once the hang is understood.
+        if: false
         continue-on-error: true
         run: ./tests/lint.sh
 
@@ -209,10 +217,11 @@ jobs:
         uses: actions/cache@v4
         with:
           path: ~/.cache/guix
-          key: guix-substitutes-${{ github.sha }}
+          # v2, same reason as the build job's cache bump above.
+          key: guix-substitutes-v2-${{ github.sha }}
           restore-keys: |
-            guix-substitutes-${{ github.ref }}-
-            guix-substitutes-
+            guix-substitutes-v2-${{ github.ref }}-
+            guix-substitutes-v2-
 
       # Same installer and pin as the build job: the point is that a fresh
       # machine with the documented setup gets substitutes, so the setup
