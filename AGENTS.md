@@ -13,7 +13,7 @@ A personal GNU Guix channel (`sensible-packages`) holding packages upstream
 Guix cannot carry — vendor-binary repackages (`*-bin`), non-free
 dependencies, AI tooling — built by CI instead of by hand on the Owner's
 laptop. CI publishes every build as a signed substitute mirror (GitHub
-Pages, https://khaalidrafi.github.io/sensible-packages/), so `guix install`
+Pages, https://sensible-os.github.io/sensible-packages/), so `guix install`
 downloads a ready store item instead of compiling.
 
 The repo was renamed `packages` → `sensible-packages` on 2026-11-24 (Owner
@@ -122,13 +122,17 @@ The nodes this repo lives inside:
 
 ## URL law (the rename lesson)
 
-User-facing URLs live in exactly five places and must all say
-`sensible-packages`: README.org (channel example + substitute-mirror
-instructions), `.guix-channel`'s `(url ...)`, `scripts/emit-channels.py`,
-`tests/check-substitutes.sh`'s `MIRROR` default, and this file. Git
-redirects cover old clone URLs; the Pages mirror does not. After any
-rename: grep all five, land the fix, and put a news entry up for users
-whose saved `--substitute-urls` broke.
+User-facing URLs live in exactly five places: README.org (channel
+example + substitute-mirror instructions), `.guix-channel`'s `(url ...)`,
+`scripts/emit-channels.py`, `tests/check-substitutes.sh`'s `MIRROR`
+default, and this file. They must all name the org home (`sensible-os`):
+clone URLs under `https://github.com/sensible-os/sensible-packages`,
+the Pages mirror at `https://sensible-os.github.io/sensible-packages`.
+Git redirects cover old clone URLs; the Pages mirror does not --- when
+the repo moved to the org, the mirror references kept the dead
+user-site domain for two months and the install gate failed on it
+(fixed 2026-12-26). After any move: grep all five, land the fix, and
+put a news entry up for users whose saved `--substitute-urls` broke.
 
 ## CI
 
