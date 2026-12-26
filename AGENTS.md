@@ -25,14 +25,19 @@ GitHub Pages does not — the old mirror URL is a dead 404. See "URL law".
 - The trunk is `ai/main` — the default branch, and the branch the README
   channel example and scripts/emit-channels.py tell users to pull.
 - Work never lands on the trunk directly: task branches `ai/<topic>`;
-  packaging requests `ai/pkgs-<name>`; merge after review; the Owner merges.
+  packaging requests `ai/pkgs-<name>`.
+- Once a task branch has been reviewed independently and its purposes
+  are served (tests pass, CI green), it MUST be merged into `ai/main`
+  and removed (Owner order 2026-12-26). Never leave finished work
+  stranded on its branch; never let branches pile up. Only `ai/main`,
+  `main`, and CI-owned `gh-pages` finally remain.
 - Team-file edits (board, roster, STATE.org) go on the trunk.
 - `gh-pages` belongs to CI (force-orphan deploy on every build); never
   touch it by hand.
-- The agent-team chain still anchors on `ai/packages` (LEAD-OWNED
-  `.github/workflows/agent-team.yml`; brief law #10: seats never edit
-  workflow files). Migrating it to the new trunk is the Lead's call, not a
-  seat's edit.
+- The legacy agent-team chain is retired (`#+KILL-SWITCH: ON` in
+  agent-team/CONTROL.org, Owner order 2026-12-26): the turn lanes
+  timed out and its pushes were rejected, and the `ai/packages` anchor
+  is deleted with the other stale branches. Do not resurrect it.
 
 ## The machine (why this law exists)
 
