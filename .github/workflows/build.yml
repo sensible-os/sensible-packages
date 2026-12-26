@@ -232,7 +232,11 @@ jobs:
         run: ./tests/publish-substitutes.sh
 
       - name: Deploy substitute mirror to gh-pages
-        if: github.event_name == 'push'
+        # Deploy on every non-PR run: the workflow is dispatch-only
+        # (push builds are disabled, Owner order 2026-10-28), so a
+        # push-only condition made the mirror deploy dead code and the
+        # live mirror went stale (last deploy 2026-10-28).
+        if: github.event_name != 'pull_request'
         uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
@@ -264,7 +268,9 @@ jobs:
   substitutes:
     name: substitute install
     needs: packages
-    if: github.event_name == 'push'
+    # Verify the mirror right after it is deployed; dispatch runs too
+    # (the workflow never triggers on push, so push-only was dead code).
+    if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
