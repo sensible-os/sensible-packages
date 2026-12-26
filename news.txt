@@ -6,6 +6,15 @@
 
 (channel-news
  (version 0)
+ (entry (commit "21b16fc774")
+        (title (en "The substitute mirror moved to the org domain"))
+        (body (en "The repository now lives under the @code{sensible-os}
+organization, so GitHub Pages serves the signed substitute mirror at
+@code{https://sensible-os.github.io/sensible-packages}.  The old
+@code{khaalidrafi.github.io} domain is a dead 404 --- if your saved
+@code{--substitute-urls} still names it, re-point Guix at the new
+mirror exactly as the README shows.  The signing key is unchanged, so
+nothing needs to be authorized anew.")))
  (entry (commit "f21ab3edd8aaada3549d1f04b5b941a9cb4a7792")
         (title (en "Cursor CLI is now Grok Build; terminal-browser-bin retired"))
         (body (en "Two retired artifact lines are resolved under the
