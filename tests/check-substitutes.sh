@@ -39,8 +39,14 @@ UPSTREAMS="https://ci.guix.gnu.org https://bordeaux.guix.gnu.org"
 URLS="$UPSTREAMS $MIRROR"
 
 # Packages to test: one tiny (90 KB nar) to keep the test quick, one real
-# application with a smoke test (12 MB nar) to prove the imports run.
-TEST_PKGS="casty-bin mcode-bin"
+# application with a smoke test (7 MB nar) to prove the imports run.
+# Both must be ON the mirror: the 95 MB GitHub Pages cap skips big nars
+# (dsh, zcode, mcode-bin -- 99 MB as of 2.1 -- google-antigravity-ide-bin
+# and 15 others are not on it), and the narinfo probe in step 2 is what
+# fails when a test package is not.  mcode-bin grew past the cap and
+# broke this gate (run 51895671810), so google-workspace-cli (7 MB) is
+# the real-application pick now.
+TEST_PKGS="casty-bin google-workspace-cli"
 
 # --- 0. the mirror is alive and says what it is ----------------------------
 info="$(curl -sf "$MIRROR/nix-cache-info")"
