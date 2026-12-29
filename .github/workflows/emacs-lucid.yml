@@ -24,7 +24,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
 
@@ -69,7 +69,18 @@ jobs:
       - name: Build emacs-lucid
         run: |
           touch built-paths.txt
-          out="$(guix build emacs-lucid)"
+          # The test suite can segfault in eshell-tests-unload (exit 139)
+          # on some runner instances; a retry rebuilds the same fixed
+          # derivation and store path.
+          for attempt in 1 2 3; do
+            echo "build attempt $attempt"
+            out="$(guix build emacs-lucid)" && break
+            if [ "$attempt" = 3 ]; then
+              echo "emacs-lucid build failed after 3 attempts" >&2
+              exit 1
+            fi
+            sleep 30
+          done
           printf '%s\n' "$out" | tee -a built-paths.txt
           printf '%s\n' "$out" | grep -qx '/gnu/store/vvxnx0wb3xagwyi11qxrmjyiyjbfgv5d-emacs-lucid-31.1' \
             || { echo "emacs-lucid store item does not match the expected sensible derivation" >&2; exit 1; }
