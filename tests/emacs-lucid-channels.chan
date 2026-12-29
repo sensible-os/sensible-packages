@@ -1,0 +1,27 @@
+;;; emacs-lucid-channels.chan --- sensible channel pin for emacs-lucid.
+;; -*- scheme -*-
+;;
+;; emacs-lucid comes from the guix channel, not from this channel.  The
+;; store item home-config expects
+;; (/gnu/store/vvxnx0wb3xagwyi11qxrmjyiyjbfgv5d-emacs-lucid-31.1) is the
+;; derivation evaluated with the sensible-os/sensible fork at the commit
+;; below, so it must be built against that package graph, not against the
+;; upstream Guix pin in tests/channels-lock.chan.
+;;
+;; This file is a bare channel list and lives under tests/ so `guix pull'
+;; never compiles it for users of this channel (see tests/channels-lock.chan).
+
+(list (channel
+        (name 'nonguix)
+        (url "https://gitlab.com/nonguix/nonguix")
+        (commit "2bd10bd1021455050cd0889e265ed715b9c872d6")
+        (introduction
+         (make-channel-introduction
+          "897c1a470da759236cc11798f4e0a5f7d4d59fbc"
+          (openpgp-fingerprint
+           "2A39 3FFF 68F4 EF7A 3D29  12AF 6F51 20A0 22FB B2D5"))))
+
+      (channel
+        (name 'guix)
+        (url "https://github.com/sensible-os/sensible.git")
+        (commit "34e9e6c6c42df1e6562c62ee5da762a532417d17")))

@@ -231,6 +231,15 @@ jobs:
           GUIX_BUILT_PATHS: ${{ github.workspace }}/built-paths.txt
         run: ./tests/publish-substitutes.sh
 
+      # Keep previously published items (emacs-lucid from emacs-lucid.yml)
+      # when the mirror is rebuilt; fresh items from this run win on collision.
+      - name: Merge with existing gh-pages mirror
+        if: github.event_name != 'pull_request'
+        run: |
+          git clone --depth 1 --branch gh-pages \
+            "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" existing-mirror
+          rsync -a --ignore-existing --exclude .git existing-mirror/ .substitute-site/
+
       - name: Deploy substitute mirror to gh-pages
         # Deploy on every non-PR run: the workflow is dispatch-only
         # (push builds are disabled, Owner order 2026-10-28), so a

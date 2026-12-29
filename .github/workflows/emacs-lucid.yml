@@ -1,0 +1,103 @@
+name: emacs-lucid substitute
+
+# Build emacs-lucid 31.1 with the sensible-os/sensible channel graph that
+# home-config evaluates, then merge its store item into the gh-pages
+# substitute mirror without dropping the items build.yml published.
+#
+# emacs-lucid is a Guix package, not a package of this channel, and this
+# channel's CI pins upstream Guix (tests/channels-lock.chan).  The derivation
+# home-config needs comes from the sensible fork at the commit in
+# tests/emacs-lucid-channels.chan, so this workflow pulls that pin and builds
+# the exact store item.  Dispatch-only: the build is expensive and only
+# needed when a sensible channel bump lands a package without substitutes.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: emacs-lucid-substitute
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Guix download cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/guix
+          key: guix-emacs-lucid-${{ github.sha }}
+          restore-keys: |
+            guix-emacs-lucid-
+
+      # Same installer as build.yml.  pullAfterInstall is off so the step
+      # below pins the channel to tests/emacs-lucid-channels.chan with
+      # --allow-downgrades, exactly like build.yml's lock step.
+      - name: Install Guix
+        uses: ./.github/actions/install-guix
+        with:
+          pullAfterInstall: false
+          channels: |-
+            (cons
+             (channel
+              (name 'nonguix)
+              (url "https://gitlab.com/nonguix/nonguix")
+              (introduction
+               (make-channel-introduction
+                "897c1a470da759236cc11798f4e0a5f7d4d59fbc"
+                (openpgp-fingerprint
+                 "2A39 3FFF 68F4 EF7A 3D29  12AF 6F51 20A0 22FB B2D5"))))
+             %default-channels)
+
+      - name: Pin channels to sensible fork
+        run: |
+          for attempt in 1 2 3; do
+            sudo /var/guix/profiles/per-user/root/current-guix/bin/guix pull \
+              --fallback --allow-downgrades \
+              -C tests/emacs-lucid-channels.chan && break
+            [ "$attempt" = 3 ] && exit 1
+            sleep 30
+          done
+          guix describe
+
+      - name: Build emacs-lucid
+        run: |
+          touch built-paths.txt
+          out="$(guix build emacs-lucid)"
+          printf '%s\n' "$out" | tee -a built-paths.txt
+          printf '%s\n' "$out" | grep -qx '/gnu/store/vvxnx0wb3xagwyi11qxrmjyiyjbfgv5d-emacs-lucid-31.1' \
+            || { echo "emacs-lucid store item does not match the expected sensible derivation" >&2; exit 1; }
+
+      - name: Publish substitute
+        env:
+          GUIX_SIGNING_KEY: ${{ secrets.GUIX_SIGNING_KEY }}
+          GUIX_BUILT_PATHS: ${{ github.workspace }}/built-paths.txt
+        run: |
+          ./tests/publish-substitutes.sh
+          test -f .substitute-site/vvxnx0wb3xagwyi11qxrmjyiyjbfgv5d.narinfo \
+            || { echo "emacs-lucid narinfo missing from published site" >&2; exit 1; }
+
+      # Merge into the existing gh-pages mirror instead of force-orphaning
+      # it: build.yml owns the full package list, this workflow only adds
+      # emacs-lucid and must not erase the other narinfos.
+      - name: Merge into gh-pages mirror
+        run: |
+          git clone --depth 1 --branch gh-pages \
+            "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" mirror
+          cp -a .substitute-site/. mirror/
+          cd mirror
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "mirror already up to date"
+            exit 0
+          fi
+          git commit -m "substitutes: add emacs-lucid 31.1"
+          git push
