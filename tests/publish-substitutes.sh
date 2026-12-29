@@ -26,11 +26,14 @@
 #     basename up to its first '-', so no lookup table is needed.
 #
 # Inputs (all via the environment; CI sets them):
-#   GUIX_SIGNING_KEY   private key, canonical-sexp text.  Required to publish.
-#   GUIX_BUILT_PATHS   file of store paths to publish, one per line (the output
-#                      of tests/build-all.sh).  Required.
-#   GUIX_SUBST_CACHE   bake directory (default: ./.substitute-cache)
-#   SITE_DIR           static mirror to write (default: ./.substitute-site)
+#   GUIX_SIGNING_KEY       private key, canonical-sexp text.  Required to publish.
+#   GUIX_BUILT_PATHS       file of store paths to publish, one per line (the output
+#                          of tests/build-all.sh).  Required.
+#   GUIX_SUBST_CACHE       bake directory (default: ./.substitute-cache)
+#   GUIX_SUBST_COMPRESSION nar compression method (default: gzip; zstd keeps
+#                          large items like emacs-lucid under GitHub's 100MB
+#                          file limit)
+#   SITE_DIR               static mirror to write (default: ./.substitute-site)
 # The matching public key is read from .guix-substitutes.pub in the repository
 # and copied into the site so users can authorize the server in one command.
 set -uo pipefail
@@ -43,6 +46,9 @@ cd "$(dirname "$0")/.."
 
 CACHE="${GUIX_SUBST_CACHE:-$PWD/.substitute-cache}"
 SITE="${SITE_DIR:-$PWD/.substitute-site}"
+# One compression method everywhere, so the narinfo URL, the cache directory
+# name and the static mirror agree (guix publish nests the cache by method).
+COMP="${GUIX_SUBST_COMPRESSION:-gzip}"
 # Clean runners have nothing on 8000; if it is taken, the poll below fails fast
 # and the publish log names the collision.
 PORT="${GUIX_PUBLISH_PORT:-8000}"
@@ -56,13 +62,12 @@ chmod 600 "$key_dir/signing-key.sec"
 cp .guix-substitutes.pub "$key_dir/signing-key.pub"
 rm -rf "$CACHE"; mkdir -p "$CACHE"
 
-# gzip only, so the narinfo URL, the cache directory name and the static mirror
-# all agree on one compression method.  cache-bypass-threshold is irrelevant to
-# baking (every request enqueues a bake) but keeps big items serving 200.
+# cache-bypass-threshold is irrelevant to baking (every request enqueues a
+# bake) but keeps big items serving 200.
 guix publish --cache="$CACHE" \
              --private-key="$key_dir/signing-key.sec" \
              --public-key="$key_dir/signing-key.pub" \
-             -C gzip --nar-path=nar \
+             -C "$COMP" --nar-path=nar \
              --workers="$(nproc)" --cache-bypass-threshold=1G \
              -p "$PORT" >/tmp/guix-publish.log 2>&1 &
 publish_pid=$!
@@ -91,24 +96,24 @@ done
 # marker.  Poll until every requested item has one (or a generous timeout).
 want=$(printf '%s\n' "$paths" | wc -l)
 for _ in $(seq 1 900); do
-  have=$(find "$CACHE/gzip" -name '*.narinfo' 2>/dev/null | wc -l)
+  have=$(find "$CACHE/$COMP" -name '*.narinfo' 2>/dev/null | wc -l)
   [ "$have" -ge "$want" ] && break
   sleep 2
 done
-have=$(find "$CACHE/gzip" -name '*.narinfo' 2>/dev/null | wc -l)
+have=$(find "$CACHE/$COMP" -name '*.narinfo' 2>/dev/null | wc -l)
 echo "==> baked $have/$want items"
 
 kill "$publish_pid" 2>/dev/null || true
 trap - EXIT
 
 # --- rearrange the cache into the static (client-facing) layout --------------
-rm -rf "$SITE"; mkdir -p "$SITE/nar/gzip"
+rm -rf "$SITE"; mkdir -p "$SITE/nar/$COMP"
 count=0
 skipped=0
-for narinfo in "$CACHE"/gzip/*.narinfo; do
+for narinfo in "$CACHE/$COMP"/*.narinfo; do
   [ -e "$narinfo" ] || continue
   base=$(basename "$narinfo" .narinfo)          # <hash>-<name>-<version>
-  nar_file="$CACHE/gzip/$base.nar"
+  nar_file="$CACHE/$COMP/$base.nar"
   
   # Check if the nar file is larger than 95MB (to stay well under GitHub's 100MB limit)
   if [ -f "$nar_file" ]; then
@@ -121,7 +126,7 @@ for narinfo in "$CACHE"/gzip/*.narinfo; do
   fi
 
   cp "$narinfo" "$SITE/${base%%-*}.narinfo"
-  cp "$nar_file" "$SITE/nar/gzip/$base"
+  cp "$nar_file" "$SITE/nar/$COMP/$base"
   count=$((count + 1))
 done
 

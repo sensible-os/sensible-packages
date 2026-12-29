@@ -89,6 +89,8 @@ jobs:
         env:
           GUIX_SIGNING_KEY: ${{ secrets.GUIX_SIGNING_KEY }}
           GUIX_BUILT_PATHS: ${{ github.workspace }}/built-paths.txt
+          # gzip is 103 MB, over GitHub's 100 MB file limit; zstd fits.
+          GUIX_SUBST_COMPRESSION: zstd
         run: |
           ./tests/publish-substitutes.sh
           test -f .substitute-site/vvxnx0wb3xagwyi11qxrmjyiyjbfgv5d.narinfo \
