@@ -4,7 +4,7 @@
 ;;;
 ;;; Independent packages:
 ;;;
-;;;   google-antigravity       the `agy' CLI from antigravity.google,
+;;;   google-antigravity-bin  the `agy' CLI from antigravity.google,
 ;;;                            upstream's flat native build (a single 338MB
 ;;;                            ELF; the tarball carries no license file --
 ;;;                            the Antigravity terms of service govern it)
@@ -33,7 +33,7 @@
 ;;;                            because the other two hundred tree entries
 ;;;                            are already inside the bundle
 ;;;
-;;; `google-antigravity' installs only the `agy' CLI.  The other packages
+;;; `google-antigravity-bin' installs only the `agy' CLI.  The other packages
 ;;; can be installed or added to a shell independently.  Everything here
 ;;; was measured against the exact pins: each build dies unless its command
 ;;; answers the packaged version.
@@ -808,9 +808,9 @@ MCP client at the command directly; authentication reuses @code{gcloud}'s
                               ".tar.gz"))
     (sha256 (base32 "1w3z876kcdhhb84ap6zf6f9az97qmv13242a8yzm16nqzf84q0v7"))))
 
-(define-public google-antigravity
+(define-public google-antigravity-bin
   (package
-    (name "google-antigravity")
+    (name "google-antigravity-bin")
     (version %google-antigravity-version)
     (source
      %google-antigravity-source)
@@ -899,7 +899,7 @@ packaged pin is what runs.")
 
 ;;; ---------------------------------------------------------------------------
 ;;; google-antigravity-ide-bin — the Antigravity IDE, the desktop half of
-;;; the same platform the `agy' CLI (google-antigravity) serves: Google's
+;;; the same platform the `agy' CLI (google-antigravity-bin) serves: Google's
 ;;; agentic IDE on the VS Code fork base (product.json: nameLong
 ;;; "Antigravity IDE", applicationName "antigravity-ide", VS Code base
 ;;; 1.107.0, ideVersion 2.10.0).  Upstream serves Linux as one tar.gz per
@@ -1138,7 +1138,7 @@ exec ~a/lib/antigravity-ide/antigravity-ide \"$@\"~%"
     (description
      "The Antigravity IDE is the desktop half of Google's agentic development
 platform: a VS Code fork that runs the same Antigravity agent as the
-@code{agy} CLI (the google-antigravity package), with planning, workflows
+@code{agy} CLI (the google-antigravity-bin package), with planning, workflows
 and swarms driving the Gemini models.  This package installs upstream's
 prebuilt Linux x86_64 tarball under lib, with the ELF interpreter and RUNPATH
 patched for the Guix store and a desktop launcher that provides a Secret

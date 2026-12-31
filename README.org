@@ -320,7 +320,7 @@ cua-driver-bin         cua-driver
 cursor-cli-bin         (deprecated alias of grok-build-bin)
 devin-bin              devin
 dsh                    dsh
-google-antigravity     agy
+google-antigravity-bin  agy
 google-antigravity-ide-bin  antigravity-ide
 goose-cli-bin          goose
 grok-build-bin         agent-host, grok, agent, gork, cursor-agent, cursor-cli
