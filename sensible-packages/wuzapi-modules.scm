@@ -16,6 +16,7 @@
   #:use-module (guix download)
   #:use-module (guix base32)
   #:use-module (guix build-system go)
+  #:use-module (gnu packages zip)
   #:export (%wuzapi-go-modules wuzapi-go-module
             wuzapi-mangle wuzapi-proxy-escape))
 
@@ -64,6 +65,9 @@ phase strips, so the source lands at src/<module>."
             #:skip-build? #t
             #:install-source? #t
             #:import-path module))
+    ;; The go-build-system unpack phase shells out to unzip for .zip
+    ;; sources; it is a build-time tool, so native-inputs.
+    (native-inputs (list unzip))
     (synopsis "Go module source for the wuzapi build")
     (description
      "The Go module @code{<module>} at the version wuzapi's go.sum

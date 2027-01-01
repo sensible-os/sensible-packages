@@ -32,13 +32,17 @@ done
 [ -e "$nm/esbuild" ] || fail "node_modules/esbuild does not resolve"
 [ -f "$nm/esbuild/package.json" ] || fail "node_modules/esbuild has no package.json"
 
-# esbuild/lib/main.js resolves its native binary by bare specifier from inside
-# its own lib/ directory, so the link to @esbuild/linux-x64 has to live in the
-# esbuild package's own node_modules -- not beside the consumer.  Check it here
-# because its absence only shows up as a runtime "download the binary" error.
-esb_root="$(dirname "$(dirname "$(dirname "$(readlink -f "$nm/esbuild")")")")"
-native="$esb_root/node_modules/@esbuild/linux-x64"
-[ -e "$native/bin/esbuild" ] || fail "esbuild native binary not reachable at $native"
+# esbuild is guix's node-esbuild (gnu packages web) since the
+# no-duplicates rule removed this channel's own pair: its build phase
+# copies the Go binary into npm/esbuild/bin and its patched
+# node-platform.ts resolves ESBUILD_BINARY_PATH or __dirname/../bin/esbuild
+# -- inside the tree this symlink exposes as node_modules/esbuild.  Assert
+# that binary exists and is a real ELF, because its absence only surfaces
+# as a runtime "cannot find esbuild binary" error.
+esb_bin="$nm/esbuild/bin/esbuild"
+[ -x "$esb_bin" ] || fail "esbuild binary not reachable at $esb_bin"
+[ "$(od -An -tx1 -N4 < "$esb_bin" | tr -d ' ')" = "7f454c46" ] ||
+    fail "esbuild binary is not an ELF file: $esb_bin"
 
 # Vendored ripgrep: x86-64 prebuilt that the bundle spawns by relative path.
 rg_bin="$(find "$pkg/vendor/ripgrep" -name rg -type f 2>/dev/null | head -1)"
