@@ -34,6 +34,7 @@
   #:use-module (guix download)
   #:use-module (guix base32)
   #:use-module (guix build-system go)
+  #:use-module (guix gexp)
   #:use-module ((guix licenses)
                 #:prefix license:)
   #:use-module (sensible-packages wuzapi-modules))
