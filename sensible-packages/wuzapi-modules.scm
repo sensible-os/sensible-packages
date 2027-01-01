@@ -42,6 +42,17 @@ through untouched."
               (string c)))
         (string->list module))))
 
+(define (wuzapi-sans-first-component path)
+  "The module path without its first component: the go-build-system
+unpack phase copies the proxy zip's single top-level directory's
+contents into the destination, which strips the first component of
+the module path, leaving the module at src/<sans-first>@v<version>."
+  (let loop ((i 0) (n (string-length path)))
+    (cond ((= i n) "")
+          ((char=? (string-ref path i) #\/)
+           (substring path (+ i 1) n))
+          (else (loop (+ i 1) n)))))
+
 (define (wuzapi-go-module module version hash)
   "A go-build-system package that installs one Go module's source
 into the GOPATH union.  Guix's own go-<module> packages cannot be
@@ -50,8 +61,9 @@ its own — and the Owner's law is that this channel duplicates no
 package guix already carries.  The module zip from proxy.golang.org
 has a single top-level directory, which the go-build-system unpack
 phase strips, so the source lands at src/<module>."
-  (package
-    (name (string-append "go-wuzapi-" (wuzapi-mangle module)))
+  (let ((suffix (wuzapi-sans-first-component module)))
+    (package
+      (name (string-append "go-wuzapi-" (wuzapi-mangle module)))
     (version version)
     (source
       (origin
@@ -72,29 +84,25 @@ phase strips, so the source lands at src/<module>."
                   (lambda* (#:key import-path #:allow-other-keys)
                     ;; A proxy.golang.org zip nests the module as
                     ;; <module>@v<version>/ under the module's own path
-                    ;; components, and the stock unpack ends up with the
-                    ;; module directory as a single @v-named entry one
-                    ;; level below src/<import-path>.  Raise its contents
-                    ;; so the source lands exactly at src/<import-path>.
+                    ;; components, and the stock unpack copies the first
+                    ;; component's contents into the destination, leaving the
+                    ;; module at src/<sans-first>@v<version>.  Raise it to
+                    ;; exactly src/<import-path>, where the GOPATH union and
+                    ;; the install phase expect it.
                     (let* ((src (string-append (getenv "GOPATH")
                                                 "/src/" import-path))
-                           (entries
-                            (scandir src
-                                     (lambda (f)
-                                       (not (member f '("." "..")))))))
-                      (when (and (= 1 (length entries))
-                                 (string-contains (car entries) "@v")
-                                 (file-is-directory?
-                                  (string-append src "/" (car entries))))
-                        (let ((dir (string-append src "/" (car entries))))
-                          (for-each
-                           (lambda (f)
-                             (rename-file (string-append dir "/" f)
-                                          (string-append src "/" f)))
-                           (scandir dir
-                                    (lambda (f)
-                                      (not (member f '("." "..")))))
-                          (rmdir dir))))))))))
+                           (nested (string-append src "/"
+                                                   #$suffix
+                                                   "@v" #$version)))
+                      (when (directory-exists? nested)
+                        (let ((tmp "/tmp/wuzapi-module-flatten"))
+                          (when (directory-exists? tmp)
+                            (delete-file-recursively tmp))
+                          (copy-recursively nested tmp #:keep-mtime? #t)
+                          (delete-file-recursively src)
+                          (mkdir-p src)
+                          (copy-recursively tmp src #:keep-mtime? #t)
+                          (delete-file-recursively tmp)))))))))
     ;; The go-build-system unpack phase shells out to unzip for .zip
     ;; sources; it is a build-time tool, so native-inputs.
     (native-inputs (list unzip))
@@ -104,7 +112,7 @@ phase strips, so the source lands at src/<module>."
 selects, fetched from the module proxy.  It exists only as an input
 of @code{wuzapi}; the module's own licenses live in its source tree.")
     (home-page #f)
-    (license #f)))
+      (license #f))))
 
 (define %wuzapi-go-modules
   (list
