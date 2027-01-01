@@ -88,7 +88,7 @@
               "^text$"
               "^nodes$"
               "^children$"
-              "\\.sql$")))
+              ".*\\.sql")))
     (inputs %wuzapi-go-modules)
     (home-page "https://github.com/asternic/wuzapi")
     (synopsis "REST API server for WhatsApp on the whatsmeow library")
