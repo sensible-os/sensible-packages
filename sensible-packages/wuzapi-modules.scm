@@ -13,6 +13,7 @@
 
 (define-module (sensible-packages wuzapi-modules)
   #:use-module (guix packages)
+  #:use-module (guix gexp)
   #:use-module (guix download)
   #:use-module (guix base32)
   #:use-module (guix build-system go)

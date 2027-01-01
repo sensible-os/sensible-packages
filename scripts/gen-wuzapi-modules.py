@@ -162,6 +162,7 @@ def emit(rows):
     w("\n")
     w("(define-module (sensible-packages wuzapi-modules)\n")
     w("  #:use-module (guix packages)\n")
+    w("  #:use-module (guix gexp)\n")
     w("  #:use-module (guix download)\n")
     w("  #:use-module (guix base32)\n")
     w("  #:use-module (guix build-system go)\n")
