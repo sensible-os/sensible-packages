@@ -67,26 +67,33 @@ phase strips, so the source lands at src/<module>."
             #:import-path module
             #:phases
             #~(modify-phases %standard-phases
-                (replace 'unpack
-                  (lambda* (#:key source import-path #:allow-other-keys)
-                    ;; The proxy zip nests the module as
-                    ;; <import-path>@v<version>/ under the module's own
-                    ;; path components, and the stock unpack's single-
-                    ;; top-level stripping does not reach through that
-                    ;; (it copies the first path component instead), so
-                    ;; unpack straight to the right directory.
-                    (let* ((dest (string-append (getenv "GOPATH")
+                (add-after 'unpack 'flatten-proxy-zip-layout
+                  (lambda* (#:key import-path #:allow-other-keys)
+                    ;; A proxy.golang.org zip nests the module as
+                    ;; <module>@v<version>/ under the module's own path
+                    ;; components, and the stock unpack ends up with the
+                    ;; module directory as a single @v-named entry one
+                    ;; level below src/<import-path>.  Raise its contents
+                    ;; so the source lands exactly at src/<import-path>.
+                    (let* ((src (string-append (getenv "GOPATH")
                                                 "/src/" import-path))
-                           (scratch "/tmp/wuzapi-mod-unpack")
-                           (moddir (string-append scratch "/" #$module
-                                                   "@v" #$version)))
-                      (delete-file-recursively scratch)
-                      (mkdir-p scratch)
-                      (mkdir-p dest)
-                      (with-directory-excursion scratch
-                        (invoke "unzip" "-q" source))
-                      (copy-recursively moddir dest #:keep-mtime? #t)
-                      (delete-file-recursively scratch)))))))
+                           (entries
+                            (scandir src
+                                     (lambda (f)
+                                       (not (member f '("." "..")))))))
+                      (when (and (= 1 (length entries))
+                                 (string-contains (car entries) "@v")
+                                 (file-is-directory?
+                                  (string-append src "/" (car entries))))
+                        (let ((dir (string-append src "/" (car entries))))
+                          (for-each
+                           (lambda (f)
+                             (rename-file (string-append dir "/" f)
+                                          (string-append src "/" f)))
+                           (scandir dir
+                                    (lambda (f)
+                                      (not (member f '("." "..")))))
+                          (rmdir dir))))))))))
     ;; The go-build-system unpack phase shells out to unzip for .zip
     ;; sources; it is a build-time tool, so native-inputs.
     (native-inputs (list unzip))
