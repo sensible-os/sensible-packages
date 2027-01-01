@@ -16,7 +16,7 @@
   #:use-module (guix download)
   #:use-module (guix base32)
   #:use-module (guix build-system go)
-  #:use-module (gnu packages zip)
+  #:use-module (gnu packages compression)
   #:export (%wuzapi-go-modules wuzapi-go-module
             wuzapi-mangle wuzapi-proxy-escape))
 

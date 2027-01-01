@@ -165,7 +165,7 @@ def emit(rows):
     w("  #:use-module (guix download)\n")
     w("  #:use-module (guix base32)\n")
     w("  #:use-module (guix build-system go)\n")
-    w("  #:use-module (gnu packages zip)\n")
+    w("  #:use-module (gnu packages compression)\n")
     w("  #:export (%wuzapi-go-modules wuzapi-go-module\n")
     w("            wuzapi-mangle wuzapi-proxy-escape))\n")
     w("\n")
