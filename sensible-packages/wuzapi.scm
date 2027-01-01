@@ -77,15 +77,16 @@
       ;; argo store and name-to-queryids, x/net's publicsuffix data files,
       ;; go.mau.fi/util's shortcodes and pblite, gqlparser's prelude, and
       ;; the whatsmeow store's *.sql upgrades).
-      #:embed-files '("argo-wire-type-store\\.argo" "name-to-queryids\\.json"
-                      "reportingfields\\.json"
-                      "shortcodes\\.json"
-                      "pblite\\.pb\\.raw"
-                      "prelude\\.graphql"
-                      "^text$"
-                      "^nodes$"
-                      "^children$"
-                      "\\.sql$")))
+      #:embed-files
+      #~(list "argo-wire-type-store\\.argo" "name-to-queryids\\.json"
+              "reportingfields\\.json"
+              "shortcodes\\.json"
+              "pblite\\.pb\\.raw"
+              "prelude\\.graphql"
+              "^text$"
+              "^nodes$"
+              "^children$"
+              "\\.sql$")))
     (inputs %wuzapi-go-modules)
     (home-page "https://github.com/asternic/wuzapi")
     (synopsis "REST API server for WhatsApp on the whatsmeow library")
