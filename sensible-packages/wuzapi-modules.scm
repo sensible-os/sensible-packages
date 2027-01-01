@@ -64,7 +64,29 @@ phase strips, so the source lands at src/<module>."
       (list #:tests? #f
             #:skip-build? #t
             #:install-source? #t
-            #:import-path module))
+            #:import-path module
+            #:phases
+            #~(modify-phases %standard-phases
+                (replace 'unpack
+                  (lambda* (#:key source import-path #:allow-other-keys)
+                    ;; The proxy zip nests the module as
+                    ;; <import-path>@v<version>/ under the module's own
+                    ;; path components, and the stock unpack's single-
+                    ;; top-level stripping does not reach through that
+                    ;; (it copies the first path component instead), so
+                    ;; unpack straight to the right directory.
+                    (let* ((dest (string-append (getenv "GOPATH")
+                                                "/src/" import-path))
+                           (scratch "/tmp/wuzapi-mod-unpack")
+                           (moddir (string-append scratch "/" #$module
+                                                   "@v" #$version)))
+                      (delete-file-recursively scratch)
+                      (mkdir-p scratch)
+                      (mkdir-p dest)
+                      (with-directory-excursion scratch
+                        (invoke "unzip" "-q" source))
+                      (copy-recursively moddir dest #:keep-mtime? #t)
+                      (delete-file-recursively scratch)))))))
     ;; The go-build-system unpack phase shells out to unzip for .zip
     ;; sources; it is a build-time tool, so native-inputs.
     (native-inputs (list unzip))
