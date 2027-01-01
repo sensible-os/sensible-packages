@@ -4,6 +4,7 @@
   #:use-module (gnu packages xorg)
   #:use-module (gnu packages node)
   #:use-module (gnu packages node-xyz)
+  #:use-module (gnu packages web)
   #:use-module (guix gexp)
   #:use-module (guix packages)
   #:use-module (guix download)
@@ -1059,46 +1060,13 @@ vendored into node_modules.")
     (license license:expat)))
 
 ;;; ---------------------------------------------------------------------------
-;;; casty (sanohiro/casty) — pure-JS Node CLI (npm tarball = prebuilt artifact).
-;;; ws lists bufferutil/utf-8-validate as optional native addons; they are not in
-;;; the Guix offline npm cache, so we strip optional/peer/dev deps.  ws needs no
-;;; real hard deps (pure-JS fallback), so after patch-dependencies promotes peer
-;;; deps to `dependencies' we drop that field entirely.  casty 1.5.0
-;;; declares ws ^8.23.1, so node-ws moves in lockstep with casty-bin.
+;;; casty (sanohiro/casty) — pure-JS Node CLI (npm tarball = prebuilt
+;;; artifact).  Its one hard runtime dependency is ws; the channel's own
+;;; node-ws is gone since the no-duplicates rule (Owner order 2027-01-01:
+;;; guix already carries node-ws), so the input is guix's, from (gnu
+;;; packages node-xyz).  casty 2.1.0 declares ws ^8.23.1 and guix pins
+;;; 8.17.1 — watch for API drift when bumping casty.
 ;;; ---------------------------------------------------------------------------
-(define-public node-ws
-  (package
-    (name "node-ws")
-    (version "8.23.4")
-    (source
-     (origin
-       (method url-fetch)
-       (uri (string-append "https://registry.npmjs.org/ws/-/ws-" version
-                           ".tgz"))
-       (sha256
-        (base32 "0xmc75rm3q4rnw2d3scp51zahngwbfzrc1z07jnsf29i9f5hz6ar"))))
-    (build-system node-build-system)
-    (arguments
-     (list
-      #:tests? #f
-      #:phases
-      #~(modify-phases %standard-phases
-          (delete 'build)
-          (add-after 'patch-dependencies 'delete-dev-dependencies
-            (lambda _
-              (modify-json (delete-dev-dependencies))))
-          (add-after 'delete-dev-dependencies 'remove-stale-deps
-            (lambda _
-              (modify-json (lambda (meta)
-                             (let ((deps (assoc-ref meta "dependencies")))
-                               (if deps
-                                   (assoc-remove! meta "dependencies") meta)))))))))
-    (home-page "https://github.com/websockets/ws")
-    (synopsis
-     "Simple to use, blazing fast and thoroughly tested websocket client and server for Node.js")
-    (description
-     "Simple to use, blazing fast and thoroughly tested websocket client and server for Node.js.")
-    (license license:expat)))
 
 (define %oh-my-pi-version
   "19.8.14")
@@ -1894,88 +1862,12 @@ around Node.js.")
 ;;; which is macOS-only.)  So esbuild is wired in from the store exactly as
 ;;; mcode-bin wires in its three native modules.
 ;;;
-;;; esbuild is two npm tarballs, not one.  `esbuild' holds lib/main.js, which
-;;; then resolves its native binary with require.resolve("@esbuild/linux-x64/
-;;; bin/esbuild").  Since lib/main.js sits at $esbuild/lib/main.js, Node's
-;;; bare-specifier walk up from there reaches $esbuild/node_modules, so one
-;;; symlink in the *esbuild* package is enough; it is placed there rather than
-;;; beside codebuddy because that is precisely the directory the lookup needs
-;;; and it keeps the two packages independent of who consumes them.
-;;; ---------------------------------------------------------------------------
-(define %esbuild-version
-  "0.28.2")
-
-(define-public node-esbuild-linux-x64
-  (package
-    (name "node-esbuild-linux-x64")
-    (version %esbuild-version)
-    (source
-     (origin
-       (method url-fetch)
-       (uri (string-append "https://registry.npmjs.org/@esbuild/linux-x64"
-                           "/-/linux-x64-" %esbuild-version ".tgz"))
-       (sha256
-        (base32 "1xl88jw4szr62xmxcqfyd0bwq4v1falwrma7fvmgkc5a6cibnwwm"))))
-    (build-system node-build-system)
-    (arguments
-     (list
-      #:tests? #f
-      #:phases
-      #~(modify-phases %standard-phases
-          (delete 'build))))
-    ;; An x86-64 prebuilt.  Note that unlike the Bun binaries above this one
-    ;; needs no patchelf: `readelf -l' on it shows no PT_INTERP segment at all,
-    ;; because esbuild ships a statically linked Go binary.  It therefore runs
-    ;; on Guix unmodified, which is what makes the whole npm route viable.
-    (supported-systems '("x86_64-linux"))
-    (home-page "https://github.com/evanw/esbuild")
-    (synopsis "Linux x86-64 esbuild binary for the @esbuild/linux-x64 package")
-    (description
-     "Prebuilt static x86-64 Linux esbuild binary, consumed by the @esbuild/
-linux-x64 npm package.")
-    (license license:expat)))
-
-(define-public node-esbuild
-  (package
-    (name "node-esbuild")
-    (version %esbuild-version)
-    (source
-     (origin
-       (method url-fetch)
-       (uri (string-append "https://registry.npmjs.org/esbuild/-/esbuild-"
-                           %esbuild-version ".tgz"))
-       (sha256
-        (base32 "124sjlciwz2zhjkw6ivbdd4ipi5yqxwsb8kvwx8dqyjw4d6gjig0"))))
-    (build-system node-build-system)
-    (arguments
-     (list
-      #:tests? #f
-      #:phases
-      #~(modify-phases %standard-phases
-          (delete 'build)
-          (add-after 'install 'link-native
-            (lambda* (#:key inputs outputs #:allow-other-keys)
-              (let* ((out (assoc-ref outputs "out"))
-                     (native (string-append (assoc-ref inputs
-                                             "node-esbuild-linux-x64")
-                              "/lib/node_modules/@esbuild/linux-x64")))
-                ;; esbuild/lib/main.js resolves its binary by bare specifier
-                ;; from inside its own lib/ directory, so the link belongs in
-                ;; THIS package's node_modules and not beside the consumer.
-                ;; Without it lib/main.js falls back to guessing
-                ;; (pkgForSomeOtherPlatform), finds only linux-x64 present,
-                ;; and then errors demanding a download.
-                (mkdir-p (string-append out "/node_modules/@esbuild"))
-                (symlink native
-                         (string-append out "/node_modules/@esbuild/linux-x64"))))))))
-    (inputs (list node-esbuild-linux-x64))
-    (home-page "https://github.com/evanw/esbuild")
-    (synopsis "Extremely fast JavaScript and CSS bundler and minifier")
-    (description
-     "esbuild is a bundler for JavaScript and TypeScript.  This is the
-pure-JavaScript npm package; the native binary it spawns is supplied by the
-node-esbuild-linux-x64 input.")
-    (license license:expat)))
+;;; esbuild is node-esbuild from (gnu packages web) since the channel's own
+;;; node-esbuild + node-esbuild-linux-x64 pair was removed by the
+;;; no-duplicates rule (Owner order 2027-01-01: guix already carries
+;;; node-esbuild).  Guix's package couples the JS wrapper to the Go esbuild
+;;; binary natively, so the codebuddy symlink phase below still finds
+;;; lib/node_modules/esbuild where the bundle expects it.
 
 (define %codebuddy-version
   "2.191.9")

@@ -104,6 +104,24 @@ The nodes this repo lives inside:
 
 ## Package conventions
 
+- **No duplicates of guix or nonguix** (Owner order 2027-01-01: "We MUST
+  have no packages that are already available through guix or nonguix").
+  The channel exists only for what neither upstream carries. Before
+  adding ANY package, check its name against both upstream channels —
+  `define-public` names in `gnu/packages/*.scm` (the guix channel the
+  pinned channels-lock resolves; the `sensible` mirror serves it here)
+  and `nongnu/packages/*.scm` of nonguix — and if either defines it, use
+  theirs: import it with `#:use-module ((gnu packages ...) / (nongnu
+  packages ...))` and spend the effort on consumers instead of on a
+  parallel copy. The 2027-01-01 audit (71 `define-public` names diffed
+  against guix's ~33k and nonguix's 266) found exactly two — `node-ws`
+  and `node-esbuild` (plus the orphaned `node-esbuild-linux-x64`) — both
+  removed, consumers re-pointed at guix's packages. Upstream pins can be
+  older than ours (guix ships ws 8.17.1 while casty wants ^8.23.1), so a
+  consumer of a de-duplicated input with version-sensitive code gets
+  watched, not re-vendored. Generated module trees dodge the rule by
+  naming (`wuzapi-modules.scm` is all `go-wuzapi-*`, names guix's
+  `go-*` packages cannot collide with).
 - One module per upstream project (`sensible-packages/zcode.scm`). Generated
   dependency tables live in `*-modules.scm` — DO NOT hand-edit them; change
   the generator under `scripts/` and regenerate.
