@@ -34,7 +34,8 @@
   #:use-module (guix download)
   #:use-module (guix base32)
   #:use-module (guix build-system go)
-  #:use-module ((guix licenses) #:prefix license:)
+  #:use-module ((guix licenses)
+                #:prefix license:)
   #:use-module (sensible-packages wuzapi-modules))
 
 (define %wuzapi-version
@@ -47,17 +48,16 @@
     ;; hash' can compute, so pin the GitHub archive tarball with its plain
     ;; sha256 instead (the bcon precedent).  The annotated tag v1.1.3
     ;; dereferences to commit 62bee25e0.
-    (uri (string-append
-          "https://github.com/asternic/wuzapi/archive/v"
-          %wuzapi-version ".tar.gz"))
-    (sha256
-     (base32 "1s9aq9f3h1hfblqx1hgkf9m5986xrdrb9b80g3cxkg5wyrzrz513"))))
+    (uri (string-append "https://github.com/asternic/wuzapi/archive/v"
+                        %wuzapi-version ".tar.gz"))
+    (sha256 (base32 "1s9aq9f3h1hfblqx1hgkf9m5986xrdrb9b80g3cxkg5wyrzrz513"))))
 
 (define-public wuzapi
   (package
     (name "wuzapi")
     (version %wuzapi-version)
-    (source %wuzapi-source)
+    (source
+     %wuzapi-source)
     (build-system go-build-system)
     (arguments
      (list
