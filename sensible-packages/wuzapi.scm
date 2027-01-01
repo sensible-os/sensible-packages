@@ -78,7 +78,8 @@
       ;; go.mau.fi/util's shortcodes and pblite, gqlparser's prelude, and
       ;; the whatsmeow store's *.sql upgrades).
       #:embed-files
-      #~(list "argo-wire-type-store\\.argo" "name-to-queryids\\.json"
+      #~(list "argo-wire-type-store\\.argo"
+              "name-to-queryids\\.json"
               "reportingfields\\.json"
               "shortcodes\\.json"
               "pblite\\.pb\\.raw"
